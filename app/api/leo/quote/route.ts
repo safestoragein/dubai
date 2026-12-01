@@ -55,6 +55,7 @@ export async function POST(request: Request) {
 
   try {
     const out = await createQuote({
+      source: "chatbot",
       name,
       phone,
       email,

@@ -223,6 +223,8 @@ export function cleanAttribution(raw: unknown): Record<string, string> {
 
 export interface QuoteInput {
   name: string
+  /** "chatbot" only when the Storo chat created the quote; other forms leave it blank so the DB trigger derives it. */
+  source?: "chatbot"
   phone: string
   email: string
   emirate: string
@@ -293,7 +295,7 @@ export async function createQuote(input: QuoteInput): Promise<QuoteOutput> {
       customer_contact1: input.phone,
       pickup_address: input.address,
       customer_local_city: slug,
-      source: "chatbot", // capture tag, same as India: main_source (channel) still comes from the ad / utm / referrer
+      ...(input.source === "chatbot" ? { source: "chatbot" } : {}), // capture tag, same as India; only the Storo chat sets it
       ...cleanAttribution(input.attribution),
     }
   )
