@@ -13,6 +13,7 @@ import StickyMobileCta from "@/components/sticky-mobile-cta"
 import ViewportZoomReset from "@/components/viewport-zoom-reset"
 import MotionProvider from "@/components/motion-provider"
 import AdAttributionCapture from "@/components/ad-attribution-capture"
+import TapTracker from "@/components/tap-tracker"
 import Script from "next/script"
 import LeoWidgetLoader from "@/components/leo-widget-loader"
 import { allSchemas } from "@/lib/structured-data"
@@ -238,6 +239,7 @@ export default function RootLayout({
               <LeoWidgetLoader />
               <ViewportZoomReset />
               <AdAttributionCapture />
+              <TapTracker />
             </MotionProvider>
           </NavigationGuardProvider>
         </ThemeProvider>
