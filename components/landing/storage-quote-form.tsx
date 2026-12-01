@@ -4,7 +4,7 @@ import { hashContact } from "@/lib/lead-hash"
 import { useEffect, useRef, useState } from "react"
 import { ArrowRight, Building2, CalendarDays, CheckCircle2, ChevronDown, Mail, MapPin, Phone, ShieldCheck, User, ArrowUpDown } from "lucide-react"
 import { env } from "@/lib/env"
-import { getAdAttribution } from "@/lib/ad-attribution"
+import { getAdAttribution, getFirstTouch } from "@/lib/ad-attribution"
 import s from "./landing.module.css"
 import q from "./storage-quote.module.css"
 
@@ -160,7 +160,7 @@ export default function StorageQuoteForm({ anchorId = "quote" }: { anchorId?: st
           floor: v("floor"),
           lift: v("lift"),
           website: v("website"),
-          attribution: withPageSource(getAdAttribution()),
+          attribution: withPageSource({ ...getFirstTouch(), ...getAdAttribution() }),
           page: window.location.origin + window.location.pathname,
           referrer: document.referrer || "direct",
         }),

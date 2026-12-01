@@ -12,8 +12,9 @@
 // LEO_DRY_RUN=1 skips every write (used for local testing).
 import { NextResponse } from "next/server"
 import { clientIp } from "@/lib/client-ip"
+import { leadAttributionFromRequest } from "@/lib/ad-attribution"
 import { mintThankYouPass } from "@/lib/thank-you-pass"
-import { createQuote, getEmirates, isDryRun, postFormText, tooMany } from "@/lib/leo-quote"
+import { cleanAttribution, createQuote, getEmirates, isDryRun, postFormText, tooMany } from "@/lib/leo-quote"
 
 export const runtime = "nodejs"
 export const dynamic = "force-dynamic"
@@ -84,7 +85,9 @@ export async function POST(request: Request) {
   if (lat === null || lng === null || lat < 22 || lat > 26.6 || lng < 51 || lng > 56.5) { lat = null; lng = null }
 
   const phone = `+971${digits}`
-  const attribution = b.attribution
+  // Cookies + Referer are the safety net: whatever the browser's JS did not send still reaches the quote (client values win).
+  const cookieAttr = leadAttributionFromRequest(request.headers.get("cookie"), request.headers.get("referer"))
+  const attribution = { ...cookieAttr, ...((b.attribution && typeof b.attribution === "object") ? (b.attribution as Record<string, unknown>) : {}) }
 
   // Idempotency: the same visitor submitting twice within 90s (double click on a slow network, second tab, a
   // client retry) must get the SAME quotation and pass, not a second quotation - a second quotation would be
@@ -130,6 +133,7 @@ export async function POST(request: Request) {
         customer_name: name,
         customer_contact1: phone,
         customer_email: email,
+        ...cleanAttribution(attribution),
         storage_size: `Quick form — ${emirate}, ${area}; floor ${floor}; lift ${lift}\nPage: ${str(b.page, 200)}\nSource link: ${str(b.referrer, 200)}`.replace(/[<>]/g, "").slice(0, 480),
       })
       return NextResponse.json({ status: "saved" })

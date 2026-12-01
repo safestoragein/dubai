@@ -293,6 +293,7 @@ export async function createQuote(input: QuoteInput): Promise<QuoteOutput> {
       customer_contact1: input.phone,
       pickup_address: input.address,
       customer_local_city: slug,
+      source: "chatbot", // capture tag, same as India: main_source (channel) still comes from the ad / utm / referrer
       ...cleanAttribution(input.attribution),
     }
   )
