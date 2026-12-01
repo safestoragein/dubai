@@ -2,6 +2,7 @@ import type { CSSProperties } from "react"
 import type { LucideIcon } from "lucide-react"
 import Link from "next/link"
 import Image from "next/image"
+import { preload } from "react-dom"
 import p from "@/components/locations/location-landing.module.css"
 import { env } from "@/lib/env"
 import s from "./landing.module.css"
@@ -17,6 +18,10 @@ import s from "./landing.module.css"
 const HERO_IMAGE = "/landing/hero-dubai-skyline.jpg"
 
 export function LandingHero() {
+  // The skyline is a CSS background (--hero-img) and is the page's LCP element, so
+  // the browser would only find it after the stylesheet loads. Preloading it with
+  // high priority starts the download with the HTML.
+  preload(HERO_IMAGE, { as: "image", fetchPriority: "high" })
   return (
     <section className={`${s.hero} ${s.heroBleed}`}>
       <div

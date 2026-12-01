@@ -650,7 +650,6 @@
   .trust {
     gap: 12px;
     scroll-snap-type: x mandatory;
-    scroll-behavior: smooth;
     -ms-overflow-style: none;
     scrollbar-width: none;
     padding: 26px 24px 14px;
@@ -741,7 +740,6 @@
   gap: 16px;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
-  scroll-behavior: smooth;
   scrollbar-width: none;
   -ms-overflow-style: none;
   padding: 8px 2px 14px;
@@ -1250,7 +1248,6 @@
   gap: 14px;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
-  scroll-behavior: smooth;
   -ms-overflow-style: none;
   scrollbar-width: none;
   padding: 6px 0 10px;
@@ -1754,7 +1751,9 @@
   gap: 16px;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
-  scroll-behavior: smooth;
+  /* Do NOT add scroll-behavior:smooth to the snap rails (here or on the others):
+     it made Chrome report no LCP at all (Lighthouse NO_LCP), so PageSpeed showed
+     no score. The arrow buttons already pass behavior:"smooth" in JS. */
   padding: 10px 4px 22px;
   -ms-overflow-style: none;
   scrollbar-width: none;
@@ -1990,7 +1989,6 @@
   gap: 14px;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
-  scroll-behavior: smooth;
   padding: 4px 2px 14px;
   scrollbar-width: thin;
   scrollbar-color: rgba(238, 88, 36, 0.45) transparent;
@@ -2495,7 +2493,6 @@
   gap: 18px;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
-  scroll-behavior: smooth;
   scrollbar-width: none;
   -ms-overflow-style: none;
   padding: 8px 2px 26px;
@@ -3328,7 +3325,6 @@
     display: flex;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
-    scroll-behavior: smooth;
     -ms-overflow-style: none;
     scrollbar-width: none;
     padding: 4px 24px 14px;
