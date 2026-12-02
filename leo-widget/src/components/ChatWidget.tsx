@@ -722,6 +722,21 @@ export function ChatWidget() {
             aria-hidden="true"
           />
         )}
+        {/* Phones only: the greeting bubble is off there, so a small name tag beside the
+            launcher tells visitors this is Storo and that it can give a quote. */}
+        {mobile && !open && (
+          <button
+            onClick={() => {
+              dismissTeaser();
+              setOpen(true);
+            }}
+            className="absolute right-full top-1/2 -translate-y-1/2 mr-2 whitespace-nowrap rounded-full bg-white border border-gray-200 shadow-lg px-3 py-1.5 text-[12px] font-semibold"
+            style={{ color: BRAND.navy }}
+            aria-label={`Chat with ${BRAND.assistant} to get a quote`}
+          >
+            {BRAND.assistant} · Get a quote
+          </button>
+        )}
         <button
           onClick={() => {
             if (open) c.captureAbandoned();
