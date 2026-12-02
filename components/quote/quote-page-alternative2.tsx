@@ -88,7 +88,6 @@ import {
   CalendarDays
 } from "lucide-react"
 import { toast } from "sonner"
-import confetti from "canvas-confetti"
 
 interface ApiItem {
   storage_item_name: string
@@ -1322,12 +1321,17 @@ export default function QuotePage() {
       console.log('🧹 Cleared form data from localStorage')
       
       // Trigger confetti effect
-      confetti({
-        particleCount: 100,
-        spread: 70,
-        origin: { y: 0.6 },
-        colors: ['#D4AF37', '#0A2463', '#FFFFFF']
-      })
+      // canvas-confetti is only needed here, so it is fetched on demand instead of shipping in the first load
+      import("canvas-confetti")
+        .then(({ default: confetti }) =>
+          confetti({
+            particleCount: 100,
+            spread: 70,
+            origin: { y: 0.6 },
+            colors: ['#D4AF37', '#0A2463', '#FFFFFF']
+          })
+        )
+        .catch(() => {})
       
       toast.success(`Quote #${formData.quotationId} confirmed! Thank you for choosing SafeStorage Dubai.`)
       
@@ -1388,15 +1392,18 @@ export default function QuotePage() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-4 sm:py-6">
           <div className="text-center">
             {/* h2, not h1 — app/get-quote/page.tsx already emits the page's single h1. */}
+            {/* initial={false}: these were server-rendered at opacity 0 and only revealed after
+                hydration, which made this text the page's LCP (3.8 s on mobile). Visible from
+                the first paint now; step changes below still animate. */}
             <m.h2
-              initial={{ opacity: 0, y: 20 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               className="text-2xl sm:text-3xl font-bold text-slate-800 mb-2"
             >
               Get Storage Quote
             </m.h2>
             <m.p
-              initial={{ opacity: 0, y: 20 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.1 }}
               className="text-sm sm:text-base text-slate-600"
@@ -1449,7 +1456,7 @@ export default function QuotePage() {
       {/* Main Content */}
       <div className="max-w-6xl mx-auto px-3 sm:px-4 py-4 sm:py-8">
         <div className="bg-white rounded-xl sm:rounded-2xl shadow-xl border border-slate-200 overflow-hidden">
-          <AnimatePresence mode="wait">
+          <AnimatePresence mode="wait" initial={false}>
             {/* Step 1: Customer Details */}
             {currentStep === 1 && (
               <m.div
