@@ -478,8 +478,8 @@ function BlogPostCard({ post, index }: { post: BlogPost; index: number }) {
         <span>{post.author.name}</span>
       </div>
       <div className="flex items-center justify-between">
-        <Link href={`/blog/${post.slug}`} className="text-dubai-gold flex items-center hover:underline" target="_blank" rel="noopener noreferrer">
-          Read more <ArrowRight className="h-4 w-4 ml-1" />
+        <Link href={`/blog/${post.slug}`} className="text-[#cf4512] flex items-center hover:underline" target="_blank" rel="noopener noreferrer">
+          Read more<span className="sr-only">: {post.title}</span> <ArrowRight className="h-4 w-4 ml-1" aria-hidden="true" />
         </Link>
         <div className="flex items-center gap-3 text-dubai-navy/60 text-sm">
           <LikeButtonMini postId={post.id} initialLikes={post.likes} />
@@ -545,8 +545,8 @@ function BlogPostRow({ post, index }: { post: BlogPost; index: number }) {
           <MessageSquare className="h-4 w-4 mr-1" />
           <span>{post.comments?.length || 0} comments</span>
         </div>
-        <Link href={`/blog/${post.slug}`} className="text-dubai-gold flex items-center hover:underline" target="_blank" rel="noopener noreferrer">
-          Read more <ArrowRight className="h-4 w-4 ml-1" />
+        <Link href={`/blog/${post.slug}`} className="text-[#cf4512] flex items-center hover:underline" target="_blank" rel="noopener noreferrer">
+          Read more<span className="sr-only">: {post.title}</span> <ArrowRight className="h-4 w-4 ml-1" aria-hidden="true" />
         </Link>
       </div>
     </m.div>
