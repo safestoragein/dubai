@@ -132,9 +132,10 @@ export default function Contact() {
               </div>
             </div>
             <div className={p.split2Photo} style={{ aspectRatio: "1672 / 941" }}>
-              {/* loading="lazy" on purpose: React preloads a non-lazy <img>, and every
-                  page that prefetches this route then downloads this picture too. */}
+              {/* This photo is the page's LCP element: it must load eagerly with high
+                  priority (it was lazy, which pushed mobile LCP to 7.4 s). */}
               <Image
+                priority
                 src="/landing/contact-photo.webp"
                 alt="A SafeStorage Dubai consultant helping a customer at the front desk"
                 width={1400}

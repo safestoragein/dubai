@@ -435,9 +435,13 @@ function Pagination({ currentPage, totalPages }: { currentPage: number; totalPag
 
 // Blog Post Card Component
 function BlogPostCard({ post, index }: { post: BlogPost; index: number }) {
+  // The first row of cards is above the fold on every screen and its first image is the
+  // page's LCP element. It must not start at opacity 0 (waiting for JS to animate it in)
+  // nor be lazy-loaded, or PageSpeed measures LCP only after hydration (5.8 s on mobile).
+  const aboveFold = index < 2
   return (
     <m.div
-      initial={{ opacity: 0, y: 20 }}
+      initial={aboveFold ? false : { opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       className="group"
@@ -450,7 +454,7 @@ function BlogPostCard({ post, index }: { post: BlogPost; index: number }) {
             fill
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 400px"
             className="object-cover transition-transform duration-300 group-hover:scale-105"
-            loading="lazy"
+            {...(index === 0 ? { priority: true } : aboveFold ? {} : { loading: "lazy" as const })}
           />
           {post.categories.length > 0 && (
             <Badge className="absolute top-3 left-3 bg-dubai-gold/90 text-white border-0">
