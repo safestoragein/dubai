@@ -14,8 +14,8 @@ import ViewportZoomReset from "@/components/viewport-zoom-reset"
 import MotionProvider from "@/components/motion-provider"
 import AdAttributionCapture from "@/components/ad-attribution-capture"
 import TapTracker from "@/components/tap-tracker"
-import Script from "next/script"
 import LeoWidgetLoader from "@/components/leo-widget-loader"
+import DeferredTags from "@/components/deferred-tags"
 import { allSchemas } from "@/lib/structured-data"
 
 // Optimize font loading
@@ -125,10 +125,7 @@ export default function RootLayout({
             __html: `(function(){try{var K="ss-heal";function heal(){try{if(sessionStorage.getItem(K))return;sessionStorage.setItem(K,"1")}catch(e){return}var u=new URL(location.href);u.searchParams.set("_r",Date.now());location.replace(u.toString())}window.addEventListener("error",function(e){var t=e.target,s=t&&(t.href||t.src)||"";if(t&&(t.tagName==="LINK"||t.tagName==="SCRIPT")&&s.indexOf("/_next/static/")>-1)heal()},true);window.addEventListener("load",function(){var ok=getComputedStyle(document.documentElement).getPropertyValue("--ss-css").trim()==="1";if(!ok)heal();else try{sessionStorage.removeItem(K)}catch(e){}})}catch(e){}})();`,
           }}
         />
-        {/* Preconnect to critical domains */}
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link rel="preconnect" href="https://www.googletagmanager.com" />
+        {/* Fonts are self-hosted by next/font; tag hosts load on first interaction, so no early preconnects. */}
 
         {/* DNS Prefetch for analytics */}
         <link rel="dns-prefetch" href="https://www.google-analytics.com" />
@@ -142,58 +139,17 @@ export default function RootLayout({
           }}
         />
 
-        {/* Google Tag Manager - Single consolidated script */}
-        <Script id="google-tag-manager" strategy="afterInteractive">
-          {`
-            (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-            new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-            'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-            })(window,document,'script','dataLayer','GTM-K7KV5SRX');
-          `}
-        </Script>
-
-        {/* Google Analytics - Consolidated */}
-        <Script src="https://www.googletagmanager.com/gtag/js?id=G-EHB5H09SGY" strategy="lazyOnload" />
-        <Script id="google-analytics-consolidated" strategy="lazyOnload">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-EHB5H09SGY');
-            // Google Ads: the UAE account only (the old India/UK account was
-            // removed 2026-11-02; conversion tracking moved here).
-            gtag('config', 'AW-18376343398');
-          `}
-        </Script>
-
-        {/* Microsoft Clarity - Deferred */}
-        <Script id="microsoft-clarity" strategy="lazyOnload">
-          {`
-            (function(c,l,a,r,i,t,y){
-              c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-              t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-              y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-            })(window, document, "clarity", "script", "sfah4ggsws");
-          `}
-        </Script>
-
-        {/* Meta Pixel Code */}
-        <Script id="meta-pixel" strategy="afterInteractive">
-          {`
-            !function(f,b,e,v,n,t,s)
-            {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-            n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-            if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-            n.queue=[];t=b.createElement(e);t.async=!0;
-            t.src=v;s=b.getElementsByTagName(e)[0];
-            s.parentNode.insertBefore(t,s)}(window, document,'script',
-            'https://connect.facebook.net/en_US/fbevents.js');
-            fbq('init', '1103687542190576');
-            fbq('track', 'PageView');
-          `}
-        </Script>
-        {/* End Meta Pixel Code */}
+        {/* Third-party tags (GTM, GA4/Ads, Clarity, Meta Pixel) are loaded by
+            <DeferredTags /> after the first interaction (or 10 s), keeping ~1.2 MB of
+            JavaScript off the critical path. This stub only creates the queues, so
+            events fired earlier (dataLayer pushes, page views, config calls) are replayed
+            when the real libraries arrive. IDs: GTM-K7KV5SRX, G-EHB5H09SGY,
+            AW-18376343398 (the UAE Ads account), Pixel 1103687542190576. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-EHB5H09SGY');gtag('config','AW-18376343398');window.clarity=window.clarity||function(){(window.clarity.q=window.clarity.q||[]).push(arguments)};!function(f,n){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[]}(window);fbq('init','1103687542190576');fbq('track','PageView');`,
+          }}
+        />
       </head>
       <body className={inter.className}>
         {/* Google Tag Manager (noscript) */}
@@ -237,6 +193,7 @@ export default function RootLayout({
                   lazyOnload keeps it out of the critical path - a chat launcher
                   has no business competing with the page for first paint. */}
               <LeoWidgetLoader />
+              <DeferredTags />
               <ViewportZoomReset />
               <AdAttributionCapture />
               <TapTracker />
