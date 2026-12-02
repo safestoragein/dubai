@@ -1470,6 +1470,7 @@ export default function QuotePage() {
                     <div className="space-y-2">
                       <Label className="text-sm font-semibold text-slate-700">Full Name *</Label>
                       <Input
+                        aria-label="Full name"
                         placeholder="Full name"
                         value={formData.fullName}
                         onChange={(e) => setFormData({ ...formData, fullName: e.target.value })}
@@ -1484,6 +1485,7 @@ export default function QuotePage() {
                         inputMode="tel"
                         autoComplete="tel"
                         maxLength={20}
+                        aria-label="Phone number"
                         placeholder="Phone number"
                         value={formData.phone}
                         // Strip letters as they are typed — a bare type="tel" let a
@@ -1499,7 +1501,8 @@ export default function QuotePage() {
                     <Label className="text-sm font-semibold text-slate-700">Email Address *</Label>
                     <Input
                       type="email"
-                      placeholder="Email address"
+                      aria-label="Email address"
+                        placeholder="Email address"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                       className="h-12 border-2 border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 rounded-lg"

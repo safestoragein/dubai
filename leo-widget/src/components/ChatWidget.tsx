@@ -694,7 +694,7 @@ export function ChatWidget() {
               dismissTeaser();
             }}
             aria-label="Dismiss"
-            className="absolute top-1.5 right-1.5 w-5 h-5 rounded-full text-gray-400 hover:text-gray-700 text-xs leading-none"
+            className="absolute top-1.5 right-1.5 w-6 h-6 rounded-full text-gray-400 hover:text-gray-700 text-xs leading-none"
           >
             ×
           </button>

@@ -101,7 +101,9 @@
   transform: translateY(-2px);
 }
 .btnAccent {
-  background: var(--accent);
+  /* #cf4512 (not the logo orange #ee5824): white text on #ee5824 is only 3.5:1,
+     below the 4.5:1 WCAG AA minimum; this is 4.65:1 and still reads as the brand orange. */
+  background: #cf4512;
   color: #fff;
 }
 .btnAccent:hover {

@@ -135,7 +135,7 @@ export default function BlogSidebar({ popularPosts, recommendedPosts }: BlogSide
         </p>
         <form className="space-y-3">
           <Input
-            placeholder="Your email address"
+            aria-label="Your email address" placeholder="Your email address"
             type="email"
             className="bg-white/10 border-white/20 text-white placeholder:text-white/50 focus:border-dubai-gold focus:ring-dubai-gold/20"
           />

@@ -207,7 +207,7 @@ export default function BlogPage({
           <div className="relative mb-10">
             <Input
               type="text"
-              placeholder="Search articles..."
+              aria-label="Search articles" placeholder="Search articles..."
               className="pl-10 pr-10 py-6 text-base"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
@@ -338,7 +338,7 @@ export default function BlogPage({
             <div className="space-y-3">
               <Input
                 type="email"
-                placeholder="Your email address"
+                aria-label="Your email address" placeholder="Your email address"
                 className="bg-white/10 border-white/20 text-white placeholder:text-white/50"
               />
               <Button className="w-full bg-dubai-gold hover:bg-dubai-darkgold text-white">Subscribe</Button>
