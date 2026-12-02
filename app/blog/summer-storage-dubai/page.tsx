@@ -164,7 +164,7 @@ export default function SummerStorageDubaiPage() {
               <p className="text-white/80 mb-6">May-June is our busiest period. Book your pickup slot early to secure your preferred date before leaving for summer.</p>
               <div className="flex flex-wrap gap-4 justify-center">
                 <Link href="https://safestorage.ae/get-quote">
-                  <Button className="bg-dubai-gold hover:bg-dubai-darkgold text-white px-8 py-3 text-lg">Get a Summer Storage Quote</Button>
+                  <Button className="bg-[#cf4512] hover:bg-[#b83b0b] text-white px-8 py-3 text-lg">Get a Summer Storage Quote</Button>
                 </Link>
                 <a href="tel:+971505773388">
                   <Button variant="outline" className="border-white text-white hover:bg-white hover:text-dubai-navy px-8 py-3">

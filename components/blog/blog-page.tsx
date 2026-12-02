@@ -313,7 +313,7 @@ export default function BlogPage({
             <div className="flex flex-wrap gap-2">
               <Badge
                 variant="outline"
-                className={`cursor-pointer transition-colors ${selectedCategory === "all" ? "bg-dubai-gold text-white border-dubai-gold" : "hover:bg-dubai-gold/10 hover:text-dubai-gold"}`}
+                className={`cursor-pointer transition-colors ${selectedCategory === "all" ? "bg-[#cf4512] text-white border-dubai-gold" : "hover:bg-dubai-gold/10 hover:text-dubai-gold"}`}
                 onClick={() => setSelectedCategory("all")}
               >
                 All
@@ -322,7 +322,7 @@ export default function BlogPage({
                 <Badge
                   key={category}
                   variant="outline"
-                  className={`cursor-pointer transition-colors ${selectedCategory === category ? "bg-dubai-gold text-white border-dubai-gold" : "hover:bg-dubai-gold/10 hover:text-dubai-gold"}`}
+                  className={`cursor-pointer transition-colors ${selectedCategory === category ? "bg-[#cf4512] text-white border-dubai-gold" : "hover:bg-dubai-gold/10 hover:text-dubai-gold"}`}
                   onClick={() => setSelectedCategory(category)}
                 >
                   {category}
@@ -341,7 +341,7 @@ export default function BlogPage({
                 aria-label="Your email address" placeholder="Your email address"
                 className="bg-white/10 border-white/20 text-white placeholder:text-white/50"
               />
-              <Button className="w-full bg-dubai-gold hover:bg-dubai-darkgold text-white">Subscribe</Button>
+              <Button className="w-full bg-[#cf4512] hover:bg-[#b83b0b] text-white">Subscribe</Button>
             </div>
           </div>
         </div>
@@ -381,7 +381,7 @@ function Pagination({ currentPage, totalPages }: { currentPage: number; totalPag
   const linkClass =
     "inline-flex h-10 min-w-10 items-center justify-center rounded-md border px-3 text-sm transition-colors"
   const idle = "border-gray-200 text-dubai-navy hover:border-dubai-gold hover:text-dubai-gold"
-  const active = "border-dubai-gold bg-dubai-gold text-white pointer-events-none"
+  const active = "border-dubai-gold bg-[#cf4512] text-white pointer-events-none"
 
   return (
     <nav aria-label="Blog pagination" className="mt-12 flex flex-wrap items-center justify-center gap-2">

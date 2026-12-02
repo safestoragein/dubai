@@ -44,7 +44,7 @@ export default function ServicesPage() {
             >
               <Button
                 size="lg"
-                className="bg-dubai-gold hover:bg-dubai-darkgold text-white text-lg px-8 py-6"
+                className="bg-[#cf4512] hover:bg-[#b83b0b] text-white text-lg px-8 py-6"
                 asChild
               >
                 <Link href="/get-quote">
@@ -128,7 +128,7 @@ export default function ServicesPage() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button
                 size="lg"
-                className="bg-dubai-gold hover:bg-dubai-darkgold text-white text-lg px-8 py-6"
+                className="bg-[#cf4512] hover:bg-[#b83b0b] text-white text-lg px-8 py-6"
                 asChild
               >
                 <Link href="/get-quote">Get a Free Quote</Link>

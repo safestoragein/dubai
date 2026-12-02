@@ -33,7 +33,7 @@ export default function BlogSidebar({ popularPosts, recommendedPosts }: BlogSide
             onChange={(e) => setSearchQuery(e.target.value)}
             className="border-dubai-navy/20 focus:border-dubai-gold focus:ring-dubai-gold/20"
           />
-          <Button className="bg-dubai-gold hover:bg-dubai-darkgold text-white">
+          <Button className="bg-[#cf4512] hover:bg-[#b83b0b] text-white">
             <Search className="h-4 w-4" />
           </Button>
         </div>
@@ -139,7 +139,7 @@ export default function BlogSidebar({ popularPosts, recommendedPosts }: BlogSide
             type="email"
             className="bg-white/10 border-white/20 text-white placeholder:text-white/50 focus:border-dubai-gold focus:ring-dubai-gold/20"
           />
-          <Button className="w-full bg-dubai-gold hover:bg-dubai-darkgold text-white">Subscribe</Button>
+          <Button className="w-full bg-[#cf4512] hover:bg-[#b83b0b] text-white">Subscribe</Button>
         </form>
       </m.div>
     </aside>

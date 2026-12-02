@@ -179,7 +179,7 @@ export default function Header() {
           </a>
           <Button
             size="default"
-            className="bg-dubai-gold hover:bg-dubai-darkgold text-white border border-dubai-gold/20"
+            className="bg-[#cf4512] hover:bg-[#b83b0b] text-white border border-dubai-gold/20"
             asChild
           >
             <Link href="/get-quote">Get Free Quote</Link>
@@ -251,7 +251,7 @@ export default function Header() {
                   <CountrySwitcher className="mt-1" />
                   {/* Renders nothing outside /ar — no empty wrapper left behind. */}
                   <LanguageToggle className="w-full justify-center mt-1" />
-                  <Button className="w-full bg-dubai-gold hover:bg-dubai-darkgold text-white py-6" asChild>
+                  <Button className="w-full bg-[#cf4512] hover:bg-[#b83b0b] text-white py-6" asChild>
                     <Link href="/get-quote">Get Your Free Quote</Link>
                   </Button>
                 </div>

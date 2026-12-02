@@ -9,7 +9,7 @@ export default function BlogNotFound() {
       <p className="text-lg text-dubai-navy/70 mb-8 max-w-md">
         The blog post you're looking for doesn't exist or has been moved.
       </p>
-      <Button className="bg-dubai-gold hover:bg-dubai-darkgold text-white" asChild>
+      <Button className="bg-[#cf4512] hover:bg-[#b83b0b] text-white" asChild>
         <Link href="/blog">
           <ArrowLeft className="mr-2 h-4 w-4" />
           Back to Blog

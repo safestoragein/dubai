@@ -70,7 +70,7 @@ export default function MobileStorageDubaiPage() {
                 { step: "04", title: "We Deliver Back", desc: "When you're ready, we bring everything back — delivered and placed in your new location as directed." },
               ].map((s) => (
                 <div key={s.step} className="text-center p-4 bg-slate-50 rounded-xl border border-gray-200">
-                  <div className="w-12 h-12 bg-dubai-gold rounded-full flex items-center justify-center text-white font-bold mx-auto mb-3">{s.step}</div>
+                  <div className="w-12 h-12 bg-[#cf4512] rounded-full flex items-center justify-center text-white font-bold mx-auto mb-3">{s.step}</div>
                   <h3 className="font-bold text-dubai-navy mb-2">{s.title}</h3>
                   <p className="text-gray-600 text-xs">{s.desc}</p>
                 </div>
@@ -141,7 +141,7 @@ export default function MobileStorageDubaiPage() {
               <p className="text-white/80 mb-6">Available 7 days a week across all Dubai areas. Door-to-Door pickup, professional wrapping, secure storage.</p>
               <div className="flex flex-wrap gap-4 justify-center">
                 <Link href="https://safestorage.ae/get-quote">
-                  <Button className="bg-dubai-gold hover:bg-dubai-darkgold text-white px-8 py-3 text-lg">Book Door-to-door Pickup</Button>
+                  <Button className="bg-[#cf4512] hover:bg-[#b83b0b] text-white px-8 py-3 text-lg">Book Door-to-door Pickup</Button>
                 </Link>
                 <a href="tel:+971505773388">
                   <Button variant="outline" className="border-white text-white hover:bg-white hover:text-dubai-navy px-8 py-3">

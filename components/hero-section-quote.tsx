@@ -270,7 +270,7 @@ export default function HeroSectionQuote() {
             <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
               <Button
                 size="lg"
-                className="bg-dubai-gold hover:bg-dubai-darkgold text-white text-base md:text-lg px-6 md:px-8 w-full sm:w-auto"
+                className="bg-[#cf4512] hover:bg-[#b83b0b] text-white text-base md:text-lg px-6 md:px-8 w-full sm:w-auto"
                 asChild
               >
                 <Link href="/get-quote">

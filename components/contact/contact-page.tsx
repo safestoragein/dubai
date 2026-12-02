@@ -100,7 +100,7 @@ export default function ContactPage() {
               <div className="pt-4">
                 <Button
                   size="lg"
-                  className="bg-dubai-gold hover:bg-dubai-darkgold text-white"
+                  className="bg-[#cf4512] hover:bg-[#b83b0b] text-white"
                   asChild
                 >
                   <a href={env.PHONE_LINK}>
@@ -387,7 +387,7 @@ export default function ContactPage() {
                 placeholder="Enter your email"
                 className="sm:flex-1 border-dubai-navy/20 focus:border-dubai-gold focus:ring-dubai-gold/20"
               />
-              <Button className="bg-dubai-gold hover:bg-dubai-darkgold text-white">Subscribe</Button>
+              <Button className="bg-[#cf4512] hover:bg-[#b83b0b] text-white">Subscribe</Button>
             </div>
           </div>
         </div>
@@ -417,7 +417,7 @@ export default function ContactPage() {
             </p>
             <Button
               size="lg"
-              className="text-lg bg-dubai-gold hover:bg-dubai-darkgold text-white"
+              className="text-lg bg-[#cf4512] hover:bg-[#b83b0b] text-white"
               asChild
             >
               <a href={env.PHONE_LINK}>

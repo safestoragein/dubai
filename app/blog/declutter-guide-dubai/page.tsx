@@ -157,7 +157,7 @@ export default function DeclutterGuideDubaiPage() {
               <p className="text-white/80 mb-6">Pay only for the space you use. Door-to-Door pickup. No long-term commitment. Store while you declutter — decide later without pressure.</p>
               <div className="flex flex-wrap gap-4 justify-center">
                 <Link href="https://safestorage.ae/get-quote">
-                  <Button className="bg-dubai-gold hover:bg-dubai-darkgold text-white px-8 py-3 text-lg">Get a Free Quote</Button>
+                  <Button className="bg-[#cf4512] hover:bg-[#b83b0b] text-white px-8 py-3 text-lg">Get a Free Quote</Button>
                 </Link>
                 <a href="tel:+971505773388">
                   <Button variant="outline" className="border-white text-white hover:bg-white hover:text-dubai-navy px-8 py-3">

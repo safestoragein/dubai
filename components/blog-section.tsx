@@ -92,7 +92,7 @@ export default function BlogSection() {
         </div>
 
         <div className="flex justify-center">
-          <Button size="lg" className="bg-dubai-gold hover:bg-dubai-darkgold text-white" asChild>
+          <Button size="lg" className="bg-[#cf4512] hover:bg-[#b83b0b] text-white" asChild>
             <Link href="/blog">
               View All Articles
               <ArrowRight className="ml-2 h-5 w-5" />

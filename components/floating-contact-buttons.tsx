@@ -71,7 +71,7 @@ export default function FloatingContactButtons() {
               className={`w-14 h-14 rounded-full shadow-lg flex items-center justify-center transition-colors ${
                 isExpanded
                   ? "bg-red-600 hover:bg-red-700 text-white"
-                  : "bg-dubai-gold hover:bg-dubai-darkgold text-white"
+                  : "bg-[#cf4512] hover:bg-[#b83b0b] text-white"
               }`}
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.9 }}

@@ -99,7 +99,7 @@ export default function CommentSection({ postId }: CommentSectionProps) {
             onChange={(e) => setNewComment(e.target.value)}
             className="min-h-[80px]"
           />
-          <Button onClick={handleSubmitComment} className="self-end bg-dubai-gold hover:bg-dubai-darkgold text-white">
+          <Button onClick={handleSubmitComment} className="self-end bg-[#cf4512] hover:bg-[#b83b0b] text-white">
             <Send className="h-4 w-4 mr-2" />
             Post
           </Button>
