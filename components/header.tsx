@@ -172,7 +172,7 @@ export default function Header() {
             href={env.WHATSAPP_LINK}
             target="_blank"
             rel="noopener noreferrer nofollow"
-            className="flex items-center space-x-2 bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded transition-colors"
+            className="flex items-center space-x-2 bg-green-700 hover:bg-green-800 text-white px-4 py-2 rounded transition-colors"
           >
             <MessageCircle className="h-5 w-5" />
             <span className="font-medium text-sm">WhatsApp</span>
@@ -243,7 +243,7 @@ export default function Header() {
                     href={env.WHATSAPP_LINK}
                     target="_blank"
                     rel="noopener noreferrer nofollow"
-                    className="flex items-center justify-center space-x-2 bg-green-600 hover:bg-green-700 text-white px-4 py-3 rounded transition-colors"
+                    className="flex items-center justify-center space-x-2 bg-green-700 hover:bg-green-800 text-white px-4 py-3 rounded transition-colors"
                   >
                     <MessageCircle className="h-5 w-5" />
                     <span className="font-medium">WhatsApp Us</span>
