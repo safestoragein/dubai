@@ -188,6 +188,14 @@ export function ChatWidget() {
     };
   }, [open, onQuotePage]);
 
+  // Phone name tag ("Storo · Get a quote"): shown for 6 s after load, then it fades away
+  // and only the launcher remains.
+  const [tag, setTag] = useState(true);
+  useEffect(() => {
+    const t = window.setTimeout(() => setTag(false), 6000);
+    return () => window.clearTimeout(t);
+  }, []);
+
   const dismissTeaser = () => {
     setTeaser(false);
     rememberTeaserSeen();
@@ -724,7 +732,7 @@ export function ChatWidget() {
         )}
         {/* Phones only: the greeting bubble is off there, so a small name tag beside the
             launcher tells visitors this is Storo and that it can give a quote. */}
-        {mobile && !open && (
+        {mobile && !open && tag && (
           <button
             onClick={() => {
               dismissTeaser();
