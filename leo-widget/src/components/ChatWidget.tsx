@@ -323,23 +323,28 @@ export function ChatWidget() {
               ? // Full-screen sheet. `fixed` escapes this container's
                 // bottom-24/right-5 offset, which is what pushed the panel off
                 // the right edge of a phone.
-                "fixed w-full bg-white shadow-2xl flex flex-col overflow-hidden"
+                "fixed bg-white rounded-2xl border border-gray-200 shadow-2xl flex flex-col overflow-hidden"
               : "relative mb-3 w-[400px] max-w-[calc(100vw-2.5rem)] h-[720px] max-h-[calc(100vh-7.5rem-var(--ss-inset,0px))] bg-white rounded-2xl shadow-2xl flex flex-col overflow-hidden border border-gray-200"
           }
           style={
             mobile
               ? {
-                  // Sized and positioned from the VISUAL viewport so the
-                  // keyboard shrinks the panel instead of covering its bottom
-                  // half. Falls back to dvh (then vh) where the API is absent.
-                  top: viewport ? viewport.top : 0,
-                  left: viewport ? viewport.left : 0,
-                  // Width from the VISUAL viewport too, not just height. If the
-                  // page is zoomed — by a pinch, or by iOS on a focused input —
-                  // the layout viewport is wider than what can actually be
-                  // seen, and a full-width sheet runs off the right edge.
-                  width: viewport ? viewport.w : undefined,
-                  height: viewport ? viewport.h : "100dvh",
+                  // A centred card of fixed width, not a full-screen sheet. The
+                  // messages scroll inside it. Sized from the VISUAL viewport so
+                  // the keyboard shrinks the card instead of covering its bottom
+                  // half; falls back to dvh where the API is absent.
+                  ...(() => {
+                    const vw = viewport ? viewport.w : window.innerWidth;
+                    const vh = viewport ? viewport.h : window.innerHeight;
+                    const w = Math.min(360, vw - 24);
+                    const h = Math.min(560, vh - 24);
+                    return {
+                      width: w,
+                      height: h,
+                      top: (viewport ? viewport.top : 0) + (vh - h) / 2,
+                      left: (viewport ? viewport.left : 0) + (vw - w) / 2,
+                    };
+                  })(),
                 }
               : undefined
           }
