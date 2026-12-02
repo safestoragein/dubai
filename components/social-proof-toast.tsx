@@ -26,6 +26,10 @@ export default function SocialProofToast() {
   const [todayCount, setTodayCount] = useState(10)
 
   useEffect(() => {
+    // Phones: the toast lands on top of the Storo chat bubble, the WhatsApp button and the sticky
+    // call/quote bar all at once, which confused visitors. It stays on tablets and desktops.
+    if (typeof window.matchMedia === "function" && window.matchMedia("(max-width: 640px)").matches) return
+
     // Check localStorage — only show once every 2 hours
     try {
       const last = localStorage.getItem("sp_last_shown")

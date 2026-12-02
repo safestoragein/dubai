@@ -665,7 +665,9 @@ export function ChatWidget() {
 
       {/* The nudge. Clicking it opens the chat — someone who reads it and taps
           is asking for the conversation, so make the whole thing the target. */}
-      {teaser && !open && !onQuotePage && (
+      {/* Not on phones: there it stacks with the WhatsApp button and the sticky bar and
+          reads as clutter. The launcher itself (with its pulsing ring) stays. */}
+      {teaser && !open && !onQuotePage && !mobile && (
         <div
           className={`relative mb-2 ml-auto w-[228px] ${
             teaserLeaving ? "storo-teaser-out" : "storo-teaser-in"
