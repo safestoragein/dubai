@@ -258,13 +258,13 @@ export default function AlQusaisPage() {
             </div>
             <div className={p.split2Photo} style={{ aspectRatio: "1400 / 788" } as CSSProperties}>
               <Image
+                priority
                 src="/landing/al-qusais-hero.webp"
                 alt="A SafeStorage crew loading boxes into the van, with racked cartons in the warehouse behind them"
                 width={1400}
                 height={788}
                 sizes="(max-width: 900px) 94vw, 50vw"
                 quality={85}
-                loading="eager"
               />
               <div className={s.heroRating}>
                 <strong>4.9★</strong>

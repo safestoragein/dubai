@@ -181,13 +181,13 @@ export default function FurnitureStoragePage() {
             </div>
             <div className={p.split2Photo} style={{ aspectRatio: "1672 / 941" } as CSSProperties}>
               <Image
+                priority
                 src="/landing/furniture-storage-hero.webp"
                 alt="A SafeStorage crew wrapping a sofa at a customer's door in Dubai"
                 width={1672}
                 height={941}
                 sizes="(max-width: 900px) 94vw, 50vw"
                 quality={85}
-                loading="eager"
               />
               <div className={s.heroRating}>
                 <strong>4.9★</strong>

@@ -260,13 +260,13 @@ export default function TopPlacesDubai2026() {
             </div>
             <div className={p.split2Photo} style={{ aspectRatio: "1730 / 909" }}>
               <Image
+                priority
                 src="/landing/best-places-photo.webp"
                 alt="Best places in Dubai — the Burj Khalifa, Palm Jumeirah, Museum of the Future, the Marina, Miracle Garden and Global Village"
                 width={1400}
                 height={736}
                 sizes="(max-width: 900px) 94vw, 50vw"
                 quality={85}
-                loading="eager"
               />
               <div className={s.heroRating}>
                 <strong>4.9★</strong>

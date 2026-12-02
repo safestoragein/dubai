@@ -375,13 +375,13 @@ export default function FAQPage() {
             </div>
             <div className={p.split2Photo} style={{ aspectRatio: "1774 / 887" }}>
               <Image
+                priority
                 src="/landing/faq-photo.webp"
                 alt="A SafeStorage Dubai consultant answering a customer's storage questions"
                 width={1400}
                 height={700}
                 sizes="(max-width: 900px) 94vw, 50vw"
                 quality={85}
-                loading="eager"
               />
               <div className={s.heroRating}>
                 <strong>4.9★</strong>

@@ -172,13 +172,13 @@ export default function DubaiMarinaPage() {
               <picture>
                 <source media="(max-width: 640px)" srcSet="/landing/dubai-marina-hero-m.webp" />
                 <Image
+                priority
                   src="/landing/dubai-marina-hero-side.webp"
                   alt="SafeStorage movers collecting boxes from a Dubai Marina apartment"
                   width={1400}
                   height={733}
                   sizes="(max-width: 900px) 94vw, 50vw"
                   quality={85}
-                  loading="eager"
                 />
               </picture>
               <div className={s.heroRating}>

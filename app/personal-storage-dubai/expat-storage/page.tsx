@@ -253,13 +253,13 @@ export default function ExpatLeavingUAEPage() {
             </div>
             <div className={p.split2Photo} style={{ aspectRatio: "1670 / 941" }}>
               <Image
+                priority
                 src="/landing/expat-photo.webp"
                 alt="A SafeStorage Dubai crew collecting an expat's belongings from a Dubai apartment"
                 width={1400}
                 height={789}
                 sizes="(max-width: 900px) 94vw, 50vw"
                 quality={85}
-                loading="eager"
               />
               <div className={s.heroRating}>
                 <strong>4.9★</strong>

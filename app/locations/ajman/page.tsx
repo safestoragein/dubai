@@ -224,13 +224,13 @@ export default function AjmanPage() {
             </div>
             <div className={p.split2Photo} style={{ aspectRatio: "1400 / 788" } as CSSProperties}>
               <Image
+                priority
                 src="/landing/ajman-hero.webp"
                 alt="A family on their balcony above the water reading a storage quote, with packed SafeStorage boxes beside them"
                 width={1400}
                 height={788}
                 sizes="(max-width: 900px) 94vw, 50vw"
                 quality={85}
-                loading="eager"
               />
               <div className={s.heroRating}>
                 <strong>4.9★</strong>

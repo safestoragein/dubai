@@ -220,13 +220,13 @@ export default function ProhibitedItemsPage() {
             </div>
             <div className={p.split2Photo} style={{ aspectRatio: "1734 / 907" } as CSSProperties}>
               <Image
+                priority
                 src="/landing/prohibited-items-hero.webp"
                 alt="The nine groups SafeStorage cannot store: liquids and chemicals, food, flammables and gas, weapons, drugs, paints, animals, valuables and cash"
                 width={1734}
                 height={907}
                 sizes="(max-width: 900px) 94vw, 50vw"
                 quality={85}
-                loading="eager"
               />
               <div className={s.heroRating}>
                 <strong>4.9★</strong>

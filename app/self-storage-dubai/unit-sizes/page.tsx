@@ -205,13 +205,13 @@ export default function UnitSizesPage() {
             </div>
             <div className={p.split2Photo} style={{ aspectRatio: "1774 / 887" }}>
               <Image
+                priority
                 src="/landing/unit-sizes-photo.webp"
                 alt="SafeStorage Dubai storage bays labelled 30, 60–90, 120–150 and 240–270 sq ft"
                 width={1400}
                 height={700}
                 sizes="(max-width: 900px) 94vw, 50vw"
                 quality={85}
-                loading="eager"
               />
               <div className={s.heroRating}>
                 <strong>4.9★</strong>

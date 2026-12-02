@@ -109,13 +109,13 @@ export default function LocationsPage() {
             </div>
             <div className={p.split2Photo} style={{ aspectRatio: "1774 / 887" } as CSSProperties}>
               <Image
+                priority
                 src="/landing/locations-photo.webp"
                 alt="SafeStorage crew collecting boxes and furniture across the UAE"
                 width={1400}
                 height={700}
                 sizes="(max-width: 900px) 94vw, 50vw"
                 quality={85}
-                loading="eager"
               />
               <div className={s.heroRating}>
                 <strong>4.9★</strong>
