@@ -391,7 +391,7 @@ export default function FAQPage() {
           </div>
         </section>
 
-        <LandingTrust />
+        <LandingTrust uae />
 
         {/* every category, its own short accordion */}
         {faqCategories.map((c, i) => (

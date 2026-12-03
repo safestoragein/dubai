@@ -50,7 +50,7 @@ export function LandingCompare() {
         <p>Compare our services with other storage providers — side by side, feature by feature.</p>
       </div>
 
-      <div className={s.vs} role="table" aria-label="SafeStorage Dubai compared with other storage providers">
+      <div className={s.vs} role="table" aria-label="SafeStorage UAE compared with other storage providers">
         {/* the raised SafeStorage column sits behind its cells */}
         <div className={s.vsHighlight} aria-hidden="true" />
 
@@ -61,7 +61,7 @@ export function LandingCompare() {
           <div className={`${s.vsCell} ${s.vsHeadUs}`} role="columnheader">
             <span className={s.vsRibbon}>Recommended</span>
             <b>SafeStorage</b>
-            <small>Dubai</small>
+            <small>UAE</small>
           </div>
           <div className={`${s.vsCell} ${s.vsHeadThem}`} role="columnheader">
             <b>Other</b>

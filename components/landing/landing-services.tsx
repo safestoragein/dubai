@@ -54,14 +54,14 @@ const services = [
   },
 ]
 
-export function LandingServices() {
+export function LandingServices({ uae = false }: { uae?: boolean } = {}) {
   return (
     <section className={`${s.section} ${s.wrap}`} id="services">
       <div className={s.howHead}>
         <div>
           <span className={s.howEyebrow}>Our services</span>
           <h2>
-            Storage solutions for <em>every need in Dubai.</em>
+            Storage solutions for <em>{uae ? "every need in the UAE." : "every need in Dubai."}</em>
           </h2>
         </div>
         <p>
@@ -151,6 +151,7 @@ const steps = [
     icon: <IcoDoor />,
     title: "Doorstep Pickup",
     body: "Our team arrives anywhere in Dubai, wraps what needs wrapping and loads everything for you.",
+    bodyUae: "Our team arrives anywhere in the UAE, wraps what needs wrapping and loads everything for you.",
     short: "We pack and collect from your door.",
   },
   {
@@ -277,7 +278,10 @@ function JourneyScene() {
 export function LandingSteps({
   ctaHref = "/get-quote",
   showMore = true,
+  uae = false,
 }: {
+  /** Common (UAE-wide) pages pass this to swap the Dubai wording. */
+  uae?: boolean
   /** Where the closing button goes. Landing pages with their own form pass "#quote". */
   ctaHref?: string
   /** The "See the full process" link; landing pages that must keep the visitor on the form hide it. */
@@ -338,7 +342,7 @@ export function LandingSteps({
                 </span>
                 <span className={j.jstepNum}>{String(i + 1).padStart(2, "0")}</span>
                 <h3 className={j.jstepTitle}>{step.title}</h3>
-                <p className={j.jstepText}>{step.body}</p>
+                <p className={j.jstepText}>{uae && step.bodyUae ? step.bodyUae : step.body}</p>
                 {/* phone copy — one short line (the full sentence is desktop-only) */}
                 <p className={j.jstepShort}>{step.short}</p>
               </li>
@@ -366,14 +370,14 @@ export function LandingSteps({
  * WHY SAFESTORAGE — comp's dark band. Four differentiators drawn from
  * the old why-choose-us grid.
  * ------------------------------------------------------------------ */
-const feats = [
-  { icon: "🚚", tag: "Anywhere Dubai", title: "Door-to-door Service", body: "We pack, load and move your items. No van hire, no heavy lifting." },
+const feats = (uae: boolean) => [
+  { icon: "🚚", tag: uae ? "Anywhere in the UAE" : "Anywhere Dubai", title: "Door-to-door Service", body: "We pack, load and move your items. No van hire, no heavy lifting." },
   { icon: "👤", tag: "Personal Expert", title: "Dedicated Storage Consultant", body: "One personal contact from booking to retrieval. No call centres." },
   { icon: "🏷️", tag: "No Hidden Fees", title: "Transparent Pricing", body: "What we quote is what you pay, backed by a price-match guarantee." },
   { icon: "⚡", tag: "Book by 12 PM", title: "Same-Day Pickup Available", body: "Confirm before 12 PM and we collect the same day across Dubai." },
   { icon: "📅", tag: "No Lock-In", title: "Flexible Monthly Plans", body: "Store for a month or two years. Change plans with 48 hours' notice." },
   { icon: "📹", tag: "Round the Clock", title: "24/7 CCTV Monitoring", body: "Cameras watch every entry, corridor and storage zone, day and night." },
-  { icon: "📍", tag: "All Areas", title: "Multiple Dubai Locations", body: "Facilities across the UAE, with pickup and delivery in every Dubai area." },
+  { icon: "📍", tag: "All Areas", title: uae ? "UAE-Wide Pickup" : "Multiple Dubai Locations", body: uae ? "We collect from Dubai, Abu Dhabi, Sharjah, Ajman, Al Ain, Ras Al Khaimah and Fujairah and store at our Dubai facility." : "Facilities across the UAE, with pickup and delivery in every Dubai area." },
   { icon: "✨", tag: "Certified Clean", title: "Pest-Free, Clean Environment", body: "Regular pest control and sealed units keep out dust and moisture." },
   { icon: "📋", tag: "Full Visibility", title: "Inventory Management", body: "Every item photographed at pickup. Check your list anytime on WhatsApp." },
 ]
@@ -386,7 +390,7 @@ const stats = [
   { v: "24/7", label: ["Security", "monitoring"] },
 ]
 
-export function LandingWhy() {
+export function LandingWhy({ uae = false }: { uae?: boolean } = {}) {
   return (
     <section className={s.wrap} id="why">
       <div className={`${s.darkBand} ${s.whyBand}`}>
@@ -404,7 +408,7 @@ export function LandingWhy() {
           </p>
         </div>
         <FeatScroller>
-          {feats.map((f) => (
+          {feats(uae).map((f) => (
             <div className={s.feat} key={f.title}>
               <span className={s.featTag}>{f.tag}</span>
               <div className={s.featIcon} aria-hidden="true">

@@ -24,18 +24,18 @@ export function LandingTypes() {
         <div>
           <span className={s.howEyebrow}>Who we help</span>
           <h2>
-            Who uses <em>SafeStorage in Dubai?</em>
+            Who uses <em>SafeStorage in the UAE?</em>
           </h2>
           <p className={s.splitBlurb}>
             From families renovating villas to e-commerce sellers outgrowing their apartments —
-            SafeStorage serves every kind of storage need across Dubai.
+            SafeStorage serves every kind of storage need across the UAE.
           </p>
           {/* the owner's picture, exactly as they saved it (2026-09-21): no crop, no edit */}
           <div
             className={s.skylineCard}
             style={{ backgroundImage: 'url("/landing/who-uses-plain-v2.webp")', backgroundPosition: "center", aspectRatio: "1434 / 907" }}
             role="img"
-            aria-label="Residents, business owners, expat families, students, vehicle owners and travellers who use SafeStorage in Dubai"
+            aria-label="Residents, business owners, expat families, students, vehicle owners and travellers who use SafeStorage in the UAE"
           />
         </div>
         <HomeReveal className={`${s.typeList} ${f.in}`}>

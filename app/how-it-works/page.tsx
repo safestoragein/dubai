@@ -173,7 +173,7 @@ export default function HowItWorks() {
           </div>
         </section>
 
-        <LandingTrust />
+        <LandingTrust uae />
 
         {/* THE PROCESS IN DETAIL — the owner's step photos */}
         <section className={`${s.section} ${s.wrap}`} id="process" style={{ paddingTop: 0 }}>
@@ -273,7 +273,7 @@ export default function HowItWorks() {
           callLabel="Call Now"
         />
 
-        <LandingConnect />
+        <LandingConnect uae />
       </div>
     </>
   )

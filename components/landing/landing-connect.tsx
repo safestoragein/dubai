@@ -15,7 +15,7 @@ import s from "./landing.module.css"
  * ------------------------------------------------------------------ */
 type Status = "idle" | "sending" | "ok" | "error"
 
-export function LandingConnect() {
+export function LandingConnect({ uae = false }: { uae?: boolean } = {}) {
   const [status, setStatus] = useState<Status>("idle")
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
@@ -138,7 +138,7 @@ export function LandingConnect() {
             )}
             {status === "idle" && (
               <p className={s.formNote}>
-                Door-to-door pickup anywhere in Dubai · No long-term contract · Pricing
+                Door-to-door pickup anywhere in {uae ? "the UAE" : "Dubai"} · No long-term contract · Pricing
               </p>
             )}
           </form>

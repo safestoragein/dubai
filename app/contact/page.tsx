@@ -185,7 +185,7 @@ export default function Contact() {
           </HomeReveal>
         </section>
 
-        <LandingTrust />
+        <LandingTrust uae />
 
         {/* MESSAGE + MAP */}
         <section className={`${s.section} ${s.wrap}`} id="message">

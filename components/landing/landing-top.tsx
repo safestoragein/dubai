@@ -17,7 +17,7 @@ import s from "./landing.module.css"
  *  and the rating card are live text again. */
 const HERO_IMAGE = "/landing/hero-dubai-skyline.jpg"
 
-export function LandingHero({ h1 }: { h1?: string } = {}) {
+export function LandingHero({ h1, uae = false }: { h1?: string; uae?: boolean } = {}) {
   // The skyline is a CSS background (--hero-img) and is the page's LCP element, so
   // the browser would only find it after the stylesheet loads. Preloading it with
   // high priority starts the download with the HTML.
@@ -34,7 +34,7 @@ export function LandingHero({ h1 }: { h1?: string } = {}) {
             <h1>{h1}</h1>
           ) : (
             <h1>
-              Dubai&apos;s Most Trusted <em>Storage Partner</em>
+              {uae ? <>The UAE&apos;s Most Trusted</> : <>Dubai&apos;s Most Trusted</>} <em>Storage Partner</em>
             </h1>
           )}
           <div className={s.heroSlogan}>For anything you care..!</div>
@@ -42,8 +42,9 @@ export function LandingHero({ h1 }: { h1?: string } = {}) {
               rental, no heavy lifting, carton-to-villa) is covered by the steps
               and the Why band further down. */}
           <p>
-            Door-to-door pickup and delivery across Dubai. Secure, clean storage with
-            no lock-in.
+            {uae
+              ? "Door-to-door pickup and delivery across the UAE, stored at our secure Dubai facility. Clean storage with no lock-in."
+              : "Door-to-door pickup and delivery across Dubai. Secure, clean storage with no lock-in."}
           </p>
           <div className={s.heroCta}>
             <Link className={`${s.btn} ${s.btnAccent}`} href="/get-quote">
@@ -67,20 +68,20 @@ export function LandingHero({ h1 }: { h1?: string } = {}) {
  * TRUST STRIP — comp section 2
  * Same five badges as the old trust-badges component, unchanged values.
  * ------------------------------------------------------------------ */
-const badges = [
+const badges = (uae: boolean) => [
   { icon: "⭐", tone: s.tGold, value: s.vGold, v: "4.9/5", label: "Google Rating", sub: "11,000+ reviews worldwide" },
   { icon: "🎖️", tone: s.tOrange, value: s.vOrange, v: "10+", label: "Years Global Experience", sub: "Since 2015" },
   { icon: "🛡️", tone: s.tBlue, value: s.vBlue, v: "100,000+", label: "Happy Customers", sub: "Homes & businesses" },
-  { icon: "🚚", tone: s.tPurple, value: s.vPurple, v: "Door-to-Door", label: "Pickup & Delivery", sub: "Within Dubai" },
+  { icon: "🚚", tone: s.tPurple, value: s.vPurple, v: "Door-to-Door", label: "Pickup & Delivery", sub: uae ? "Across the UAE" : "Within Dubai" },
   { icon: "🕑", tone: s.tOrange, value: s.vOrange, v: "15 Min", label: "Average Response", sub: "Quick support guarantee" },
   { icon: "🌡️", tone: s.tGreen, value: s.vGreen, v: "Climate Controlled", label: "Indoor Units", sub: "Standard on every booking" },
 ]
 
-export function LandingTrust() {
+export function LandingTrust({ uae = false }: { uae?: boolean } = {}) {
   return (
     <section className={s.wrap}>
       <div className={s.trust}>
-        {badges.map((b) => (
+        {badges(uae).map((b) => (
           <div className={s.trustItem} key={b.label}>
             <div className={`${s.trustIcon} ${b.tone}`} aria-hidden="true">
               {b.icon}

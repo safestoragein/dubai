@@ -235,7 +235,7 @@ export default function TestimonialsPage() {
           </div>
         </section>
 
-        <LandingTrust />
+        <LandingTrust uae />
 
         {/* the written reviews */}
         <section className={`${s.section} ${s.wrap}`} id="reviews" style={{ paddingTop: 8 }}>

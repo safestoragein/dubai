@@ -149,7 +149,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        <LandingTrust />
+        <LandingTrust uae />
 
         {/* OUR STORY — played as a three-chapter reel */}
         <section className={`${s.section} ${s.wrap}`} id="story">
@@ -236,7 +236,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        <LandingWhy />
+        <LandingWhy uae />
 
         <LandingReviews />
 
@@ -262,7 +262,7 @@ export default function AboutPage() {
           callLabel="Call Now"
         />
 
-        <LandingConnect />
+        <LandingConnect uae />
       </div>
     </>
   )

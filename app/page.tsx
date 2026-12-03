@@ -75,12 +75,12 @@ export default async function LandingPage() {
       {/* WebPage node for the homepage only — see lib/structured-data.ts */}
       <SchemaScript schema={schemasWithOverride([homePageSchema], o)} />
 
-      <LandingHero h1={o?.h1} />
-      <LandingTrust />
+      <LandingHero uae h1={o?.h1} />
+      <LandingTrust uae />
       <SeoIntro override={o} />
-      <LandingServices />
-      <LandingSteps />
-      <LandingWhy />
+      <LandingServices uae />
+      <LandingSteps uae />
+      <LandingWhy uae />
       <LandingTypes />
       <LandingUsp />
       <LandingCompare />
@@ -88,7 +88,7 @@ export default async function LandingPage() {
       <LandingInsights />
       <LandingFaq items={o?.faqs} />
       <SeoExtraSections override={o} />
-      <LandingConnect />
+      <LandingConnect uae />
       <LandingIntro />
     </div>
   )

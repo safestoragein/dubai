@@ -33,7 +33,7 @@ export function LandingUsp() {
           <div className={s.uspHead}>
             <span className={s.howEyebrow}>Our unique selling proposition</span>
             <h2>
-              What makes SafeStorage Dubai <em>different.</em>
+              What makes SafeStorage UAE <em>different.</em>
             </h2>
           </div>
         }

@@ -22,7 +22,7 @@ const tabs: Tab[] = [
     cards: [
       {
         href: "/about",
-        title: "Dubai's valet storage specialists for homes and businesses",
+        title: "The UAE's valet storage specialists for homes and businesses",
         body: "We come to your door, pack and catalogue everything, and store it in secure, clean, pest-controlled facilities.",
         foot: "Since 2015",
       },
@@ -34,8 +34,8 @@ const tabs: Tab[] = [
       },
       {
         href: "/locations",
-        title: "Pickup across Dubai and the wider UAE",
-        body: "We collect from every Dubai community, with Sharjah, Ajman and Abu Dhabi covered too.",
+        title: "Pickup across the UAE",
+        body: "We collect from Dubai, Abu Dhabi, Sharjah, Ajman, Al Ain, Ras Al Khaimah and Fujairah, and store at our secure Dubai facility.",
         foot: "UAE-wide pickup",
       },
       {

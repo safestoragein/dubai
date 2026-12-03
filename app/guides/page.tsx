@@ -192,7 +192,7 @@ export default function GuidesHubPage() {
           </div>
         </section>
 
-        <LandingTrust />
+        <LandingTrust uae />
 
         {/* every guide, from the registry */}
         <section className={`${s.section} ${s.wrap}`} style={{ paddingTop: 8 }}>

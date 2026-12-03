@@ -9,7 +9,7 @@ export const homeFaqs: { q: string; a: string; links?: { href: string; label: st
   },
   {
     q: "How does pickup and delivery work?",
-    a: "We come to your home or office anywhere in Dubai, wrap and collect your items, and deliver them back whenever you need. Sharjah, Ajman and Abu Dhabi covered too.",
+    a: "We come to your home or office anywhere in the UAE — Dubai, Abu Dhabi, Sharjah, Ajman, Al Ain, Ras Al Khaimah and Fujairah — wrap and collect your items, store them in Dubai, and deliver them back whenever you need.",
   },
   {
     q: "What is the minimum rental period?",
@@ -20,12 +20,12 @@ export const homeFaqs: { q: string; a: string; links?: { href: string; label: st
     a: "Every item is photographed and catalogued when we collect it, and you get an itemised list with photos. You can request specific items back later instead of retrieving everything.",
   },
   {
-    q: "Can businesses use SafeStorage Dubai?",
+    q: "Can businesses use SafeStorage UAE?",
     a: "Yes — office furniture, retail and e-commerce stock, documents and equipment. Scale month to month, with account management and VAT invoices.",
   },
   {
-    q: "What areas of Dubai are covered?",
-    a: "Every area, including Business Bay, Downtown, DIFC, Dubai Marina, Jumeirah, JLT, Al Quoz, DIP and Deira. We also serve Sharjah and the other emirates.",
+    q: "What areas of the UAE are covered?",
+    a: "We collect across Dubai (including Business Bay, Downtown, DIFC, Dubai Marina, Jumeirah, JLT, Al Quoz, DIP and Deira), Abu Dhabi, Sharjah, Ajman, Al Ain, Ras Al Khaimah and Fujairah.",
     links: [
       { href: "/self-storage-dubai/local-self-storage", label: "Local self storage across Dubai" },
       { href: "/locations", label: "All the areas we collect from" },
