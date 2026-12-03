@@ -5,14 +5,14 @@ const useCases = [
   {
     emoji: "🏗️",
     title: "Villa & Apartment Renovations",
-    body: "Dubai residents renovating their homes need a safe, temporary place for furniture and belongings during construction. We store everything during the renovation period — from 2 weeks to 6 months — and deliver it back once the work is done. Over 40% of our Dubai customers use us specifically for renovation storage.",
+    body: "UAE residents renovating their homes need a safe, temporary place for furniture and belongings during construction. We store everything during the renovation period — from 2 weeks to 6 months — and deliver it back once the work is done. Over 40% of our customers use us specifically for renovation storage.",
     cta: "/self-storage-dubai/short-term",
     ctaLabel: "Renovation Storage →",
   },
   {
     emoji: "✈️",
     title: "Expats Relocating or Travelling",
-    body: "Whether you're moving between emirates, leaving Dubai temporarily on a work assignment, or waiting for your new lease to start, our flexible monthly storage bridges the gap. No minimum commitment — even 2 weeks works. We'll deliver everything back when you're settled.",
+    body: "Whether you're moving between emirates, leaving the UAE temporarily on a work assignment, or waiting for your new lease to start, our flexible monthly storage bridges the gap. No minimum commitment — even 2 weeks works. We'll deliver everything back when you're settled.",
     cta: "/personal-storage-dubai",
     ctaLabel: "Household Storage →",
   },
@@ -33,14 +33,14 @@ const useCases = [
   {
     emoji: "🎓",
     title: "Students Between Semesters",
-    body: "University students leaving Dubai for summer break can store their belongings safely and affordably instead of shipping everything home. We pick up from your dorm or apartment and deliver back to your new address when you return. Short-term plans available — no year-long lock-in.",
+    body: "University students leaving the UAE for summer break can store their belongings safely and affordably instead of shipping everything home. We pick up from your dorm or apartment and deliver back to your new address when you return. Short-term plans available — no year-long lock-in.",
     cta: "/personal-storage-dubai/student-storage",
     ctaLabel: "Student Storage →",
   },
   {
     emoji: "🚙",
     title: "Seasonal Vehicle Storage",
-    body: "Protect your car or motorcycle from Dubai's dust and the elements. Secure indoor vehicle bays keep your vehicle covered while you're travelling or between seasons. CCTV-monitored bays with controlled entry — your vehicle stays in the same condition you left it.",
+    body: "Protect your car or motorcycle from the UAE's dust and the elements. Secure indoor vehicle bays keep your vehicle covered while you're travelling or between seasons. CCTV-monitored bays with controlled entry — your vehicle stays in the same condition you left it.",
     cta: "/personal-storage-dubai/car-storage",
     ctaLabel: "Vehicle Storage →",
   },
@@ -55,11 +55,11 @@ export default function UseCasesSection() {
             Who We Help
           </div>
           <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-dubai-navy mb-4">
-            Who Uses SafeStorage in Dubai?
+            Who Uses SafeStorage in the UAE?
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
             From families navigating villa renovations to e-commerce sellers outgrowing their apartments —
-            SafeStorage serves all kinds of storage needs across Dubai.
+            SafeStorage serves all kinds of storage needs across the UAE.
           </p>
         </div>
 
@@ -90,7 +90,7 @@ export default function UseCasesSection() {
             Get a Free Quote — We Come to You
             <ArrowRight className="h-5 w-5" />
           </Link>
-          <p className="text-gray-400 text-sm mt-3">Door-to-Door pickup anywhere in Dubai · No long-term contract</p>
+          <p className="text-gray-400 text-sm mt-3">Door-to-Door pickup anywhere in the UAE · No long-term contract</p>
         </div>
       </div>
     </section>

@@ -35,7 +35,7 @@ const testimonials = [
     verified: true,
   },
   {
-    content: "Best storage solution in Dubai! We store our e-commerce inventory here. The flexible terms and easy access make managing stock so much easier. Highly recommend for small businesses!",
+    content: "Best storage solution in the UAE! We store our e-commerce inventory here. The flexible terms and easy access make managing stock so much easier. Highly recommend for small businesses!",
     author: "Mark Thompson",
     role: "E-commerce Business Owner",
     rating: 5,

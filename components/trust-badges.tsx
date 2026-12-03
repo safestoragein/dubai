@@ -33,7 +33,7 @@ export default function TrustBadges() {
       icon: Truck,
       value: "Door-to-Door",
       label: "Pickup & Delivery",
-      subtext: "Within Dubai",
+      subtext: "Across the UAE",
       color: "text-purple-500",
       bgColor: "bg-purple-500/10",
     },

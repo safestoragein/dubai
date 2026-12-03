@@ -29,7 +29,7 @@ export default function ComparisonTable() {
         <thead>
           <tr className="bg-primary text-primary-foreground">
             <th className="p-4 text-left">Feature</th>
-            <th className="p-4 text-center">SafeStorage Dubai 🏆</th>
+            <th className="p-4 text-center">SafeStorage UAE 🏆</th>
             <th className="p-4 text-center">Other Storage Providers ❌</th>
           </tr>
         </thead>

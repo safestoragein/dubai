@@ -13,7 +13,7 @@ export default function HeroSection() {
       <div className="absolute inset-0">
         <Image
           src="/images/design-mode/full-shot-woman-scanning-products_23-2148943323.jpg.jpeg"
-          alt="SafeStorage Dubai Facility"
+          alt="SafeStorage UAE Facility"
           fill
           priority
           quality={80}
@@ -36,7 +36,7 @@ export default function HeroSection() {
               Secure Storage Solutions
             </div>
             <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl text-white">
-              Secure, Affordable & Hassle-Free Storage in Dubai
+              Secure, Affordable & Hassle-Free Storage in the UAE
             </h1>
             <p className="text-lg text-white/90">
               Flexible self-storage solutions for homes & businesses. Safe, secure, and accessible 24/7.

@@ -1,5 +1,5 @@
 // ============================================
-// SAFESTORAGE DUBAI - COMPREHENSIVE SCHEMA MARKUP
+// SAFESTORAGE UAE - COMPREHENSIVE SCHEMA MARKUP
 // For AI Overviews, Rich Snippets & Voice Search
 // ============================================
 
@@ -8,8 +8,8 @@ export const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
   "@id": "https://safestorage.ae/#organization",
-  name: "SafeStorage Dubai",
-  alternateName: ["SafeStorage AE", "Safe Storage Dubai", "SafeStorage UAE"],
+  name: "SafeStorage UAE",
+  alternateName: ["SafeStorage AE", "SafeStorage Dubai", "Safe Storage UAE"],
   url: "https://safestorage.ae",
   logo: {
     "@type": "ImageObject",
@@ -18,7 +18,7 @@ export const organizationSchema = {
     height: 200
   },
   image: "https://safestorage.ae/images/storage-facility-background.png",
-  description: "Dubai's most trusted storage partner since 2015. Secure indoor units, 24/7 security, and door-to-door service.",
+  description: "Trusted storage partner across the UAE since 2015. Door-to-door pickup from Dubai, Abu Dhabi, Sharjah and the other emirates, with secure indoor storage and 24/7 security.",
   foundingDate: "2015",
   founders: [
     {
@@ -31,7 +31,7 @@ export const organizationSchema = {
     minValue: 10,
     maxValue: 50
   },
-  slogan: "Dubai's Most Trusted Storage Partner",
+  slogan: "Door-to-Door Storage Across the UAE",
   contactPoint: [
     {
       "@type": "ContactPoint",
@@ -64,6 +64,15 @@ export const organizationSchema = {
     postalCode: "00000",
     addressCountry: "AE"
   },
+  areaServed: [
+    { "@type": "AdministrativeArea", name: "Dubai" },
+    { "@type": "AdministrativeArea", name: "Abu Dhabi" },
+    { "@type": "AdministrativeArea", name: "Sharjah" },
+    { "@type": "AdministrativeArea", name: "Ajman" },
+    { "@type": "AdministrativeArea", name: "Al Ain" },
+    { "@type": "AdministrativeArea", name: "Ras Al Khaimah" },
+    { "@type": "AdministrativeArea", name: "Fujairah" }
+  ],
   sameAs: [
     "https://www.facebook.com/safestoragedubai",
     "https://www.instagram.com/safestoragedubai",
@@ -88,9 +97,9 @@ export const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "SelfStorage",
   "@id": "https://safestorage.ae/#business",
-  name: "SafeStorage Dubai - Premium Storage Solutions",
-  alternateName: "SafeStorage Dubai",
-  description: "Dubai's most trusted storage partner since 2015. Secure indoor units, 24/7 security, and door-to-door service. Serving Dubai Marina, Business Bay, JLT, Downtown, and all areas.",
+  name: "SafeStorage UAE - Premium Storage Solutions",
+  alternateName: ["SafeStorage Dubai", "SafeStorage AE"],
+  description: "Trusted storage partner across the UAE since 2015. Door-to-door pickup from Dubai, Abu Dhabi, Sharjah and the other emirates, with secure indoor storage at our Dubai facility (Dubai Investment Park) and 24/7 security.",
   image: [
     "https://safestorage.ae/images/storage-facility-background.png",
     "https://safestorage.ae/expansive-storage.png",
@@ -104,6 +113,12 @@ export const localBusinessSchema = {
   paymentAccepted: "Cash, Credit Card, Debit Card, Bank Transfer, Cheque",
   areaServed: [
     { "@type": "City", name: "Dubai", "@id": "https://www.wikidata.org/wiki/Q612" },
+    { "@type": "City", name: "Abu Dhabi" },
+    { "@type": "City", name: "Sharjah" },
+    { "@type": "City", name: "Ajman" },
+    { "@type": "City", name: "Al Ain" },
+    { "@type": "City", name: "Ras Al Khaimah" },
+    { "@type": "City", name: "Fujairah" },
     { "@type": "Place", name: "Dubai Marina" },
     { "@type": "Place", name: "Business Bay" },
     { "@type": "Place", name: "JLT (Jumeirah Lake Towers)" },
@@ -172,7 +187,7 @@ export const localBusinessSchema = {
       availability: "https://schema.org/InStock",
       itemOffered: {
         "@type": "Service",
-        name: "Storage in Dubai",
+        name: "Storage in the UAE",
         description: "Flexible, secure storage for everything from a few boxes to full villa or business inventory - you pay only for the space you use"
       }
     }
@@ -184,10 +199,10 @@ export const webSiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
   "@id": "https://safestorage.ae/#website",
-  name: "SafeStorage Dubai",
-  alternateName: "SafeStorage AE",
+  name: "SafeStorage UAE",
+  alternateName: ["SafeStorage AE", "SafeStorage Dubai"],
   url: "https://safestorage.ae",
-  description: "Dubai's most trusted storage partner. Secure self storage units with door-to-door service.",
+  description: "Trusted storage partner across the UAE. Secure self storage with door-to-door pickup from every emirate.",
   publisher: { "@id": "https://safestorage.ae/#organization" },
   inLanguage: "en-AE",
   potentialAction: {
@@ -472,18 +487,14 @@ export const serviceSchema = {
   "@type": "Service",
   "@id": "https://safestorage.ae/#service",
   serviceType: "Self Storage Service",
-  name: "Premium Storage Solutions Dubai",
-  description: "Secure, clean indoor storage units with door-to-door service across Dubai. Personal storage, business storage, vehicle storage, and document archiving.",
+  name: "Premium Storage Solutions UAE",
+  description: "Secure, clean indoor storage with door-to-door pickup across the UAE. Personal storage, business storage, vehicle storage, and document archiving.",
   provider: {
     "@id": "https://safestorage.ae/#organization"
   },
   areaServed: {
-    "@type": "City",
-    name: "Dubai",
-    containedIn: {
-      "@type": "Country",
-      name: "United Arab Emirates"
-    }
+    "@type": "Country",
+    name: "United Arab Emirates"
   },
   hasOfferCatalog: {
     "@type": "OfferCatalog",
@@ -537,7 +548,7 @@ export const serviceSchema = {
       availability: "https://schema.org/InStock",
       itemOffered: {
         "@type": "Service",
-        name: "Storage in Dubai",
+        name: "Storage in the UAE",
         description: "Flexible, secure storage for everything from a few boxes to full villa or business inventory - you pay only for the space you use"
       }
     }
@@ -556,8 +567,8 @@ export const howToSchema = {
   "@context": "https://schema.org",
   "@type": "HowTo",
   "@id": "https://safestorage.ae/#howto",
-  name: "How to Rent Storage in Dubai - SafeStorage Dubai",
-  description: "Simple 4-step process to rent secure indoor storage in Dubai with door-to-door service.",
+  name: "How to Rent Storage in the UAE - SafeStorage UAE",
+  description: "Simple 4-step process to rent secure indoor storage in the UAE with door-to-door service.",
   totalTime: "PT10M",
   step: [
     {
@@ -570,7 +581,7 @@ export const howToSchema = {
     {
       "@type": "HowToStep",
       name: "Schedule Door-to-door Pickup",
-      text: "Choose your preferred pickup date and time. Our professional team will come to your home, office, or any Dubai location to collect your items. We collect from your door.",
+      text: "Choose your preferred pickup date and time. Our professional team will come to your home, office, or any UAE location to collect your items. We collect from your door.",
       image: "https://safestorage.ae/expansive-storage.png"
     },
     {
@@ -607,9 +618,9 @@ export const homePageSchema = {
   "@type": "WebPage",
   "@id": "https://safestorage.ae/#webpage",
   url: "https://safestorage.ae",
-  name: "Best Secured Safe Storage Solution Dubai | Safe Storage UAE",
+  name: "Best Secure Storage Solution in the UAE | Safe Storage UAE",
   description:
-    "Secure Storage in Dubai & the UAE for homes, offices & businesses. Flexible plans, affordable rates & 24/7 access to monitoring.",
+    "Secure storage across the UAE for homes, offices & businesses. We collect from Dubai, Abu Dhabi, Sharjah & more and store at our Dubai facility, 24/7 monitored.",
   isPartOf: { "@id": "https://safestorage.ae/#website" },
   inLanguage: "en-AE",
   speakable: {
@@ -623,8 +634,8 @@ export const offerSchema = {
   "@context": "https://schema.org",
   "@type": "Offer",
   "@id": "https://safestorage.ae/#offer",
-  name: "New Customer Offer - SafeStorage Dubai",
-  description: "Get 10% off your first month of storage at SafeStorage Dubai. Includes secure indoor units, with door-to-door service available.",
+  name: "New Customer Offer - SafeStorage UAE",
+  description: "Get 10% off your first month of storage at SafeStorage UAE. Includes secure indoor units, with door-to-door service available.",
   priceValidUntil: "2026-12-31",
   availability: "https://schema.org/InStock",
   validFrom: "2024-01-01",
@@ -633,7 +644,7 @@ export const offerSchema = {
   },
   itemOffered: {
     "@type": "Service",
-    name: "Storage in Dubai",
+    name: "Storage in the UAE",
     description: "Flexible, secure storage - pay only for the space you use"
   }
 }
@@ -643,8 +654,8 @@ export const videoSchema = {
   "@context": "https://schema.org",
   "@type": "VideoObject",
   "@id": "https://safestorage.ae/#video",
-  name: "SafeStorage Dubai Facility Tour - See Our Secure Storage",
-  description: "Take a virtual tour of SafeStorage Dubai's state-of-the-art storage facility. See our secure, clean units, 24/7 security systems, and learn how we keep your belongings safe in Dubai.",
+  name: "SafeStorage UAE Facility Tour - See Our Secure Storage",
+  description: "Take a virtual tour of SafeStorage UAE's state-of-the-art storage facility in Dubai. See our secure, clean units, 24/7 security systems, and learn how we keep your belongings safe.",
   thumbnailUrl: "https://safestorage.ae/images/storage-facility-background.png",
   uploadDate: "2024-01-15",
   duration: "PT3M45S",
@@ -660,8 +671,8 @@ export const contactPageSchema = {
   "@context": "https://schema.org",
   "@type": "ContactPage",
   "@id": "https://safestorage.ae/contact#webpage",
-  name: "Contact SafeStorage Dubai",
-  description: "Contact SafeStorage Dubai for storage solutions. Call +971505773388, email support@safestorage.ae, or visit us at Building 23, Warehouse 5, DIP-1, Dubai, United Arab Emirates.",
+  name: "Contact SafeStorage UAE",
+  description: "Contact SafeStorage UAE for storage solutions. Call +971505773388, email support@safestorage.ae, or visit us at Building 23, Warehouse 5, DIP-1, Dubai, United Arab Emirates.",
   url: "https://safestorage.ae/contact",
   mainEntity: {
     "@id": "https://safestorage.ae/#organization"
@@ -673,8 +684,8 @@ export const aboutPageSchema = {
   "@context": "https://schema.org",
   "@type": "AboutPage",
   "@id": "https://safestorage.ae/about#webpage",
-  name: "About SafeStorage Dubai - Dubai's Trusted Storage Partner Since 2018",
-  description: "Learn about SafeStorage Dubai - serving Dubai since 2015 with secure indoor storage, 24/7 security, and door-to-door service. 100,000+ customers worldwide.",
+  name: "About SafeStorage UAE - Trusted Storage Partner Since 2018",
+  description: "Learn about SafeStorage UAE - serving the UAE since 2015 with secure indoor storage, 24/7 security, and door-to-door service. 100,000+ customers worldwide.",
   url: "https://safestorage.ae/about",
   mainEntity: {
     "@id": "https://safestorage.ae/#organization"
@@ -702,8 +713,8 @@ export const locationBusinessSchema = (area: {
   "@id": "https://safestorage.ae/#business",
   // Same @id as localBusinessSchema above, so the two nodes merge — the name
   // must match it exactly or consumers see two different names for one entity.
-  name: "SafeStorage Dubai - Premium Storage Solutions",
-  alternateName: "SafeStorage Dubai",
+  name: "SafeStorage UAE - Premium Storage Solutions",
+  alternateName: ["SafeStorage Dubai", "SafeStorage AE"],
   url: "https://safestorage.ae",
   telephone: "+971505773388",
   email: "support@safestorage.ae",

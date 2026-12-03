@@ -126,7 +126,7 @@ export default function ContactPage() {
               <div className="aspect-[1658/949] w-full rounded-2xl overflow-hidden shadow-lg border border-dubai-gold/10">
                 <img
                   src="/images/storage-facility-background.png"
-                  alt="SafeStorage Dubai — handling your storage with care"
+                  alt="SafeStorage UAE — handling your storage with care"
                   className="w-full h-full object-contain"
                 />
               </div>
@@ -172,7 +172,7 @@ export default function ContactPage() {
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="SafeStorage Dubai Dubai Location"
+                  title="SafeStorage UAE — our Dubai facility location"
                 ></iframe>
               </div>
 

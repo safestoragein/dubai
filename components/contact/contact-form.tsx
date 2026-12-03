@@ -168,7 +168,7 @@ export default function ContactForm() {
           id="contact-message"
           name="message"
           rows={5}
-          placeholder="Tell us roughly what you need to store, from which area of Dubai, and for how long."
+          placeholder="Tell us roughly what you need to store, from which area of the UAE, and for how long."
         />
       </div>
 

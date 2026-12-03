@@ -22,13 +22,13 @@ import po from "@/components/legal/policy.module.css"
  */
 
 export const metadata: Metadata = {
-  title: { absolute: "Terms & Conditions for Secure Safe Storage Services in Dubai" },
+  title: { absolute: "Terms & Conditions for Secure Safe Storage Services in the UAE" },
   description:
-    "Read the Terms & Conditions for Safe Storage in Dubai & UAE. Legal info for household, business, document & box storage services you can trust.",
+    "Read the Terms & Conditions for Safe Storage across the UAE. Legal info for household, business, document & box storage services you can trust.",
   keywords:
-    "Terms and Conditions Safe Storage Dubai, Self Storage Dubai, Safe Storage Dubai terms, terms and conditions UAE storage, storage service T&Cs Dubai, UAE self storage terms and conditions, SafeStorageGlobal UAE terms, storage facility terms Dubai, household storage conditions Dubai, secure storage policy Dubai",
+    "Terms and Conditions Safe Storage UAE, Terms and Conditions Safe Storage Dubai, Self Storage Dubai, Safe Storage Dubai terms, terms and conditions UAE storage, storage service T&Cs Dubai, UAE self storage terms and conditions, SafeStorageGlobal UAE terms, storage facility terms Dubai, household storage conditions Dubai, secure storage policy Dubai",
   openGraph: {
-    images: [{ url: "/og-cover-2026.jpg", width: 1200, height: 630, alt: "SafeStorage Dubai" }],
+    images: [{ url: "/og-cover-2026.jpg", width: 1200, height: 630, alt: "SafeStorage UAE" }],
     url: "https://safestorage.ae/terms-and-conditions",
   },
   alternates: {
@@ -71,8 +71,8 @@ export default function TermsAndConditionsPage() {
               </h1>
               <p>
                 <strong>SafeStorage.ae</strong> is a unit of SafeStorage, a globally trusted storage facility
-                founded in 2015. SafeStorage Dubai operates under the laws of the United Arab Emirates, serving
-                Dubai and surrounding areas. Please read the following terms carefully before using our services.
+                founded in 2015. SafeStorage UAE operates under the laws of the United Arab Emirates, serving
+                customers across the UAE. Please read the following terms carefully before using our services.
               </p>
               <div className={s.heroCta}>
                 <Link className={`${s.btn} ${s.btnAccent}`} href="/get-quote">
@@ -87,7 +87,7 @@ export default function TermsAndConditionsPage() {
               <Image
                 priority
                 src="/landing/terms-photo.webp"
-                alt="A SafeStorage Dubai consultant going through the storage agreement with a customer"
+                alt="A SafeStorage UAE consultant going through the storage agreement with a customer"
                 width={1400}
                 height={790}
                 sizes="(max-width: 900px) 94vw, 50vw"
@@ -159,14 +159,14 @@ export default function TermsAndConditionsPage() {
             </div>
           </div>
           <p className={po.stamp}>
-            Last Updated: February 2026 | © 2026 SafeStorage Dubai. All rights reserved.
+            Last Updated: February 2026 | © 2026 SafeStorage UAE. All rights reserved.
           </p>
           <div className={s.howCta}>
             <Link className={s.howMore} href="/privacy-policy">
               Privacy policy
             </Link>
             <Link className={s.howMore} href="/contact">
-              Contact SafeStorage Dubai
+              Contact SafeStorage UAE
             </Link>
           </div>
         </section>

@@ -397,7 +397,7 @@ export default function TestimonialVideosPage() {
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold mb-4 text-dubai-navy">Featured Testimonials</h2>
             <p className="text-dubai-navy/70 max-w-2xl mx-auto">
-              Watch our most impactful customer stories and see why SafeStorage Dubai is the preferred choice for
+              Watch our most impactful customer stories and see why SafeStorage UAE is the preferred choice for
               storage solutions
             </p>
           </div>
@@ -417,7 +417,7 @@ export default function TestimonialVideosPage() {
           <div className="text-center max-w-3xl mx-auto">
             <h2 className="text-3xl font-bold mb-4">Ready to Experience Our Service?</h2>
             <p className="text-white/80 text-lg mb-8">
-              Join our satisfied customers and discover why SafeStorage Dubai is the most trusted storage solution
+              Join our satisfied customers and discover why SafeStorage UAE is the most trusted storage solution
               provider in the UAE.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

@@ -27,7 +27,7 @@ export default function ServicesPage() {
             >
               {/* "Our Services" targets nothing. /services is the page for
                   "storage services dubai" (200/mo). */}
-              Storage Services in <span className="text-dubai-gold">Dubai</span>
+              Storage Services in <span className="text-dubai-gold">the UAE</span>
             </m.h1>
             <m.p
               initial={{ opacity: 0, y: 20 }}

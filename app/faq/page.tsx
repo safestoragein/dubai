@@ -29,15 +29,15 @@ import fq from "@/components/landing/faq-hub.module.css"
  */
 
 export const metadata: Metadata = {
-  title: { absolute: "Storage FAQs | Your Questions Answered | SafeStorage Dubai" },
+  title: { absolute: "Storage FAQs | Your Questions Answered | SafeStorage UAE" },
   description:
-    "Find answers about storage sizes, security, pricing, and pickup services at SafeStorage Dubai.",
+    "Find answers about storage sizes, security, pricing, and pickup services at SafeStorage UAE.",
   keywords:
-    "Storage FAQs Dubai, Self storage questions, Storage unit sizes, SafeStorage help, Storage security Dubai, Pickup and delivery storage, Storage pricing FAQ, Packing services Dubai, 24/7 storage access, Storage facility rules, Household storage tips, Business storage help, Dubai safe storage guide",
+    "Storage FAQs UAE, Storage FAQs Dubai, Self storage questions, Storage unit sizes, SafeStorage help, Storage security Dubai, Pickup and delivery storage, Storage pricing FAQ, Packing services Dubai, 24/7 storage access, Storage facility rules, Household storage tips, Business storage help, Dubai safe storage guide",
   openGraph: {
-    images: [{ url: "/og-cover-2026.jpg", width: 1200, height: 630, alt: "SafeStorage Dubai" }],
+    images: [{ url: "/og-cover-2026.jpg", width: 1200, height: 630, alt: "SafeStorage UAE" }],
     url: "https://safestorage.ae/faq",
-    siteName: "SafeStorage Dubai",
+    siteName: "SafeStorage UAE",
     locale: "en_AE",
     type: "website",
   },
@@ -51,7 +51,7 @@ const faqCategories = [
     title: "Storage Units & Sizes",
     faqs: [
       {
-        q: "What sizes of storage units are available at SafeStorage Dubai?",
+        q: "What sizes of storage units are available at SafeStorage UAE?",
         a: "We offer storage units ranging from 25 sq ft to over 300 sq ft. Our smallest units (25-50 sq ft) are perfect for boxes, seasonal items, and small furniture. Medium units (50-100 sq ft) can accommodate a one-bedroom apartment's contents. We also offer specialized vehicle storage spaces."
       },
       {
@@ -69,7 +69,7 @@ const faqCategories = [
     faqs: [
       {
         q: "Do you offer pickup and delivery services?",
-        a: "Yes! We provide door-to-door services across Dubai. Our professional team will collect your items from your location (home, office, or anywhere in Dubai), transport them safely to our secure facility, and return them whenever you need them back. This door-to-door service is what sets us apart!"
+        a: "Yes! We provide door-to-door services across the UAE. Our professional team will collect your items from your location (home, office, or anywhere in the UAE), transport them safely to our secure Dubai facility, and return them whenever you need them back. This door-to-door service is what sets us apart!"
       },
       {
         q: "How quickly can you pick up my items?",
@@ -77,7 +77,7 @@ const faqCategories = [
       },
       {
         q: "What areas do you cover for pickup and delivery?",
-        a: "We cover all major areas in Dubai including: Dubai Marina, JLT, Downtown Dubai, Business Bay, DIFC, Palm Jumeirah, Jumeirah, Al Quoz, Dubai Investment Park, and more. If you're unsure about your area, just ask - we likely cover it!"
+        a: "We collect across the UAE, including Dubai (Dubai Marina, JLT, Downtown Dubai, Business Bay, DIFC, Palm Jumeirah, Jumeirah, Al Quoz, Dubai Investment Park and more), Abu Dhabi, Sharjah, Ajman, Al Ain, Ras Al Khaimah and Fujairah. If you're unsure about your area, just ask - we likely cover it!"
       },
     ]
   },
@@ -85,7 +85,7 @@ const faqCategories = [
     title: "Pricing & Payment",
     faqs: [
       {
-        q: "How much does storage cost at SafeStorage Dubai?",
+        q: "How much does storage cost at SafeStorage UAE?",
         a: "You pay only for the space your items use, with transparent pricing and no hidden fees. We offer flexible storage solutions for all needs - from small boxes to full villa contents. Contact us at +971505773388 for a personalized quote based on your storage requirements."
       },
       {
@@ -97,16 +97,16 @@ const faqCategories = [
         a: "Yes! We offer a wide range of discounts: savings on prepaid plans that grow the longer you store, special rates for businesses and bulk storage, and referral discounts when you recommend us to friends. Contact us for the best available rate for your storage duration."
       },
       {
-        q: "What is the cheapest storage option in Dubai?",
-        a: "The cheapest storage in Dubai is the space you actually use. We bill only for the volume your items occupy, so storing a few boxes costs a fraction of a full unit. Longer prepaid terms reduce the rate further, and door-to-door pickup means you do not pay separately for a van or a driver."
+        q: "What is the cheapest storage option in the UAE?",
+        a: "The cheapest storage in the UAE is the space you actually use. We bill only for the volume your items occupy, so storing a few boxes costs a fraction of a full unit. Longer prepaid terms reduce the rate further, and door-to-door pickup means you do not pay separately for a van or a driver."
       },
       {
-        q: "Are there any hidden fees for storage in Dubai?",
+        q: "Are there any hidden fees for storage in the UAE?",
         a: "No. We quote one price in writing, excluding VAT, before you book, and that is what you pay. There is no admin fee, no security deposit, no lock deposit and no charge for access to your own items during operating hours. Billing is month-to-month and you can cancel with no early-termination penalty."
       },
       {
-        q: "How much does it cost to store a car in Dubai?",
-        a: "Vehicle storage is charged on the same basis as everything else — for the floor space the vehicle occupies, so the cost depends on whether you are storing a motorcycle, a saloon car or a 4x4. Vehicles are kept indoors and away from Dubai's summer heat, under CCTV, with logged access."
+        q: "How much does it cost to store a car in the UAE?",
+        a: "Vehicle storage is charged on the same basis as everything else — for the floor space the vehicle occupies, so the cost depends on whether you are storing a motorcycle, a saloon car or a 4x4. Vehicles are kept indoors and away from the UAE's summer heat, under CCTV, with logged access."
       },
     ]
   },
@@ -162,11 +162,11 @@ const faqCategories = [
     faqs: [
       {
         q: "How does monthly billing work at SafeStorage?",
-        a: "Billing at SafeStorage Dubai is simple and transparent. You pay your first month of storage when confirming your booking. Subsequent months are billed on the same date each month. You will receive an email invoice before each billing date showing the exact amount due."
+        a: "Billing at SafeStorage UAE is simple and transparent. You pay your first month of storage when confirming your booking. Subsequent months are billed on the same date each month. You will receive an email invoice before each billing date showing the exact amount due."
       },
       {
         q: "How do I cancel my storage plan?",
-        a: "Cancelling with SafeStorage is straightforward and penalty-free. Simply tell your dedicated storage consultant, or contact us via email or WhatsApp. We will schedule door-to-door delivery of all your stored items back to your Dubai address."
+        a: "Cancelling with SafeStorage is straightforward and penalty-free. Simply tell your dedicated storage consultant, or contact us via email or WhatsApp. We will schedule door-to-door delivery of all your stored items back to your address anywhere in the UAE."
       },
       {
         q: "What happens if I miss a monthly payment?",
@@ -179,7 +179,7 @@ const faqCategories = [
     faqs: [
       {
         q: "Can I retrieve a single item from storage without getting everything back?",
-        a: "Yes, absolutely. Partial retrieval is fully supported within Dubai. Simply contact your dedicated storage consultant, tell them which specific item or items you need, and we will arrange delivery of just those items to your address."
+        a: "Yes, absolutely. Partial retrieval is fully supported across the UAE. Simply contact your dedicated storage consultant, tell them which specific item or items you need, and we will arrange delivery of just those items to your address."
       },
       {
         q: "Is there emergency access available outside normal hours?",
@@ -192,11 +192,11 @@ const faqCategories = [
     faqs: [
       {
         q: "Can I store valuable documents and important records?",
-        a: "Yes. SafeStorage Dubai offers specialist document and archive storage with enhanced protection measures. Our document storage areas feature fireproof construction, advanced fire suppression systems, and clean, dust-protected shelving that keeps records in good condition."
+        a: "Yes. SafeStorage UAE offers specialist document and archive storage with enhanced protection measures. Our document storage areas feature fireproof construction, advanced fire suppression systems, and clean, dust-protected shelving that keeps records in good condition."
       },
       {
         q: "What prohibited items must I not bring to SafeStorage?",
-        a: "For the safety of all customers, staff, and stored property, the following items are strictly prohibited at SafeStorage Dubai: food and grocery items, liquids, detergents, cosmetics, ornaments and jewellery, medicines, and masala or spice items, as well as hazardous chemicals and toxic substances, flammable liquids and gases (including fuel, propane, and aerosols in large quantities), perishable food and beverages, live animals or plants, illegal goods of any kind, weapons and ammunition, stolen property, and items with strong or offensive odours."
+        a: "For the safety of all customers, staff, and stored property, the following items are strictly prohibited at SafeStorage UAE: food and grocery items, liquids, detergents, cosmetics, ornaments and jewellery, medicines, and masala or spice items, as well as hazardous chemicals and toxic substances, flammable liquids and gases (including fuel, propane, and aerosols in large quantities), perishable food and beverages, live animals or plants, illegal goods of any kind, weapons and ammunition, stolen property, and items with strong or offensive odours."
       },
     ]
   },
@@ -205,7 +205,7 @@ const faqCategories = [
     faqs: [
       {
         q: "Do you offer international shipping of stored items?",
-        a: "SafeStorage Dubai partners with reputable international freight and logistics providers to offer shipping services for customers who need their stored belongings sent overseas. Whether you are moving to Europe, Asia, Australia, or the Americas, we can coordinate the packing, documentation, and shipping of your items from our facility to your international address."
+        a: "SafeStorage UAE partners with reputable international freight and logistics providers to offer shipping services for customers who need their stored belongings sent overseas. Whether you are moving to Europe, Asia, Australia, or the Americas, we can coordinate the packing, documentation, and shipping of your items from our facility to your international address."
       },
     ]
   },
@@ -213,12 +213,12 @@ const faqCategories = [
     title: "E-Commerce & Business Storage",
     faqs: [
       {
-        q: "How does SafeStorage support e-commerce businesses in Dubai?",
-        a: "SafeStorage Dubai supports e-commerce businesses with a flexible, cost-effective storage and fulfilment model. We provide catalogued inventory storage for online sellers, with individual SKU tracking, barcode labelling, and stock management reports available."
+        q: "How does SafeStorage support e-commerce businesses in the UAE?",
+        a: "SafeStorage UAE supports e-commerce businesses with a flexible, cost-effective storage and fulfilment model. We provide catalogued inventory storage for online sellers, with individual SKU tracking, barcode labelling, and stock management reports available."
       },
       {
         q: "Can SafeStorage handle seasonal inventory storage for retail businesses?",
-        a: "Yes. Many retail businesses in Dubai use SafeStorage to manage seasonal inventory — storing summer stock during winter, clearing showroom space during peak periods, or archiving discontinued product lines."
+        a: "Yes. Many retail businesses in the UAE use SafeStorage to manage seasonal inventory — storing summer stock during winter, clearing showroom space during peak periods, or archiving discontinued product lines."
       },
     ]
   },
@@ -226,12 +226,12 @@ const faqCategories = [
     title: "Student & Expat Storage",
     faqs: [
       {
-        q: "Is SafeStorage suitable for university students in Dubai?",
-        a: "Absolutely. SafeStorage Dubai is a popular storage solution for students at universities and colleges in Dubai and the wider UAE. Our pricing makes storage genuinely affordable for students on tight budgets. Student discounts are available — ask about our current student offer when you get a quote."
+        q: "Is SafeStorage suitable for university students in the UAE?",
+        a: "Absolutely. SafeStorage UAE is a popular storage solution for students at universities and colleges across the UAE. Our pricing makes storage genuinely affordable for students on tight budgets. Student discounts are available — ask about our current student offer when you get a quote."
       },
       {
-        q: "What makes SafeStorage ideal for Dubai expats specifically?",
-        a: "Dubai's large expat population faces unique storage challenges: frequent apartment moves as lease terms change, transitional periods between tenancies, temporary relocations back to home countries, and the general transience of expat life. SafeStorage is designed to accommodate all of these scenarios seamlessly."
+        q: "What makes SafeStorage ideal for UAE expats specifically?",
+        a: "The UAE's large expat population faces unique storage challenges: frequent apartment moves as lease terms change, transitional periods between tenancies, temporary relocations back to home countries, and the general transience of expat life. SafeStorage is designed to accommodate all of these scenarios seamlessly."
       },
     ]
   },
@@ -239,16 +239,16 @@ const faqCategories = [
     title: "Choosing a Storage Company",
     faqs: [
       {
-        q: "Why should I choose SafeStorage Dubai over other storage companies?",
-        a: "SafeStorage Dubai brings the storage to you. Our own trained team collects from your door, inventories and signs for every item, and delivers it back when you ask — nothing is subcontracted to third-party movers, so one company holds the chain of custody throughout."
+        q: "Why should I choose SafeStorage UAE over other storage companies?",
+        a: "SafeStorage UAE brings the storage to you. Our own trained team collects from your door, inventories and signs for every item, and delivers it back when you ask — nothing is subcontracted to third-party movers, so one company holds the chain of custody throughout."
       },
       {
-        q: "What should I compare when choosing a storage company in Dubai?",
-        a: "Compare four things. First, whether VAT is stated and the price quoted in writing before booking — many quotes exclude VAT, access fees or a deposit. Second, whether collection and delivery are included or billed separately as a moving job. Third, whether you receive a documented inventory signed at collection, which is your only record of what was handed over. Fourth, the contract terms — look for month-to-month billing with no minimum period and no early-termination penalty. SafeStorage Dubai meets all four, and holds a 4.9/5 rating across 11,000+ verified Google reviews."
+        q: "What should I compare when choosing a storage company in the UAE?",
+        a: "Compare four things. First, whether VAT is stated and the price quoted in writing before booking — many quotes exclude VAT, access fees or a deposit. Second, whether collection and delivery are included or billed separately as a moving job. Third, whether you receive a documented inventory signed at collection, which is your only record of what was handed over. Fourth, the contract terms — look for month-to-month billing with no minimum period and no early-termination penalty. SafeStorage UAE meets all four, and holds a 4.9/5 rating across 11,000+ verified Google reviews."
       },
       {
-        q: "Where can I store my furniture during renovation in Dubai?",
-        a: "SafeStorage Dubai stores furniture during home and villa renovations, with collection from anywhere in Dubai and delivery back once the work is finished. Our team wraps and loads the furniture at your door, inventories every piece, and stores it in a clean, dust-protected indoor unit at our Dubai Investment Park facility."
+        q: "Where can I store my furniture during renovation in the UAE?",
+        a: "SafeStorage UAE stores furniture during home and villa renovations, with collection from anywhere in the UAE and delivery back once the work is finished. Our team wraps and loads the furniture at your door, inventories every piece, and stores it in a clean, dust-protected indoor unit at our Dubai Investment Park facility."
       },
     ]
   },
@@ -259,7 +259,7 @@ const faqPageSchemas = [
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "@id": "https://safestorage.ae/faq#faqpage",
-    name: "Frequently Asked Questions — SafeStorage Dubai",
+    name: "Frequently Asked Questions — SafeStorage UAE",
     url: "https://safestorage.ae/faq",
     mainEntity: faqCategories.flatMap((cat) =>
       cat.faqs.map((faq) => ({
@@ -273,9 +273,9 @@ const faqPageSchemas = [
     "@context": "https://schema.org",
     "@type": "WebPage",
     "@id": "https://safestorage.ae/faq#webpage",
-    name: "FAQs — Frequently Asked Questions | SafeStorage Dubai",
+    name: "FAQs — Frequently Asked Questions | SafeStorage UAE",
     description:
-      "Find answers to common questions about SafeStorage Dubai. Learn about our storage units, pricing, pickup services, security, and more.",
+      "Find answers to common questions about SafeStorage UAE. Learn about our storage units, pricing, pickup services, security, and more.",
     url: "https://safestorage.ae/faq",
     isPartOf: { "@id": "https://safestorage.ae/#website" },
     inLanguage: "en-AE",
@@ -334,14 +334,14 @@ const notAllowed = [
 
 const keyFacts = [
   "Pay only for the space you use — no setup fees",
-  "Door-to-Door service anywhere in Dubai",
+  "Door-to-Door service anywhere in the UAE",
   "Secure, clean, dust-protected indoor units",
   "Month-to-month contracts — no long-term lock-in",
   "Same-day pickup available before 12 PM",
   "Dedicated storage consultant for every customer",
   "Professional packing service available",
   "Multiple payment methods accepted",
-  "10+ years experience serving Dubai customers",
+  "10+ years experience serving UAE customers",
   "100,000+ satisfied customers globally",
 ]
 
@@ -377,7 +377,7 @@ export default function FAQPage() {
               <Image
                 priority
                 src="/landing/faq-photo.webp"
-                alt="A SafeStorage Dubai consultant answering a customer's storage questions"
+                alt="A SafeStorage UAE consultant answering a customer's storage questions"
                 width={1400}
                 height={700}
                 sizes="(max-width: 900px) 94vw, 50vw"
@@ -427,11 +427,11 @@ export default function FAQPage() {
             <div>
               <span className={s.howEyebrow}>Guide</span>
               <h2 className={p.longH2}>
-                Complete guide to <em>self storage in Dubai.</em>
+                Complete guide to <em>self storage in the UAE.</em>
               </h2>
             </div>
             <p>
-              Choosing a self storage solution in Dubai can be confusing — units vary in size, facilities
+              Choosing a self storage solution in the UAE can be confusing — units vary in size, facilities
               differ in quality, and pricing models are not always transparent.
             </p>
           </div>
@@ -531,7 +531,7 @@ export default function FAQPage() {
             <div>
               <span className={s.howEyebrow}>In short</span>
               <h2 className={p.longH2}>
-                SafeStorage Dubai — <em>key facts.</em>
+                SafeStorage UAE — <em>key facts.</em>
               </h2>
             </div>
           </div>

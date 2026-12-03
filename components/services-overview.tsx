@@ -6,7 +6,7 @@ const services = [
     emoji: "🏠",
     title: "Personal & Household Storage",
     slug: "/personal-storage-dubai",
-    body: "Moving to a new apartment? Renovating your villa? Or simply need more space at home? Our personal storage units keep your furniture, clothing, electronics, and seasonal items safe in secure, clean facilities across Dubai. Units start from 25 sq ft — perfect for a studio apartment's worth of belongings — up to 200+ sq ft for an entire villa's contents.",
+    body: "Moving to a new apartment? Renovating your villa? Or simply need more space at home? Our personal storage units keep your furniture, clothing, electronics, and seasonal items safe in secure, clean facilities with pickup across the UAE. Units start from 25 sq ft — perfect for a studio apartment's worth of belongings — up to 200+ sq ft for an entire villa's contents.",
     popular: "Families during villa renovations, expats relocating between areas, couples downsizing apartments.",
     color: "#0A2463",
   },
@@ -38,11 +38,11 @@ export default function ServicesOverview() {
             Our Services
           </div>
           <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-dubai-navy mb-4">
-            Storage Solutions for Every Need in Dubai
+            Storage Solutions for Every Need in the UAE
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
             Whether you&apos;re a family, a freelancer, or a fast-growing business — SafeStorage has the right unit size,
-            security level, and plan to match your needs. Serving all Dubai areas with door-to-door service.
+            security level, and plan to match your needs. Door-to-door pickup across the UAE, stored at our secure Dubai facility.
           </p>
         </div>
 

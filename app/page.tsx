@@ -18,23 +18,23 @@ import { getSeoOverride, withSeoMetadata, schemasWithOverride } from "@/lib/seo-
 import { SeoExtraSections, SeoIntro } from "@/components/seo-extras"
 
 const baseMetadata: Metadata = {
-  title: { absolute: "Best Secured Safe Storage Solution Dubai | Safe Storage UAE" },
+  title: { absolute: "Best Secure Storage Solution in the UAE | Safe Storage UAE" },
   description:
-    "Secure Storage in Dubai & the UAE for homes, offices & businesses. Flexible plans, affordable rates & 24/7 access to monitoring.",
+    "Secure storage across the UAE for homes, offices & businesses. We collect from Dubai, Abu Dhabi, Sharjah & more and store at our Dubai facility, 24/7 monitored.",
   keywords:
-    "Best Self Storage in Dubai, Self Storage Company in Dubai, Personal and Business Self Storage, Storage Service in Dubai, Premium Self Storage, Self Storage Dubai, Self Storage in Dubai, Storage Dubai, Storage in Dubai, Household Storage Dubai, Safe Storage UAE",
+    "Best Self Storage in Dubai, Self Storage Company in Dubai, Personal and Business Self Storage, Storage Service in Dubai, Premium Self Storage, Self Storage Dubai, Self Storage in Dubai, Storage Dubai, Storage in Dubai, Household Storage Dubai, Safe Storage UAE, Self Storage UAE, Storage UAE, Storage in UAE, Self Storage Abu Dhabi, Storage Sharjah",
   // og:title now matches the page title — they previously disagreed, and both
   // image paths (/og-home.jpg, /twitter-home.jpg) pointed at files that did not
   // exist in public/, so every share rendered with a broken image.
   openGraph: {
     url: "https://safestorage.ae",
-    siteName: "SafeStorage Dubai",
+    siteName: "SafeStorage UAE",
     images: [
       {
         url: "/og-cover-2026.jpg",
         width: 1200,
         height: 630,
-        alt: "SafeStorage Dubai Facility",
+        alt: "SafeStorage UAE Facility",
       },
     ],
     locale: "en_AE",

@@ -32,7 +32,7 @@ export default function PricingPage() {
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tighter">
                 {/* Carries both the location and the price — the audit flagged this
                     H1 as having neither. */}
-                Storage Prices in Dubai — From 12 AED/sqft
+                Storage Prices in the UAE — From 12 AED/sqft
               </h1>
               <p className="text-xl text-muted-foreground max-w-[800px] mx-auto">
                 Transparent pricing with no hidden fees. Pay for what you need, when you need it.
@@ -175,7 +175,7 @@ export default function PricingPage() {
               Get the Best Storage Plan Today – Safe, Affordable & Hassle-Free!
             </h2>
             <p className="text-xl mb-8 text-primary-foreground/90">
-              Join thousands of satisfied customers who trust SafeStorage Dubai
+              Join thousands of satisfied customers who trust SafeStorage UAE
             </p>
             <Button size="lg" variant="secondary" className="text-lg bg-white text-primary hover:bg-white/90" asChild>
               <Link href="/get-quote">

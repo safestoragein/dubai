@@ -32,11 +32,11 @@ import fx from "@/components/landing/home-fx.module.css"
  */
 
 export const metadata: Metadata = {
-  title: { absolute: "Customer Reviews & Testimonials | SafeStorage Dubai" },
+  title: { absolute: "Customer Reviews & Testimonials | SafeStorage UAE" },
   description:
-    "See why 100,000+ customers trust SafeStorage Dubai. Read real reviews about our secure safe storage.",
+    "See why 100,000+ customers trust SafeStorage UAE. Read real reviews about our secure safe storage.",
   keywords:
-    "SafeStorage Dubai reviews, Storage testimonials UAE, Customer stories Dubai, Trusted storage Dubai, Storage company reviews, SafeStorage feedback, Best storage Dubai reviews, Reliable storage UAE, Business storage testimonials, Household storage reviews, Secure storage ratings, Storage service feedback, Dubai storage experiences, SafeStorage customer success",
+    "SafeStorage UAE reviews, Storage testimonials UAE, Customer stories UAE, Customer stories Dubai, Trusted storage Dubai, Storage company reviews, SafeStorage feedback, Best storage Dubai reviews, Reliable storage UAE, Business storage testimonials, Household storage reviews, Secure storage ratings, Storage service feedback, Dubai storage experiences, SafeStorage customer success",
   alternates: {
     canonical: "https://safestorage.ae/testimonials",
   },
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   // merging into it, so declaring one drops the root's images.
   openGraph: {
     url: "https://safestorage.ae/testimonials",
-    images: [{ url: "/og-cover-2026.jpg", width: 1200, height: 630, alt: "SafeStorage Dubai" }],
+    images: [{ url: "/og-cover-2026.jpg", width: 1200, height: 630, alt: "SafeStorage UAE" }],
   },
 }
 
@@ -105,17 +105,17 @@ const whyChoose = [
 const story = [
   {
     e: "📖",
-    title: "A decade of serving Dubai",
+    title: "A decade of serving the UAE",
     text: "Founded over a decade ago to make storage in the UAE convenient, affordable and trustworthy.",
   },
   {
     e: "🤝",
-    title: "Service quality Dubai trusts",
+    title: "Service quality the UAE trusts",
     text: "You are assigned a dedicated storage consultant who manages your account personally.",
   },
   {
     e: "🧼",
-    title: "Clean storage built for Dubai",
+    title: "Clean storage built for the UAE",
     text: "Every item is kept in clean, indoor space, off the floor on pallets or shelving, and handled with real care.",
   },
   {
@@ -132,16 +132,16 @@ const story = [
 
 const faqs = [
   {
-    q: "Why do so many Dubai residents recommend SafeStorage to friends?",
+    q: "Why do so many UAE residents recommend SafeStorage to friends?",
     a: "The most common reason customers recommend SafeStorage is the ease of the entire experience. Unlike traditional self-storage where you do all the work yourself, SafeStorage handles everything — pickup, packing, transport, storage, and delivery. Customers are consistently surprised by how smooth and stress-free the process is.",
   },
   {
-    q: "How do customers rate SafeStorage Dubai?",
-    a: "SafeStorage Dubai maintains a consistently high customer satisfaction rating across all review platforms. Our customers regularly highlight the professionalism of our pickup team, the reliability of our service, the quality of our clean and secure facilities, and the helpfulness of our customer support team.",
+    q: "How do customers rate SafeStorage UAE?",
+    a: "SafeStorage UAE maintains a consistently high customer satisfaction rating across all review platforms. Our customers regularly highlight the professionalism of our pickup team, the reliability of our service, the quality of our clean and secure facilities, and the helpfulness of our customer support team.",
   },
   {
-    q: "Do expats living in Dubai find SafeStorage particularly useful?",
-    a: "Yes. Expats are one of our largest customer groups. SafeStorage allows customers to manage their storage accounts entirely by phone or email, and we can coordinate pickup and delivery even when the customer is not physically in Dubai. Many expats leave their belongings with us between assignments and simply notify us when they need delivery to their new address.",
+    q: "Do expats living in the UAE find SafeStorage particularly useful?",
+    a: "Yes. Expats are one of our largest customer groups. SafeStorage allows customers to manage their storage accounts entirely by phone or email, and we can coordinate pickup and delivery even when the customer is not physically in the UAE. Many expats leave their belongings with us between assignments and simply notify us when they need delivery to their new address.",
   },
   {
     q: "What do customers say about the condition of their items when returned?",
@@ -149,7 +149,7 @@ const faqs = [
   },
   {
     q: "What languages does the SafeStorage customer support team speak?",
-    a: "Our customer support team provides assistance in both English and Arabic, reflecting the diverse nature of Dubai's population. All contracts, invoices, and correspondence are available in both languages. We also have team members who can communicate in Hindi, Urdu, and Tagalog to serve our South Asian and Filipino customer base.",
+    a: "Our customer support team provides assistance in both English and Arabic, reflecting the diverse nature of the UAE's population. All contracts, invoices, and correspondence are available in both languages. We also have team members who can communicate in Hindi, Urdu, and Tagalog to serve our South Asian and Filipino customer base.",
   },
 ]
 
@@ -158,9 +158,9 @@ const testimonialsSchemas = [
     "@context": "https://schema.org",
     "@type": "WebPage",
     "@id": "https://safestorage.ae/testimonials#webpage",
-    name: "Customer Testimonials | SafeStorage Dubai Reviews",
+    name: "Customer Testimonials | SafeStorage UAE Reviews",
     description:
-      "Real reviews and testimonials from satisfied SafeStorage Dubai customers. See why we're trusted by 100,000+ customers.",
+      "Real reviews and testimonials from satisfied SafeStorage UAE customers. See why we're trusted by 100,000+ customers.",
     url: "https://safestorage.ae/testimonials",
     isPartOf: { "@id": "https://safestorage.ae/#website" },
     inLanguage: "en-AE",
@@ -221,7 +221,7 @@ export default function TestimonialsPage() {
               <Image
                 priority
                 src="/landing/testimonials-photo.webp"
-                alt="SafeStorage Dubai customers holding five-star review cards in the reception"
+                alt="SafeStorage UAE customers holding five-star review cards in the reception"
                 width={1400}
                 height={790}
                 sizes="(max-width: 900px) 94vw, 50vw"
@@ -245,7 +245,7 @@ export default function TestimonialsPage() {
                 <div className={s.uspHead}>
                   <span className={s.howEyebrow}>Customer reviews</span>
                   <h2 className={p.longH2}>
-                    Real stories from <em>SafeStorage Dubai.</em>
+                    Real stories from <em>SafeStorage UAE.</em>
                   </h2>
                 </div>
               }
@@ -275,7 +275,7 @@ export default function TestimonialsPage() {
           </HomeReveal>
         </section>
 
-        {/* why Dubai residents choose us */}
+        {/* why UAE residents choose us */}
         <section className={`${s.darkBand} ${s.whyBand}`}>
           <div className={s.wrap}>
             <div className={s.bandHead}>
@@ -284,7 +284,7 @@ export default function TestimonialsPage() {
                 What sets <em>SafeStorage apart.</em>
               </h2>
               <p>
-                With over 10 years of experience serving Dubai, SafeStorage has built a reputation for
+                With over 10 years of experience serving the UAE, SafeStorage has built a reputation for
                 reliability, security, and outstanding customer service.
               </p>
             </div>
@@ -308,7 +308,7 @@ export default function TestimonialsPage() {
             <div>
               <span className={s.howEyebrow}>Behind the reviews</span>
               <h2 className={p.longH2}>
-                Why {CUSTOMERS_GLOBAL} customers <em>trust SafeStorage Dubai.</em>
+                Why {CUSTOMERS_GLOBAL} customers <em>trust SafeStorage UAE.</em>
               </h2>
             </div>
             <p>
@@ -344,7 +344,7 @@ export default function TestimonialsPage() {
 
         <CtaBand
           title="Join thousands of happy customers"
-          blurb="Experience Dubai's most trusted storage service. Door-to-Door pickup, clean and secure storage, 24/7 security — transparent pricing with no hidden fees."
+          blurb="Experience a trusted storage service across the UAE. Door-to-Door pickup, clean and secure storage, 24/7 security — transparent pricing with no hidden fees."
           ctaLabel="Get a Free Quote"
           whatsAppLabel="WhatsApp Us"
           callLabel="Call Now"

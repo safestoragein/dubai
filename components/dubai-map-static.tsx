@@ -61,11 +61,10 @@ export default function DubaiMapStatic() {
               viewport={{ once: true }}
               className="space-y-6"
             >
-              <h2 className="text-4xl font-bold tracking-tight">Storage Facilities Across Dubai</h2>
+              <h2 className="text-4xl font-bold tracking-tight">Pickup Across the UAE, Stored in Dubai</h2>
               <p className="text-xl text-muted-foreground">
-                SafeStorage Dubai operates multiple storage facilities across Dubai, ensuring you can find a convenient
-                location near you. Our facilities are strategically placed to serve all major residential and business
-                areas.
+                SafeStorage UAE collects from Dubai, Abu Dhabi, Sharjah, Ajman, Al Ain, Ras Al Khaimah and Fujairah, and
+                stores your belongings at our secure facility in Dubai Investment Park.
               </p>
 
               <div className="space-y-4">
@@ -120,7 +119,7 @@ export default function DubaiMapStatic() {
               <div className="absolute inset-0 bg-gray-100 flex items-center justify-center">
                 <Image
                   src="/images/dubai-locations-map.png"
-                  alt="Map of Dubai Storage Locations"
+                  alt="Map of SafeStorage UAE facility location in Dubai"
                   width={800}
                   height={600}
                   className="object-cover w-full h-full"

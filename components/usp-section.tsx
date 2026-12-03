@@ -78,7 +78,7 @@ export default function USPSection() {
             viewport={{ once: true }}
             className="text-4xl md:text-5xl font-bold tracking-tight"
           >
-            SafeStorage Dubai – Our Unique Selling Proposition
+            SafeStorage UAE – Our Unique Selling Proposition
           </m.h2>
         </div>
         <m.div

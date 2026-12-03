@@ -206,7 +206,7 @@ export default function HeroSectionQuote() {
 
             {/* LCP element — h1, no animation dependency */}
             <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold mb-4 leading-tight">
-              Dubai&apos;s Most Trusted{" "}
+              The UAE&apos;s Most Trusted{" "}
               <span className="text-dubai-gold">Storage Partner</span>
             </h1>
 
@@ -242,7 +242,7 @@ export default function HeroSectionQuote() {
 
             {/* Descriptive paragraph — keyword-rich, fully SSR'd for Google */}
             <p className="text-white/80 text-base md:text-lg max-w-2xl mx-auto mb-5 leading-relaxed">
-              SafeStorage provides secure, clean self-storage units across Dubai with doorstep pickup and delivery.
+              SafeStorage provides secure, clean self-storage units with doorstep pickup and delivery across the UAE, stored at our secure Dubai facility.
               Whether you&apos;re renovating your villa, relocating between apartments, or need business inventory storage —
               we handle everything from your door to our facility. No truck rental needed. Flexible monthly plans from 12 AED / sqft.
             </p>

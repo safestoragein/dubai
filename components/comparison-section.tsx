@@ -84,7 +84,7 @@ export default function ComparisonSection() {
         >
           <div className="grid grid-cols-3 bg-primary text-primary-foreground p-4 font-medium">
             <div className="text-left">Feature</div>
-            <div className="text-center">SafeStorage Dubai 🏆</div>
+            <div className="text-center">SafeStorage UAE 🏆</div>
             <div className="text-center">Other Providers ❌</div>
           </div>
 

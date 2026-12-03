@@ -24,7 +24,7 @@ export default function Footer() {
             <Link href="/" className="flex items-center">
               <Image
                 src="/images/design-mode/logo.png"
-                alt="SafeStorage Dubai Logo"
+                alt="SafeStorage UAE Logo"
                 width={185}
                 height={48}
                 className="h-12 w-auto brightness-0 invert"
@@ -32,7 +32,7 @@ export default function Footer() {
               />
             </Link>
             <p className="text-dubai-sand/80 max-w-xs">
-              Dubai&apos;s most trusted storage partner since 2015. Secure units, 24/7 security, and door-to-door service.
+              The UAE&apos;s trusted storage partner since 2015. Secure units, 24/7 security, and door-to-door pickup across the UAE.
             </p>
             {/* Google Rating */}
             <div className="flex items-center gap-2 pt-2">
@@ -214,7 +214,7 @@ export default function Footer() {
         </div>
 
         <div className="py-6 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-dubai-sand/60">
-          <p>&copy; {new Date().getFullYear()} SafeStorage Dubai. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} SafeStorage UAE. All rights reserved.</p>
           <div className="flex gap-6">
             <Link href="/privacy-policy" prefetch={false} className="hover:text-dubai-gold transition-colors">Privacy Policy</Link>
             <Link href="/terms-and-conditions" prefetch={false} className="hover:text-dubai-gold transition-colors">Terms & Conditions</Link>

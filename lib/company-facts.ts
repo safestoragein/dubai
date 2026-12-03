@@ -1,4 +1,4 @@
-// SINGLE SOURCE OF TRUTH for every externally-published fact about SafeStorage Dubai.
+// SINGLE SOURCE OF TRUTH for every externally-published fact about SafeStorage UAE.
 //
 // Why this file exists
 // --------------------
@@ -102,7 +102,7 @@ export const DOCUMENT_RETRIEVAL = "with one week's advance notice"
 export const PROCESS_STEP_COUNT = 4
 
 /**
- * Blog byline. The visible byline read "SafeStorage Dubai Editorial Team" while
+ * Blog byline. The visible byline read "SafeStorage UAE Editorial Team" while
  * the BlogPosting schema declared author "SafeStorage Dubai" — a mismatch on
  * every post. Use this for both, so the rendered byline and the marked-up author
  * are always the same string.
@@ -111,7 +111,7 @@ export const PROCESS_STEP_COUNT = 4
  * named authors who have real profile pages, photos and credentials remains the
  * higher-value fix — it needs actual people, so it cannot be done in code alone.
  */
-export const BLOG_AUTHOR = "SafeStorage Dubai Editorial Team"
+export const BLOG_AUTHOR = "SafeStorage UAE Editorial Team"
 
 /** Real social profiles. Must match the sameAs array in structured-data.ts. */
 export const SOCIAL = {

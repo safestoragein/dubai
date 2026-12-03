@@ -31,7 +31,7 @@ export default function LandingQuoteSection() {
 
         <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-start">
           <m.div initial={{ opacity: 0, x: -30 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.5 }}>
-            <h3 className="text-2xl font-bold mb-6 text-dubai-navy">Why Choose SafeStorage Dubai?</h3>
+            <h3 className="text-2xl font-bold mb-6 text-dubai-navy">Why Choose SafeStorage UAE?</h3>
             <p className="text-dubai-navy/70 mb-8">
               We offer premium storage solutions with transparent pricing and exceptional service. Our secure,
               clean facilities ensure your belongings remain in perfect condition.
@@ -62,7 +62,7 @@ export default function LandingQuoteSection() {
             <div className="bg-dubai-gold/10 p-6 rounded-xl border border-dubai-gold/20">
               <h4 className="font-bold mb-2 text-dubai-navy">Customer Satisfaction Guaranteed</h4>
               <p className="text-dubai-navy/70">
-                Join thousands of satisfied customers who trust SafeStorage Dubai for their storage needs. Our 5-star
+                Join thousands of satisfied customers who trust SafeStorage UAE for their storage needs. Our 5-star
                 rated service ensures peace of mind.
               </p>
             </div>

@@ -5,7 +5,7 @@ import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: "Thank You",
-  description: "Thank you for choosing SafeStorage Dubai. We'll be in touch soon to discuss your storage needs.",
+  description: "Thank you for choosing SafeStorage UAE. We'll be in touch soon to discuss your storage needs.",
   alternates: {
     canonical: "https://safestorage.ae/thank-you",
   },

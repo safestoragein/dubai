@@ -12,8 +12,8 @@ export default function WhyChooseUs() {
       icon: Truck,
       title: "Door-to-door Service",
       description:
-        "We come to you — anywhere in Dubai. Our team brings packing materials, carefully loads your items, and transports them safely to our facility — so there is no van rental or heavy lifting needed on your part. When you need items back, we deliver to your door.",
-      highlight: "Anywhere Dubai",
+        "We come to you — anywhere in the UAE. Our team brings packing materials, carefully loads your items, and transports them safely to our secure Dubai facility — so there is no van rental or heavy lifting needed on your part. When you need items back, we deliver to your door.",
+      highlight: "Anywhere in the UAE",
     },
     {
       icon: Users,
@@ -33,7 +33,7 @@ export default function WhyChooseUs() {
       icon: Smartphone,
       title: "Same-Day Pickup Available",
       description:
-        "Need storage urgently? We offer same-day pickup for bookings confirmed before 12 PM across Dubai. Emergency storage available for sudden relocations, evictions, or renovation overruns — just call +971505773388 and we'll arrange collection within hours.",
+        "Need storage urgently? We offer same-day pickup for bookings confirmed before 12 PM in Dubai. Emergency storage available for sudden relocations, evictions, or renovation overruns — just call +971505773388 and we'll arrange collection within hours.",
       highlight: "Book by 12 PM",
     },
     {
@@ -52,9 +52,9 @@ export default function WhyChooseUs() {
     },
     {
       icon: Users,
-      title: "Multiple Dubai Locations",
+      title: "UAE-Wide Pickup",
       description:
-        "Facilities conveniently located near Dubai Marina, Business Bay, Jumeirah, and Dubai Investment Park. Choose the location closest to you for quicker access and faster pickup and delivery turnaround. New locations opening regularly.",
+        "We collect from Dubai, Abu Dhabi, Sharjah, Ajman, Al Ain, Ras Al Khaimah and Fujairah, and store everything at our secure facility in Dubai Investment Park. Wherever you are in the UAE, we pick up and deliver back to your door.",
       highlight: "All Areas",
     },
     {

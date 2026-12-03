@@ -20,11 +20,11 @@ import p from "@/components/locations/location-landing.module.css"
 import fx from "@/components/contact/contact-fx.module.css"
 
 export const metadata: Metadata = {
-  title: { absolute: "Contact The Self Storage Services in Dubai | Safe Storage" },
+  title: { absolute: "Contact The Self Storage Services in the UAE | Safe Storage" },
   description:
-    "Get in touch for household, business, document & box storage in Dubai & UAE. Ask about quotes, locations, plans & 24/7 support.",
+    "Get in touch for household, business, document & box storage across the UAE. Ask about quotes, locations, plans & 24/7 support.",
   keywords:
-    "Contact Self Storage Solutions in Dubai, Secure Storage Booking Dubai, Contact Storage Services Dubai, Business Storage Inquiries Dubai, Document Safe Storage Dubai, storage solutions Dubai, secure storage contact UAE, self storage units Dubai, storage facility enquiry, 24/7 storage support Dubai, home storage",
+    "Contact Self Storage Solutions in UAE, Contact Self Storage Solutions in Dubai, Secure Storage Booking Dubai, Contact Storage Services Dubai, Business Storage Inquiries Dubai, Document Safe Storage Dubai, storage solutions Dubai, secure storage contact UAE, self storage units Dubai, storage facility enquiry, 24/7 storage support Dubai, home storage",
   alternates: {
     canonical: "https://safestorage.ae/contact",
   },
@@ -33,10 +33,10 @@ export const metadata: Metadata = {
   // at the homepage and contradicted this page's own canonical tag.
   openGraph: {
     url: "https://safestorage.ae/contact",
-    siteName: "SafeStorage Dubai",
+    siteName: "SafeStorage UAE",
     locale: "en_AE",
     type: "website",
-    images: [{ url: "/og-cover-2026.jpg", width: 1200, height: 630, alt: "Contact SafeStorage Dubai" }],
+    images: [{ url: "/og-cover-2026.jpg", width: 1200, height: 630, alt: "Contact SafeStorage UAE" }],
   },
   twitter: {
     card: "summary_large_image",
@@ -55,15 +55,15 @@ const contactFaqs = [
   },
   {
     q: "What information do I need to provide to get a quote?",
-    a: "What you need to store, roughly how long, and your pickup location in Dubai. Photos on WhatsApp help for bulk or unusual items.",
+    a: "What you need to store, roughly how long, and your pickup location in the UAE. Photos on WhatsApp help for bulk or unusual items.",
   },
   {
     q: "Do you have customer support in English and Arabic?",
     a: "Yes. Our team supports customers in both English and Arabic.",
   },
   {
-    q: "What areas of Dubai do you serve?",
-    a: "All of Dubai door to door — from Palm Jumeirah and Dubai Marina to Deira, Mirdif and Dubai Investment Park — plus Sharjah, Ajman and Abu Dhabi.",
+    q: "Which areas of the UAE do you serve?",
+    a: "Door to door across the UAE — Dubai (Palm Jumeirah, Dubai Marina, Deira, Mirdif, Dubai Investment Park and more), Abu Dhabi, Sharjah, Ajman, Al Ain, Ras Al Khaimah and Fujairah. Everything is stored at our Dubai facility.",
   },
   {
     q: "How do I get started?",
@@ -83,8 +83,8 @@ const contactSchemas = [
     "@context": "https://schema.org",
     "@type": "ContactPage",
     "@id": "https://safestorage.ae/contact#webpage",
-    name: "Contact SafeStorage Dubai",
-    description: "Contact SafeStorage Dubai for storage solutions. Call +971505773388, email support@safestorage.ae, or get a free quote online.",
+    name: "Contact SafeStorage UAE",
+    description: "Contact SafeStorage UAE for storage solutions. Call +971505773388, email support@safestorage.ae, or get a free quote online.",
     url: "https://safestorage.ae/contact",
     isPartOf: { "@id": "https://safestorage.ae/#website" },
     mainEntity: { "@id": "https://safestorage.ae/#organization" },
@@ -119,7 +119,7 @@ export default function Contact() {
             <div className={`${s.heroContent} ${p.split2Copy}`}>
               <span className={s.heroTag}>Contact us</span>
               <h1>
-                Contact SafeStorage Dubai <br className={s.mBreakDesk} />
+                Contact SafeStorage UAE <br className={s.mBreakDesk} />
                 <em>We Reply in 15 Minutes</em>
               </h1>
               <p>A free quote, storage advice or a quick question — call, WhatsApp or send us a message.</p>
@@ -138,7 +138,7 @@ export default function Contact() {
               <Image
                 priority
                 src="/landing/contact-photo.webp"
-                alt="A SafeStorage Dubai consultant helping a customer at the front desk"
+                alt="A SafeStorage UAE consultant helping a customer at the front desk"
                 width={1400}
                 height={788}
                 sizes="(max-width: 900px) 94vw, 50vw"
@@ -206,7 +206,7 @@ export default function Contact() {
                     ~465 KiB of Maps JavaScript stays off the first paint.
                     Same pin as the Google Business Profile record. */}
                 <LazyMapEmbed
-                  title="SafeStorage Dubai facility location — Building 23, Warehouse 5, DIP-1"
+                  title="SafeStorage UAE facility location — Building 23, Warehouse 5, DIP-1"
                   src="https://maps.google.com/maps?q=24.9903469,55.1539764&z=16&output=embed"
                 />
               </div>

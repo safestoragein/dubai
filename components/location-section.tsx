@@ -55,7 +55,7 @@ export default function LocationSection() {
             viewport={{ once: true }}
             className="text-4xl md:text-5xl font-bold tracking-tight"
           >
-            Storage Services in Dubai – Serving All Major Areas
+            Storage Services Across the UAE – Pickup From All Major Areas
           </m.h2>
           <m.p
             initial={{ opacity: 0, y: 20 }}
@@ -64,8 +64,8 @@ export default function LocationSection() {
             transition={{ delay: 0.2 }}
             className="text-xl text-muted-foreground max-w-[800px]"
           >
-            SafeStorage Dubai provides premium self-storage services across Dubai, Al Barsha, Deira, Business Bay, JLT,
-            Dubai Marina, and more. No matter where you are in the city, our secure and clean storage units
+            SafeStorage UAE provides premium self-storage with pickup across Dubai, Abu Dhabi, Sharjah, Ajman, Al Ain, Al Barsha, Deira, Business Bay, JLT,
+            Dubai Marina, and more. No matter where you are in the UAE, our secure and clean storage units
             are easily accessible.
           </m.p>
         </div>

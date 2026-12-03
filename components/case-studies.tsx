@@ -56,7 +56,7 @@ export default function CaseStudies() {
             viewport={{ once: true }}
             className="text-4xl md:text-5xl font-bold tracking-tight"
           >
-            How SafeStorage Helped Dubai Residents & Businesses
+            How SafeStorage Helped UAE Residents & Businesses
           </m.h2>
           <m.p
             initial={{ opacity: 0, y: 20 }}
@@ -65,7 +65,7 @@ export default function CaseStudies() {
             transition={{ delay: 0.2 }}
             className="text-xl text-muted-foreground max-w-3xl"
           >
-            Real success stories from our satisfied customers across Dubai
+            Real success stories from our satisfied customers across the UAE
           </m.p>
         </div>
 

@@ -22,7 +22,7 @@ export const processFaqs: { q: string; a: string }[] = [
     a: "Yes — name the box, furniture piece or documents and we deliver only those within 24–48 hours. The rest stays in storage.",
   },
   {
-    q: "What areas of Dubai do you collect from?",
-    a: "Every neighbourhood — Business Bay, Marina, JBR, Jumeirah, Downtown, Palm, JLT, JVC, Al Barsha, Mirdif, Deira, Al Quoz, DIP and the rest.",
+    q: "Which areas of the UAE do you collect from?",
+    a: "We collect across the UAE — Dubai (Business Bay, Marina, JBR, Jumeirah, Downtown, JLT, JVC, Al Barsha, Mirdif, Deira, Al Quoz, DIP and more), Abu Dhabi, Sharjah, Ajman, Al Ain, Ras Al Khaimah and Fujairah. Everything is stored at our secure Dubai facility.",
   },
 ]

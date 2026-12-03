@@ -29,14 +29,14 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL('https://safestorage.ae'),
   title: {
-    default: "SafeStorage Dubai - Premium Self Storage Solutions | Call +971505773388",
-    template: "%s | SafeStorage Dubai"
+    default: "SafeStorage UAE - Premium Self Storage Solutions | Call +971505773388",
+    template: "%s | SafeStorage UAE"
   },
-  description: "Dubai's most trusted self storage facility offering secure units, 24/7 security, and door-to-door service. Call +971505773388 for instant quote.",
+  description: "The UAE's trusted self storage company offering secure units, 24/7 security, and door-to-door pickup across the UAE. Call +971505773388 for instant quote.",
   keywords: "self storage dubai, storage units dubai, secure storage dubai, business storage, personal storage, vehicle storage, document storage, storage facility dubai, dubai storage solutions, furniture storage dubai, moving storage dubai",
-  authors: [{ name: "SafeStorage Dubai" }],
-  creator: "SafeStorage Dubai",
-  publisher: "SafeStorage Dubai",
+  authors: [{ name: "SafeStorage UAE" }],
+  creator: "SafeStorage UAE",
+  publisher: "SafeStorage UAE",
   formatDetection: {
     email: false,
     address: false,
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   // Pages that need an explicit og:url (the homepage, key landing pages) declare
   // their own openGraph block.
   openGraph: {
-    siteName: "SafeStorage Dubai",
+    siteName: "SafeStorage UAE",
     locale: "en_AE",
     type: "website",
     images: [
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
         url: "/og-cover-2026.jpg",
         width: 1200,
         height: 630,
-        alt: "SafeStorage Dubai - Premium Storage Facility"
+        alt: "SafeStorage UAE - Premium Storage Facility"
       }
     ]
   },

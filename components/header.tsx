@@ -85,7 +85,7 @@ export default function Header() {
         <Link href="/" className="flex items-center shrink-0">
           <Image
             src="/images/design-mode/logo.png"
-            alt="SafeStorage Dubai Logo"
+            alt="SafeStorage UAE Logo"
             width={185}
             height={48}
             className="h-12 w-auto"

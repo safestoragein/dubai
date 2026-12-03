@@ -5,14 +5,14 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 
 const faqs = [
   {
-    question: "How much does storage cost in Dubai?",
+    question: "How much does storage cost in the UAE?",
     answer:
-      "SafeStorage Dubai offers secure storage starting from 12 AED / sqft. The final price depends on the unit size, rental duration, and any additional services. Importantly, our pricing is fully transparent — what we quote is what you pay, with no admin fees, hidden charges, or deposit surprises. We also offer a price-match guarantee: show us a lower quote and we'll beat it.",
+      "SafeStorage UAE offers secure storage starting from 12 AED / sqft. The final price depends on the unit size, rental duration, and any additional services. Importantly, our pricing is fully transparent — what we quote is what you pay, with no admin fees, hidden charges, or deposit surprises. We also offer a price-match guarantee: show us a lower quote and we'll beat it.",
   },
   {
-    question: "Do you offer door-to-door service across Dubai?",
+    question: "Do you offer door-to-door service across the UAE?",
     answer:
-      "Yes — we offer door-to-door pickup & delivery across Dubai. Our professional team will come to your home or office anywhere in Dubai, bring packing materials, carefully load your items, and transport them to our secure facility. When you need anything back, we deliver it to your door. No truck rental and no heavy lifting needed on your part. Same-day pickup is available for bookings confirmed before 12 PM.",
+      "Yes — we offer door-to-door pickup & delivery across the UAE (Dubai, Abu Dhabi, Sharjah, Ajman, Al Ain, Ras Al Khaimah and Fujairah). Our professional team will come to your home or office, bring packing materials, carefully load your items, and transport them to our secure facility. When you need anything back, we deliver it to your door. No truck rental and no heavy lifting needed on your part. Same-day pickup is available for bookings confirmed before 12 PM.",
   },
   {
     question: "What size storage unit do I need?",
@@ -30,7 +30,7 @@ const faqs = [
       "Please note we do not store the following items: food or grocery items, liquids, detergents, cosmetics, ornaments or jewellery, medicines, and masala or spice items. For safety reasons we also do not allow flammable or combustible materials (petrol, gas cylinders), illegal or controlled substances, live plants or animals, firearms, explosives, or any hazardous chemicals. If you're unsure whether a specific item can be stored, simply call us on +971505773388 and we'll advise you immediately.",
   },
   {
-    question: "How do I get started with SafeStorage Dubai?",
+    question: "How do I get started with SafeStorage UAE?",
     answer:
       "Getting started is easy. Fill out the free quote form on our website, call us on +971505773388, or WhatsApp us — and one of our storage consultants will guide you through the entire process. We'll confirm your unit size, schedule your door-to-door pickup, and handle everything from there. Most customers are set up within 24 hours of their first enquiry.",
   },
@@ -68,7 +68,7 @@ export default function FAQSection() {
             viewport={{ once: true }}
             className="text-4xl md:text-5xl font-bold tracking-tight"
           >
-            Frequently Asked Questions About Storage in Dubai
+            Frequently Asked Questions About Storage in the UAE
           </m.h2>
         </div>
 

@@ -24,21 +24,21 @@ import Reveal from "./Reveal"
 const URL = "https://safestorage.ae/how-it-works"
 
 export const metadata: Metadata = {
-  title: { absolute: "How Self Storage Works in Dubai | Step by Step" },
+  title: { absolute: "How Self Storage Works in the UAE | Step by Step" },
   description:
-    "Learn how Safe Storage works in Dubai & UAE – easy booking, pickup, secure storage, and fast delivery for homes & businesses.",
+    "Learn how Safe Storage works across the UAE – easy booking, pickup, secure storage, and fast delivery for homes & businesses.",
   keywords:
-    "how storage works in Dubai, storage process Dubai, self storage guide Dubai, storage solutions UAE, safe storage guide Dubai, household storage process UAE, secure storage services Dubai, personal storage guide UAE, business storage process Dubai, Safe Storage Dubai guide",
+    "how storage works in the UAE, how storage works in Dubai, storage process UAE, storage process Dubai, self storage guide Dubai, storage solutions UAE, safe storage guide Dubai, household storage process UAE, secure storage services Dubai, personal storage guide UAE, business storage process Dubai, Safe Storage Dubai guide",
   alternates: {
     canonical: URL,
     languages: { en: URL, "x-default": URL },
   },
   openGraph: {
     url: URL,
-    siteName: "SafeStorage Dubai",
+    siteName: "SafeStorage UAE",
     locale: "en_AE",
     type: "website",
-    images: [{ url: "/og-cover-2026.jpg", width: 1200, height: 630, alt: "How SafeStorage Dubai works" }],
+    images: [{ url: "/og-cover-2026.jpg", width: 1200, height: 630, alt: "How SafeStorage UAE works" }],
   },
   twitter: {
     card: "summary_large_image",
@@ -89,7 +89,7 @@ const promises = [
   { Icon: FileSignature, t: "Signed inventory", b: "Every item recorded at your door.", anim: "swing" },
   { Icon: ShieldCheck, t: "24/7 security", b: "CCTV, access control, fire protection.", anim: "pulse" },
   { Icon: CalendarClock, t: "Back in 24–48 hours", b: "Everything, or just the boxes you name.", anim: "flip" },
-  { Icon: MapPin, t: "All of Dubai", b: "Every neighbourhood, door to door.", anim: "drop" },
+  { Icon: MapPin, t: "All of the UAE", b: "Pickup across every emirate, door to door.", anim: "drop" },
 ] as const
 
 /** Stagger index for an animated card. */
@@ -100,8 +100,8 @@ const howItWorksSchemas = [
     "@context": "https://schema.org",
     "@type": "WebPage",
     "@id": `${URL}#webpage`,
-    name: "How It Works | SafeStorage Dubai Storage Process",
-    description: "Learn how SafeStorage Dubai's simple 4-step process works: book, we collect, you access anytime.",
+    name: "How It Works | SafeStorage UAE Storage Process",
+    description: "Learn how SafeStorage UAE's simple 4-step process works: book, we collect, you access anytime.",
     url: URL,
     isPartOf: { "@id": "https://safestorage.ae/#website" },
     inLanguage: "en-AE",
@@ -109,7 +109,7 @@ const howItWorksSchemas = [
   {
     "@context": "https://schema.org",
     "@type": "HowTo",
-    name: "How to store your belongings with SafeStorage Dubai",
+    name: "How to store your belongings with SafeStorage UAE",
     step: steps.map((st, i) => ({ "@type": "HowToStep", position: i + 1, name: st.title, text: st.body })),
   },
   {
@@ -141,7 +141,7 @@ export default function HowItWorks() {
             <div className={`${s.heroContent} ${h.split2Copy}`}>
               <span className={s.heroTag}>How it works</span>
               <h1>
-                How SafeStorage Dubai Works – <br className={s.mBreakDesk} />
+                How SafeStorage UAE Works – <br className={s.mBreakDesk} />
                 <em>Four Simple Steps</em>
               </h1>
               <p>No truck rental, no heavy lifting, no trip to a warehouse. We take storage off your hands entirely.</p>
@@ -159,7 +159,7 @@ export default function HowItWorks() {
               <Image
                 priority
                 src="/landing/how-hero-scene-v2.webp"
-                alt="SafeStorage team loading boxes into a SafeStorage van in Dubai"
+                alt="SafeStorage team loading boxes into a SafeStorage van in the UAE"
                 width={1672}
                 height={941}
                 sizes="(max-width: 900px) 94vw, 50vw"
@@ -266,7 +266,7 @@ export default function HowItWorks() {
         </section>
 
         <CtaBand
-          title="Ready for hassle-free storage in Dubai?"
+          title="Ready for hassle-free storage in the UAE?"
           blurb="Tell us what you're storing and we'll confirm the space, the price and a pickup slot — usually within 15 minutes."
           ctaLabel="Get a Free Quote"
           whatsAppLabel="WhatsApp Us"
