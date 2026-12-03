@@ -61,14 +61,9 @@ export default function Footer() {
             <h3 className="text-lg font-medium text-dubai-gold">Storage</h3>
             <ul className="space-y-2 text-dubai-sand/80 text-sm">
               {[
-                ["/self-storage-dubai", "Self Storage Dubai"],
-                ["/personal-storage-dubai", "Personal Storage"],
-                ["/business-storage-dubai", "Business Storage"],
                 ["/self-storage-uae", "Self Storage UAE"],
                 ["/personal-storage-uae", "Personal Storage UAE"],
                 ["/business-storage-uae", "Business Storage UAE"],
-                ["/moving-storage-dubai", "Moving & Storage"],
-                ["/moving-storage-abu-dhabi", "Movers Abu Dhabi"],
                 ["/moving-storage-uae", "Movers UAE"],
                 ["/locations", "Locations"],
               ].map(([href, label]) => (
