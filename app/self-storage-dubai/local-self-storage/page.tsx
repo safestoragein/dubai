@@ -19,6 +19,8 @@ import { env } from "@/lib/env"
 import ls from "@/components/landing/landing.module.css"
 import lp from "@/components/locations/location-landing.module.css"
 import sk from "@/components/silo/silo-landing.module.css"
+import { getSeoOverride, withSeoMetadata, schemasWithOverride } from "@/lib/seo-override"
+import { SeoExtraSections, SeoIntro } from "@/components/seo-extras"
 
 /**
  * ★ MONEY PAGE — Silo 1 · /self-storage-dubai/local-self-storage/
@@ -53,7 +55,7 @@ import sk from "@/components/silo/silo-landing.module.css"
  * here 404s in the meantime, which is the rule: build the page, then redirect.
  */
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: { absolute: "Local Self Storage Dubai | Nearest Unit, Door-to-Door" },
   description:
     "Local self storage across Dubai. We collect from your door in Marina, JVC, Al Barsha + 30 areas. Pay only for the space you use, no lock-in. Call us.",
@@ -317,10 +319,19 @@ const comparison = [
   ["Inventory", "Digital, photographed", "Whatever you wrote on the box"],
 ]
 
-export default function LocalSelfStoragePage() {
+// Per-field overrides from the back office (modules/seo_pages). Every field
+// falls back to the hard-coded text in this file when unset; ISR so a missed
+// feed read self-heals within the hour.
+export const revalidate = 3600
+export async function generateMetadata(): Promise<Metadata> {
+  return withSeoMetadata(baseMetadata, await getSeoOverride("/self-storage-dubai/local-self-storage"))
+}
+
+export default async function LocalSelfStoragePage() {
+  const o = await getSeoOverride("/self-storage-dubai/local-self-storage")
   return (
     <>
-      <SchemaScript schema={pageSchemas} />
+      <SchemaScript schema={schemasWithOverride(pageSchemas, o)} />
       <SiloBreadcrumb
         trail={[
           { name: "Home", href: "/" },
@@ -340,9 +351,13 @@ export default function LocalSelfStoragePage() {
           <div className={lp.split2Inner} style={{ alignItems: "start" }}>
             <div className={`${ls.heroContent} ${lp.split2Copy}`}>
               <span className={ls.heroTag}>Local self storage</span>
-              <h1>
-                Local Self Storage in Dubai — <em>We Come to You</em>
-              </h1>
+              {o?.h1 ? (
+                <h1>{o.h1}</h1>
+              ) : (
+                <h1>
+                  Local Self Storage in Dubai — <em>We Come to You</em>
+                </h1>
+              )}
               <p>
                 In Dubai, “close” is a strange idea: the affordable yards sit in Al Quoz, Ras Al Khor and
                 DIP, and the convenient ones charge for being convenient. We solve it from the other end —
@@ -570,7 +585,7 @@ export default function LocalSelfStoragePage() {
               </h2>
             </div>
           </div>
-          <FaqAccordion items={faqData.slice(0, 5).map((f) => ({ q: f.question, a: f.answer }))} />
+          <FaqAccordion items={o?.faqs ?? faqData.slice(0, 5).map((f) => ({ q: f.question, a: f.answer }))} />
           <div className={ls.movingTip}>
             <p>
               Some things cannot be stored at all — the{" "}
@@ -587,6 +602,7 @@ export default function LocalSelfStoragePage() {
           whatsAppLabel="WhatsApp us"
           callLabel="+971 50 577 3388"
         />
+        <SeoExtraSections override={o} />
       </main>
     </>
   )

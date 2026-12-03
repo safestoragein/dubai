@@ -21,8 +21,10 @@ import s from "@/components/landing/landing.module.css"
 import h from "./hero.module.css"
 import Reveal from "./Reveal"
 import { RentBeforeAfter, RentFacility, RentHero, RentProtection } from "@/components/silo/rent-extras"
+import { getSeoOverride, withSeoMetadata, schemasWithOverride } from "@/lib/seo-override"
+import { SeoExtraSections, SeoIntro } from "@/components/seo-extras"
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: { absolute: "Self Storage Dubai: Flexible Plans & No Lorry | SafeStorage" },
   // Spec wording, minus its "free door-to-door pickup" — transport is charged,
   // and the site stopped advertising it as free in df0df39 / 166d65a.
@@ -158,7 +160,16 @@ const areas: { area: string; slug?: string }[] = [
 ]
 
 
-export default function SelfStorageDubaiPage() {
+// Per-field overrides from the back office (modules/seo_pages). Every field
+// falls back to the hard-coded text in this file when unset; ISR so a missed
+// feed read self-heals within the hour.
+export const revalidate = 3600
+export async function generateMetadata(): Promise<Metadata> {
+  return withSeoMetadata(baseMetadata, await getSeoOverride("/self-storage-dubai"))
+}
+
+export default async function SelfStorageDubaiPage() {
+  const o = await getSeoOverride("/self-storage-dubai")
   return (
     <>
       <SiloBreadcrumb
@@ -169,12 +180,13 @@ export default function SelfStorageDubaiPage() {
       />
       {/* FAQPage rides with the page schemas so it is in the server HTML,
           not injected after hydration by next/script. */}
-      <SchemaScript schema={[...pageSchemas, faqSchema]} />
+      <SchemaScript schema={schemasWithOverride([...pageSchemas, faqSchema], o)} />
 
       <div className={`${s.page} ${sora.variable} ${manrope.variable}`}>
-        <RentHero path="/self-storage-dubai" />
+        <RentHero path="/self-storage-dubai" h1={o?.h1} />
 
         <LandingTrust />
+        <SeoIntro override={o} />
 
         <LandingSteps />
 
@@ -429,7 +441,7 @@ export default function SelfStorageDubaiPage() {
               Have more questions? <Link href="/faq" style={{ color: "var(--accent)", fontWeight: 600 }}>View all FAQs →</Link>
             </p>
           </div>
-          <FaqAccordion items={allFaqs} />
+          <FaqAccordion items={o?.faqs ?? allFaqs} />
         </section>
 
         <CtaBand
@@ -499,6 +511,7 @@ export default function SelfStorageDubaiPage() {
         </section>
 
         <LandingConnect />
+        <SeoExtraSections override={o} />
       </div>
     </>
   )

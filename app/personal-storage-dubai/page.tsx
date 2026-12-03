@@ -19,8 +19,10 @@ import s from "@/components/landing/landing.module.css"
 import h from "./hero.module.css"
 import Reveal from "./Reveal"
 import { RentBeforeAfter, RentFacility, RentHero, RentProtection } from "@/components/silo/rent-extras"
+import { getSeoOverride, withSeoMetadata, schemasWithOverride } from "@/lib/seo-override"
+import { SeoExtraSections, SeoIntro } from "@/components/seo-extras"
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   // `absolute` so the root template does not append a second brand; the full
   // string stays inside Google's ~60-character display limit.
   // The spec lists this URL twice; the later entry wins, as it did for
@@ -110,7 +112,16 @@ const personalStorageSchemas = [
   },
 ]
 
-export default function PersonalStoragePage() {
+// Per-field overrides from the back office (modules/seo_pages). Every field
+// falls back to the hard-coded text in this file when unset; ISR so a missed
+// feed read self-heals within the hour.
+export const revalidate = 3600
+export async function generateMetadata(): Promise<Metadata> {
+  return withSeoMetadata(baseMetadata, await getSeoOverride("/personal-storage-dubai"))
+}
+
+export default async function PersonalStoragePage() {
+  const o = await getSeoOverride("/personal-storage-dubai")
   return (
     <>
       <SiloBreadcrumb
@@ -119,11 +130,12 @@ export default function PersonalStoragePage() {
           { name: "Personal Storage Dubai" },
         ]}
       />
-      <SchemaScript schema={personalStorageSchemas} />
+      <SchemaScript schema={schemasWithOverride(personalStorageSchemas, o)} />
 
       <div className={`${s.page} ${sora.variable} ${manrope.variable}`}>
         {/* H1 carries the target term "Personal Storage Dubai". */}
-        <RentHero path="/personal-storage-dubai" />
+        <RentHero path="/personal-storage-dubai" h1={o?.h1} />
+        <SeoIntro override={o} />
 
         <LandingTrust />
 
@@ -274,7 +286,7 @@ export default function PersonalStoragePage() {
               Have more questions? <Link href="/faq" style={{ color: "var(--accent)", fontWeight: 600 }}>View all FAQs →</Link>
             </p>
           </div>
-          <FaqAccordion items={personalFaqs} />
+          <FaqAccordion items={o?.faqs ?? personalFaqs} />
         </section>
 
         <CtaBand
@@ -286,6 +298,7 @@ export default function PersonalStoragePage() {
         />
 
         <LandingConnect />
+        <SeoExtraSections override={o} />
       </div>
     </>
   )

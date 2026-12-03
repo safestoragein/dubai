@@ -14,8 +14,10 @@ import { LandingInsights } from "@/components/landing/landing-insights"
 import { LandingConnect } from "@/components/landing/landing-connect"
 import { LandingFaq } from "@/components/landing/landing-faq"
 import s from "@/components/landing/landing.module.css"
+import { getSeoOverride, withSeoMetadata, schemasWithOverride } from "@/lib/seo-override"
+import { SeoExtraSections, SeoIntro } from "@/components/seo-extras"
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: { absolute: "Best Secured Safe Storage Solution Dubai | Safe Storage UAE" },
   description:
     "Secure Storage in Dubai & the UAE for homes, offices & businesses. Flexible plans, affordable rates & 24/7 access to monitoring.",
@@ -47,6 +49,13 @@ export const metadata: Metadata = {
   },
 }
 
+// Per-field overrides from the back office (modules/seo_pages); every field falls
+// back to the text above/below when unset. ISR so a missed feed read self-heals.
+export const revalidate = 3600
+export async function generateMetadata(): Promise<Metadata> {
+  return withSeoMetadata(baseMetadata, await getSeoOverride("/"))
+}
+
 /**
  * Homepage — rebuilt on the approved SafeStorage UAE comp.
  *
@@ -59,14 +68,16 @@ export const metadata: Metadata = {
  * The FAQ accordion is the one section with no equivalent in the comp; it is
  * kept because it answers the questions that stop people booking.
  */
-export default function LandingPage() {
+export default async function LandingPage() {
+  const o = await getSeoOverride("/")
   return (
     <div className={`${s.page} ${sora.variable} ${manrope.variable}`}>
       {/* WebPage node for the homepage only — see lib/structured-data.ts */}
-      <SchemaScript schema={homePageSchema} />
+      <SchemaScript schema={schemasWithOverride([homePageSchema], o)} />
 
-      <LandingHero />
+      <LandingHero h1={o?.h1} />
       <LandingTrust />
+      <SeoIntro override={o} />
       <LandingServices />
       <LandingSteps />
       <LandingWhy />
@@ -75,7 +86,8 @@ export default function LandingPage() {
       <LandingCompare />
       <LandingReviews />
       <LandingInsights />
-      <LandingFaq />
+      <LandingFaq items={o?.faqs} />
+      <SeoExtraSections override={o} />
       <LandingConnect />
       <LandingIntro />
     </div>

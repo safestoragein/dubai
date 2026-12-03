@@ -230,7 +230,7 @@ function GoogleG() {
  * form on the right where the hero photo used to be. The testimonial and rating are the ones already
  * published on /storage-quote. `q.root` carries the colour tokens those styles rely on.
  */
-export function RentHero({ path = RENT_PATH }: { path?: string }) {
+export function RentHero({ path = RENT_PATH, h1 }: { path?: string; h1?: string }) {
   const room = path === ROOM_PATH
   const personal = path === PERSONAL_PATH
   const services = path === SERVICES_PATH
@@ -241,7 +241,9 @@ export function RentHero({ path = RENT_PATH }: { path?: string }) {
         <div className={`${q.wide} ${q.heroRow}`}>
           <div className={q.left}>
             <div className={q.kicker}>{services ? "Storage services Dubai" : personal ? "Personal storage Dubai" : hub ? "Self storage Dubai" : room ? "Storage room" : "Storage space for rent"}</div>
-            {services ? (
+            {h1 ? (
+              <h1>{h1}</h1>
+            ) : services ? (
               <h1>
                 Storage Services in Dubai: <em>Collection, Storage and Delivery</em>
               </h1>

@@ -4,6 +4,9 @@ import SiloPage from "@/components/silo/silo-page"
 import LandingSiloPage from "@/components/silo/landing-silo-page"
 import { PAGE_BY_PATH, dynamicSlugsFor, metadataFor } from "@/lib/silo/registry"
 import { SILOS } from "@/lib/silo/silos"
+import SchemaScript from "@/components/schema-script"
+import { getSeoOverride, withSeoMetadata } from "@/lib/seo-override"
+import { SeoExtraSections, SeoIntro } from "@/components/seo-extras"
 
 /*
  * Guides — one dynamic segment for every data-driven child of this silo.
@@ -34,6 +37,9 @@ const REDESIGNED = new Set([
 ])
 
 export const dynamicParams = false
+// Per-field overrides (modules/seo_pages) are read at render; ISR so a missed
+// feed read self-heals within the hour. Every field falls back to lib/silo copy.
+export const revalidate = 3600
 
 export function generateStaticParams() {
   return dynamicSlugsFor("guides")
@@ -50,12 +56,27 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { page } = await params
   const content = contentFor(page)
-  return content ? metadataFor(content) : {}
+  return content ? withSeoMetadata(metadataFor(content), await getSeoOverride(content.path)) : {}
 }
 
 export default async function Page({ params }: { params: Promise<{ page: string }> }) {
   const { page } = await params
   const content = contentFor(page)
   if (!content) notFound()
-  return REDESIGNED.has(page) ? <LandingSiloPage content={content} /> : <SiloPage content={content} />
+  const o = await getSeoOverride(content.path)
+  // h1 and faqs are fields of the silo content itself, so overriding them here
+  // also moves the page's own FAQPage / headline schema with them.
+  const merged = {
+    ...content,
+    ...(o?.h1 ? { h1: o.h1 } : {}),
+    ...(o?.faqs ? { faqs: o.faqs } : {}),
+  }
+  return (
+    <>
+      {o?.schema_jsonld ? <SchemaScript schema={o.schema_jsonld} /> : null}
+      {REDESIGNED.has(page) ? <LandingSiloPage content={merged} /> : <SiloPage content={merged} />}
+      <SeoIntro override={o} />
+      <SeoExtraSections override={o} />
+    </>
+  )
 }

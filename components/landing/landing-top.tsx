@@ -17,7 +17,7 @@ import s from "./landing.module.css"
  *  and the rating card are live text again. */
 const HERO_IMAGE = "/landing/hero-dubai-skyline.jpg"
 
-export function LandingHero() {
+export function LandingHero({ h1 }: { h1?: string } = {}) {
   // The skyline is a CSS background (--hero-img) and is the page's LCP element, so
   // the browser would only find it after the stylesheet loads. Preloading it with
   // high priority starts the download with the HTML.
@@ -30,9 +30,13 @@ export function LandingHero() {
       >
         <div className={s.heroContent}>
           <span className={s.heroTag}>Serving Globally Since 2015</span>
-          <h1>
-            Dubai&apos;s Most Trusted <em>Storage Partner</em>
-          </h1>
+          {h1 ? (
+            <h1>{h1}</h1>
+          ) : (
+            <h1>
+              Dubai&apos;s Most Trusted <em>Storage Partner</em>
+            </h1>
+          )}
           <div className={s.heroSlogan}>For anything you care..!</div>
           {/* Kept to two lines on desktop: the detail this used to carry (no truck
               rental, no heavy lifting, carton-to-villa) is covered by the steps

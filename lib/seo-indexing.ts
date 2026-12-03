@@ -405,6 +405,15 @@ export interface PublishResult {
   error: string | null
 }
 
+/**
+ * Tell Google one SITE PAGE changed (not a blog row). Used by the SEO-pages
+ * publish path: the content hash is null because these pages are not tracked in
+ * the blog ledger, so each publish is a deliberate, single quota unit.
+ */
+export async function submitPageUrl(url: string, source = "seo-pages"): Promise<PublishResult> {
+  return publish(url, "URL_UPDATED", "REINDEXED", null, null, source)
+}
+
 /** Send one notification, record it, return what happened. */
 async function publish(
   url: string,

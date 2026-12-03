@@ -17,6 +17,8 @@ import { env } from "@/lib/env"
 import s from "@/components/landing/landing.module.css"
 import h from "./hero.module.css"
 import Reveal from "./Reveal"
+import { getSeoOverride, withSeoMetadata, schemasWithOverride } from "@/lib/seo-override"
+import { SeoExtraSections, SeoIntro } from "@/components/seo-extras"
 
 /**
  * Silo 1 · /self-storage-dubai/short-term/ — owns `short term storage dubai`
@@ -38,7 +40,7 @@ import Reveal from "./Reveal"
  * owner's photo, cards and animations instead of plain paragraphs and a table.
  */
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: { absolute: "Short Term Storage Dubai | 2 Weeks to 3 Months" },
   description:
     "Short term storage in Dubai for the gap between Ejari leases. Two weeks to three months, no lock-in, pay only for the space you use. Same-day pickup.",
@@ -151,10 +153,19 @@ const pageSchemas = [
 /** Stagger index for an animated card. */
 const idx = (i: number) => ({ ["--i" as string]: i }) as CSSProperties
 
-export default function ShortTermStoragePage() {
+// Per-field overrides from the back office (modules/seo_pages). Every field
+// falls back to the hard-coded text in this file when unset; ISR so a missed
+// feed read self-heals within the hour.
+export const revalidate = 3600
+export async function generateMetadata(): Promise<Metadata> {
+  return withSeoMetadata(baseMetadata, await getSeoOverride("/self-storage-dubai/short-term"))
+}
+
+export default async function ShortTermStoragePage() {
+  const o = await getSeoOverride("/self-storage-dubai/short-term")
   return (
     <>
-      <SchemaScript schema={pageSchemas} />
+      <SchemaScript schema={schemasWithOverride(pageSchemas, o)} />
       <SiloBreadcrumb
         trail={[
           { name: "Home", href: "/" },
@@ -169,10 +180,14 @@ export default function ShortTermStoragePage() {
           <div className={h.split2Inner}>
             <div className={`${s.heroContent} ${h.split2Copy}`}>
               <span className={s.heroTag}>Short term storage</span>
-              <h1>
-                Short Term Storage in Dubai — <br className={s.mBreakDesk} />
-                <em>From Two Weeks, No Lock-In</em>
-              </h1>
+              {o?.h1 ? (
+                <h1>{o.h1}</h1>
+              ) : (
+                <h1>
+                  Short Term Storage in Dubai — <br className={s.mBreakDesk} />
+                  <em>From Two Weeks, No Lock-In</em>
+                </h1>
+              )}
               <p>
                 Almost every short term storage enquiry we get in Dubai starts the same way: a date that doesn&rsquo;t
                 line up with another date.
@@ -476,7 +491,7 @@ export default function ShortTermStoragePage() {
               </h2>
             </div>
           </div>
-          <FaqAccordion items={faqs} />
+          <FaqAccordion items={o?.faqs ?? faqs} />
         </section>
 
         <CtaBand
@@ -486,6 +501,7 @@ export default function ShortTermStoragePage() {
           whatsAppLabel="WhatsApp us"
           callLabel="+971 50 577 3388"
         />
+        <SeoExtraSections override={o} />
       </div>
     </>
   )
