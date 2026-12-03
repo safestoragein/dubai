@@ -21,12 +21,12 @@ type NavItem = { href: string; label: string; children?: { href: string; label: 
 const navItems: NavItem[] = [
   { href: "/", label: "Home" },
   {
-    href: "/self-storage-dubai",
+    href: "/self-storage-uae",
     label: "Services",
     children: [
-      { href: "/self-storage-dubai", label: "Self Storage" },
-      { href: "/business-storage-dubai", label: "Business Storage" },
-      { href: "/personal-storage-dubai", label: "Personal Storage" },
+      { href: "/self-storage-uae", label: "Self Storage" },
+      { href: "/business-storage-uae", label: "Business Storage" },
+      { href: "/personal-storage-uae", label: "Personal Storage" },
     ],
   },
   { href: "/packers-and-movers/get-quote", label: "Packers & Movers" },
