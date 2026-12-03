@@ -188,6 +188,14 @@ export function ChatWidget() {
     };
   }, [open, onQuotePage]);
 
+  // Phone name tag ("Storo · Get a quote"): shown for 6 s after load, then it fades away
+  // and only the launcher remains.
+  const [tag, setTag] = useState(true);
+  useEffect(() => {
+    const t = window.setTimeout(() => setTag(false), 6000);
+    return () => window.clearTimeout(t);
+  }, []);
+
   const dismissTeaser = () => {
     setTeaser(false);
     rememberTeaserSeen();
@@ -315,23 +323,28 @@ export function ChatWidget() {
               ? // Full-screen sheet. `fixed` escapes this container's
                 // bottom-24/right-5 offset, which is what pushed the panel off
                 // the right edge of a phone.
-                "fixed w-full bg-white shadow-2xl flex flex-col overflow-hidden"
+                "fixed bg-white rounded-2xl border border-gray-200 shadow-2xl flex flex-col overflow-hidden"
               : "relative mb-3 w-[400px] max-w-[calc(100vw-2.5rem)] h-[720px] max-h-[calc(100vh-7.5rem-var(--ss-inset,0px))] bg-white rounded-2xl shadow-2xl flex flex-col overflow-hidden border border-gray-200"
           }
           style={
             mobile
               ? {
-                  // Sized and positioned from the VISUAL viewport so the
-                  // keyboard shrinks the panel instead of covering its bottom
-                  // half. Falls back to dvh (then vh) where the API is absent.
-                  top: viewport ? viewport.top : 0,
-                  left: viewport ? viewport.left : 0,
-                  // Width from the VISUAL viewport too, not just height. If the
-                  // page is zoomed — by a pinch, or by iOS on a focused input —
-                  // the layout viewport is wider than what can actually be
-                  // seen, and a full-width sheet runs off the right edge.
-                  width: viewport ? viewport.w : undefined,
-                  height: viewport ? viewport.h : "100dvh",
+                  // A centred card of fixed width, not a full-screen sheet. The
+                  // messages scroll inside it. Sized from the VISUAL viewport so
+                  // the keyboard shrinks the card instead of covering its bottom
+                  // half; falls back to dvh where the API is absent.
+                  ...(() => {
+                    const vw = viewport ? viewport.w : window.innerWidth;
+                    const vh = viewport ? viewport.h : window.innerHeight;
+                    const w = Math.min(360, vw - 24);
+                    const h = Math.min(560, vh - 24);
+                    return {
+                      width: w,
+                      height: h,
+                      top: (viewport ? viewport.top : 0) + (vh - h) / 2,
+                      left: (viewport ? viewport.left : 0) + (vw - w) / 2,
+                    };
+                  })(),
                 }
               : undefined
           }
@@ -665,7 +678,9 @@ export function ChatWidget() {
 
       {/* The nudge. Clicking it opens the chat — someone who reads it and taps
           is asking for the conversation, so make the whole thing the target. */}
-      {teaser && !open && !onQuotePage && (
+      {/* Not on phones: there it stacks with the WhatsApp button and the sticky bar and
+          reads as clutter. The launcher itself (with its pulsing ring) stays. */}
+      {teaser && !open && !onQuotePage && !mobile && (
         <div
           className={`relative mb-2 ml-auto w-[228px] ${
             teaserLeaving ? "storo-teaser-out" : "storo-teaser-in"
@@ -694,7 +709,7 @@ export function ChatWidget() {
               dismissTeaser();
             }}
             aria-label="Dismiss"
-            className="absolute top-1.5 right-1.5 w-5 h-5 rounded-full text-gray-400 hover:text-gray-700 text-xs leading-none"
+            className="absolute top-1.5 right-1.5 w-6 h-6 rounded-full text-gray-400 hover:text-gray-700 text-xs leading-none"
           >
             ×
           </button>
@@ -719,6 +734,21 @@ export function ChatWidget() {
             style={{ background: BRAND.navy }}
             aria-hidden="true"
           />
+        )}
+        {/* Phones only: the greeting bubble is off there, so a small name tag beside the
+            launcher tells visitors this is Storo and that it can give a quote. */}
+        {mobile && !open && tag && (
+          <button
+            onClick={() => {
+              dismissTeaser();
+              setOpen(true);
+            }}
+            className="absolute right-full top-1/2 -translate-y-1/2 mr-2 whitespace-nowrap rounded-full bg-white border border-gray-200 shadow-lg px-3 py-1.5 text-[12px] font-semibold"
+            style={{ color: BRAND.navy }}
+            aria-label={`Chat with ${BRAND.assistant} to get a quote`}
+          >
+            {BRAND.assistant} · Get a quote
+          </button>
         )}
         <button
           onClick={() => {

@@ -76,7 +76,7 @@ export default function SelfStorageGuideDubaiPage() {
                 { step: "5. End when ready", desc: "Give notice (typically 30 days) when you're done. Collect your items and close your contract." },
               ].map((s) => (
                 <div key={s.step} className="flex gap-4 p-4 bg-slate-50 rounded-xl">
-                  <div className="w-8 h-8 bg-dubai-gold rounded-full flex items-center justify-center text-white font-bold text-sm flex-shrink-0">{s.step.split(".")[0]}</div>
+                  <div className="w-8 h-8 bg-[#cf4512] rounded-full flex items-center justify-center text-white font-bold text-sm flex-shrink-0">{s.step.split(".")[0]}</div>
                   <div>
                     <div className="font-semibold text-dubai-navy">{s.step}</div>
                     <div className="text-sm text-gray-600 mt-1">{s.desc}</div>
@@ -126,7 +126,7 @@ export default function SelfStorageGuideDubaiPage() {
               <p className="text-white/80 mb-6">Get a free storage quote from SafeStorage Dubai. Secure, door-to-door pickup, no hidden fees — 7 days a week.</p>
               <div className="flex flex-wrap gap-4 justify-center">
                 <Link href="https://safestorage.ae/get-quote">
-                  <Button className="bg-dubai-gold hover:bg-dubai-darkgold text-white px-8 py-3 text-lg">Get a Free Quote</Button>
+                  <Button className="bg-[#cf4512] hover:bg-[#b83b0b] text-white px-8 py-3 text-lg">Get a Free Quote</Button>
                 </Link>
                 <a href="tel:+971505773388">
                   <Button variant="outline" className="border-white text-white hover:bg-white hover:text-dubai-navy px-8 py-3">

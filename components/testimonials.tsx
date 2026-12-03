@@ -165,7 +165,7 @@ export default function Testimonials() {
           transition={{ delay: 0.4 }}
           className="flex justify-center mt-12"
         >
-          <Button size="lg" className="bg-dubai-gold hover:bg-dubai-darkgold text-white" asChild>
+          <Button size="lg" className="bg-[#cf4512] hover:bg-[#b83b0b] text-white" asChild>
             <Link href="/get-quote" className="group">
               Join 100,000+ Happy Customers
               <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />

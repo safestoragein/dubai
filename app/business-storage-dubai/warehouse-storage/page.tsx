@@ -216,13 +216,13 @@ export default function WarehouseStorageDubaiPage() {
             </div>
             <div className={p.split2Photo} style={{ aspectRatio: "1733 / 907" } as CSSProperties}>
               <Image
+                priority
                 src="/landing/warehouse-storage-hero-v2.webp"
                 alt="SafeStorage staff moving pallets into the Dubai Investment Park warehouse"
                 width={1733}
                 height={907}
                 sizes="(max-width: 900px) 94vw, 50vw"
                 quality={85}
-                loading="eager"
               />
               <div className={s.heroRating}>
                 <strong>4.9★</strong>

@@ -221,13 +221,13 @@ export default function SharjahPage() {
             </div>
             <div className={p.split2Photo} style={{ aspectRatio: "1400 / 788" } as CSSProperties}>
               <Image
+                priority
                 src="/landing/sharjah-hub-hero.webp"
                 alt="A SafeStorage crew loading boxes into the van on the Sharjah corniche, with Al Noor Mosque and the lagoon behind"
                 width={1400}
                 height={788}
                 sizes="(max-width: 900px) 94vw, 50vw"
                 quality={85}
-                loading="eager"
               />
               <div className={s.heroRating}>
                 <strong>4.9★</strong>

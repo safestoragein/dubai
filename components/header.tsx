@@ -172,14 +172,14 @@ export default function Header() {
             href={env.WHATSAPP_LINK}
             target="_blank"
             rel="noopener noreferrer nofollow"
-            className="flex items-center space-x-2 bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded transition-colors"
+            className="flex items-center space-x-2 bg-green-700 hover:bg-green-800 text-white px-4 py-2 rounded transition-colors"
           >
             <MessageCircle className="h-5 w-5" />
             <span className="font-medium text-sm">WhatsApp</span>
           </a>
           <Button
             size="default"
-            className="bg-dubai-gold hover:bg-dubai-darkgold text-white border border-dubai-gold/20"
+            className="bg-[#cf4512] hover:bg-[#b83b0b] text-white border border-dubai-gold/20"
             asChild
           >
             <Link href="/get-quote">Get Free Quote</Link>
@@ -243,7 +243,7 @@ export default function Header() {
                     href={env.WHATSAPP_LINK}
                     target="_blank"
                     rel="noopener noreferrer nofollow"
-                    className="flex items-center justify-center space-x-2 bg-green-600 hover:bg-green-700 text-white px-4 py-3 rounded transition-colors"
+                    className="flex items-center justify-center space-x-2 bg-green-700 hover:bg-green-800 text-white px-4 py-3 rounded transition-colors"
                   >
                     <MessageCircle className="h-5 w-5" />
                     <span className="font-medium">WhatsApp Us</span>
@@ -251,7 +251,7 @@ export default function Header() {
                   <CountrySwitcher className="mt-1" />
                   {/* Renders nothing outside /ar — no empty wrapper left behind. */}
                   <LanguageToggle className="w-full justify-center mt-1" />
-                  <Button className="w-full bg-dubai-gold hover:bg-dubai-darkgold text-white py-6" asChild>
+                  <Button className="w-full bg-[#cf4512] hover:bg-[#b83b0b] text-white py-6" asChild>
                     <Link href="/get-quote">Get Your Free Quote</Link>
                   </Button>
                 </div>

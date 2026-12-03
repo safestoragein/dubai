@@ -27,7 +27,7 @@ export default function CallWidget({ phoneNumber }: CallWidgetProps) {
             <div className="flex flex-col items-center">
               <p className="font-medium mb-2 text-dubai-navy">Call us now</p>
               <p className="text-lg font-bold text-dubai-gold mb-3">{displayNumber}</p>
-              <Button className="w-full bg-dubai-gold hover:bg-dubai-darkgold text-white" asChild>
+              <Button className="w-full bg-[#cf4512] hover:bg-[#b83b0b] text-white" asChild>
                 <a href={`tel:${displayNumber.replace(/\s/g, "")}`}>
                   <Phone className="mr-2 h-4 w-4" />
                   Call Now

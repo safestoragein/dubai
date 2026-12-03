@@ -207,7 +207,7 @@ export default function BlogPage({
           <div className="relative mb-10">
             <Input
               type="text"
-              placeholder="Search articles..."
+              aria-label="Search articles" placeholder="Search articles..."
               className="pl-10 pr-10 py-6 text-base"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
@@ -313,7 +313,7 @@ export default function BlogPage({
             <div className="flex flex-wrap gap-2">
               <Badge
                 variant="outline"
-                className={`cursor-pointer transition-colors ${selectedCategory === "all" ? "bg-dubai-gold text-white border-dubai-gold" : "hover:bg-dubai-gold/10 hover:text-dubai-gold"}`}
+                className={`cursor-pointer transition-colors ${selectedCategory === "all" ? "bg-[#cf4512] text-white border-dubai-gold" : "hover:bg-dubai-gold/10 hover:text-dubai-gold"}`}
                 onClick={() => setSelectedCategory("all")}
               >
                 All
@@ -322,7 +322,7 @@ export default function BlogPage({
                 <Badge
                   key={category}
                   variant="outline"
-                  className={`cursor-pointer transition-colors ${selectedCategory === category ? "bg-dubai-gold text-white border-dubai-gold" : "hover:bg-dubai-gold/10 hover:text-dubai-gold"}`}
+                  className={`cursor-pointer transition-colors ${selectedCategory === category ? "bg-[#cf4512] text-white border-dubai-gold" : "hover:bg-dubai-gold/10 hover:text-dubai-gold"}`}
                   onClick={() => setSelectedCategory(category)}
                 >
                   {category}
@@ -338,10 +338,10 @@ export default function BlogPage({
             <div className="space-y-3">
               <Input
                 type="email"
-                placeholder="Your email address"
+                aria-label="Your email address" placeholder="Your email address"
                 className="bg-white/10 border-white/20 text-white placeholder:text-white/50"
               />
-              <Button className="w-full bg-dubai-gold hover:bg-dubai-darkgold text-white">Subscribe</Button>
+              <Button className="w-full bg-[#cf4512] hover:bg-[#b83b0b] text-white">Subscribe</Button>
             </div>
           </div>
         </div>
@@ -381,7 +381,7 @@ function Pagination({ currentPage, totalPages }: { currentPage: number; totalPag
   const linkClass =
     "inline-flex h-10 min-w-10 items-center justify-center rounded-md border px-3 text-sm transition-colors"
   const idle = "border-gray-200 text-dubai-navy hover:border-dubai-gold hover:text-dubai-gold"
-  const active = "border-dubai-gold bg-dubai-gold text-white pointer-events-none"
+  const active = "border-dubai-gold bg-[#cf4512] text-white pointer-events-none"
 
   return (
     <nav aria-label="Blog pagination" className="mt-12 flex flex-wrap items-center justify-center gap-2">
@@ -435,9 +435,13 @@ function Pagination({ currentPage, totalPages }: { currentPage: number; totalPag
 
 // Blog Post Card Component
 function BlogPostCard({ post, index }: { post: BlogPost; index: number }) {
+  // The first row of cards is above the fold on every screen and its first image is the
+  // page's LCP element. It must not start at opacity 0 (waiting for JS to animate it in)
+  // nor be lazy-loaded, or PageSpeed measures LCP only after hydration (5.8 s on mobile).
+  const aboveFold = index < 2
   return (
     <m.div
-      initial={{ opacity: 0, y: 20 }}
+      initial={aboveFold ? false : { opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       className="group"
@@ -450,7 +454,7 @@ function BlogPostCard({ post, index }: { post: BlogPost; index: number }) {
             fill
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 400px"
             className="object-cover transition-transform duration-300 group-hover:scale-105"
-            loading="lazy"
+            {...(index === 0 ? { priority: true } : aboveFold ? {} : { loading: "lazy" as const })}
           />
           {post.categories.length > 0 && (
             <Badge className="absolute top-3 left-3 bg-dubai-gold/90 text-white border-0">
@@ -474,8 +478,8 @@ function BlogPostCard({ post, index }: { post: BlogPost; index: number }) {
         <span>{post.author.name}</span>
       </div>
       <div className="flex items-center justify-between">
-        <Link href={`/blog/${post.slug}`} className="text-dubai-gold flex items-center hover:underline" target="_blank" rel="noopener noreferrer">
-          Read more <ArrowRight className="h-4 w-4 ml-1" />
+        <Link href={`/blog/${post.slug}`} className="text-[#cf4512] flex items-center hover:underline" target="_blank" rel="noopener noreferrer">
+          Read more<span className="sr-only">: {post.title}</span> <ArrowRight className="h-4 w-4 ml-1" aria-hidden="true" />
         </Link>
         <div className="flex items-center gap-3 text-dubai-navy/60 text-sm">
           <LikeButtonMini postId={post.id} initialLikes={post.likes} />
@@ -541,8 +545,8 @@ function BlogPostRow({ post, index }: { post: BlogPost; index: number }) {
           <MessageSquare className="h-4 w-4 mr-1" />
           <span>{post.comments?.length || 0} comments</span>
         </div>
-        <Link href={`/blog/${post.slug}`} className="text-dubai-gold flex items-center hover:underline" target="_blank" rel="noopener noreferrer">
-          Read more <ArrowRight className="h-4 w-4 ml-1" />
+        <Link href={`/blog/${post.slug}`} className="text-[#cf4512] flex items-center hover:underline" target="_blank" rel="noopener noreferrer">
+          Read more<span className="sr-only">: {post.title}</span> <ArrowRight className="h-4 w-4 ml-1" aria-hidden="true" />
         </Link>
       </div>
     </m.div>

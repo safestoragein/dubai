@@ -95,13 +95,13 @@ export default function SmallBusinessStoragePage() {
             </div>
             <div className={h.split2Photo}>
               <Image
+                priority
                 src="/landing/small-business-hero-v2.webp"
                 alt="SafeStorage team helping a Dubai small business pack and store stock"
                 width={1263}
                 height={907}
                 sizes="(max-width: 900px) 94vw, 50vw"
                 quality={85}
-                loading="eager"
               />
               <div className={s.heroRating}>
                 <strong>4.9★</strong>

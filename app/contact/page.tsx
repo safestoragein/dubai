@@ -4,6 +4,7 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { MapPin, Clock, CheckCircle2 } from "lucide-react"
 import ContactForm from "@/components/contact/contact-form"
+import LazyMapEmbed from "@/components/contact/lazy-map-embed"
 import SchemaScript from "@/components/schema-script"
 import SiloBreadcrumb from "@/components/silo-breadcrumb"
 
@@ -132,9 +133,10 @@ export default function Contact() {
               </div>
             </div>
             <div className={p.split2Photo} style={{ aspectRatio: "1672 / 941" }}>
-              {/* loading="lazy" on purpose: React preloads a non-lazy <img>, and every
-                  page that prefetches this route then downloads this picture too. */}
+              {/* This photo is the page's LCP element: it must load eagerly with high
+                  priority (it was lazy, which pushed mobile LCP to 7.4 s). */}
               <Image
+                priority
                 src="/landing/contact-photo.webp"
                 alt="A SafeStorage Dubai consultant helping a customer at the front desk"
                 width={1400}
@@ -200,17 +202,12 @@ export default function Contact() {
             <ContactForm />
             <div className={s.contactVisit}>
               <div className={s.contactMap}>
-                {/* Keyless maps embed, loaded lazily so it does not affect LCP.
+                {/* Keyless maps embed, inserted only when scrolled near (LazyMapEmbed) so its
+                    ~465 KiB of Maps JavaScript stays off the first paint.
                     Same pin as the Google Business Profile record. */}
-                <iframe
+                <LazyMapEmbed
                   title="SafeStorage Dubai facility location — Building 23, Warehouse 5, DIP-1"
                   src="https://maps.google.com/maps?q=24.9903469,55.1539764&z=16&output=embed"
-                  width="100%"
-                  height="100%"
-                  style={{ border: 0, display: "block" }}
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  allowFullScreen
                 />
               </div>
               <div className={s.contactFacts}>

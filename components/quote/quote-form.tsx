@@ -61,7 +61,7 @@
             </m.div>
             <h3 className="text-2xl font-bold mb-4 text-dubai-navy">Quote Request Received!</h3>
             <p className="text-dubai-navy/70 mb-8">{formStatus.message}</p>
-            <Button onClick={() => resetForm()} className="bg-dubai-gold hover:bg-dubai-darkgold text-white">
+            <Button onClick={() => resetForm()} className="bg-[#cf4512] hover:bg-[#b83b0b] text-white">
               Request Another Quote
             </Button>
           </div>
@@ -81,7 +81,7 @@
                 variant={formType === "household" ? "default" : "outline"}
                 onClick={() => handleFormTypeChange("household")}
                 className={formType === "household"
-                  ? "bg-dubai-gold hover:bg-dubai-darkgold text-white py-6"
+                  ? "bg-[#cf4512] hover:bg-[#b83b0b] text-white py-6"
                   : "border-dubai-gold/30 hover:border-dubai-gold hover:bg-dubai-gold/10 py-6"}
               >
                 <Home className="mr-2 h-5 w-5" />
@@ -92,7 +92,7 @@
                 variant={formType === "business" ? "default" : "outline"}
                 onClick={() => handleFormTypeChange("business")}
                 className={formType === "business"
-                  ? "bg-dubai-gold hover:bg-dubai-darkgold text-white py-6"
+                  ? "bg-[#cf4512] hover:bg-[#b83b0b] text-white py-6"
                   : "border-dubai-gold/30 hover:border-dubai-gold hover:bg-dubai-gold/10 py-6"}
               >
                 <Briefcase className="mr-2 h-5 w-5" />
@@ -241,7 +241,7 @@
 
                 <Button
                   type="submit"
-                  className="w-full bg-dubai-gold hover:bg-dubai-darkgold text-white"
+                  className="w-full bg-[#cf4512] hover:bg-[#b83b0b] text-white"
                   disabled={isSubmitting}
                 >
                   {isSubmitting ? (
@@ -384,7 +384,7 @@
 
                 <Button
                   type="submit"
-                  className="w-full bg-dubai-gold hover:bg-dubai-darkgold text-white"
+                  className="w-full bg-[#cf4512] hover:bg-[#b83b0b] text-white"
                   disabled={isSubmitting}
                 >
                   {isSubmitting ? (

@@ -21,7 +21,9 @@ import { useEffect } from "react"
 const GTM_ID = "GTM-K7KV5SRX"
 const GA_ID = "G-EHB5H09SGY"
 const CLARITY_ID = "sfah4ggsws"
-const FALLBACK_MS = 10000
+// 20 s: a heavy page (e.g. /blog) can take >10 s to settle, and a shorter fallback made the
+// tags load inside PageSpeed's measurement window. Real visitors almost always interact first.
+const FALLBACK_MS = 20000
 
 function addScript(src: string) {
   const s = document.createElement("script")

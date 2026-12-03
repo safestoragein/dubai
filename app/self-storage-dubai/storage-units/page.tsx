@@ -191,13 +191,13 @@ export default function StorageUnitsPage() {
             </div>
             <div className={p.split2Photo} style={{ aspectRatio: "1733 / 907" } as CSSProperties}>
               <Image
+                priority
                 src="/landing/storage-units-hero.webp"
                 alt="A SafeStorage crew member wheeling labelled boxes into storage for a customer in Dubai"
                 width={1733}
                 height={907}
                 sizes="(max-width: 900px) 94vw, 50vw"
                 quality={85}
-                loading="eager"
               />
               <div className={s.heroRating}>
                 <strong>4.9★</strong>

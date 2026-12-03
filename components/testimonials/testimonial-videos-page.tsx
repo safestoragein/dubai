@@ -125,7 +125,7 @@ export default function TestimonialVideosPage() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
-              className="inline-block px-4 py-1 bg-dubai-gold text-white text-sm font-medium rounded-full mb-6"
+              className="inline-block px-4 py-1 bg-[#cf4512] text-white text-sm font-medium rounded-full mb-6"
             >
               Customer Stories
             </m.div>
@@ -156,7 +156,7 @@ export default function TestimonialVideosPage() {
             >
               <Button
                 size="lg"
-                className="bg-dubai-gold hover:bg-dubai-darkgold text-white"
+                className="bg-[#cf4512] hover:bg-[#b83b0b] text-white"
                 onClick={() => {
                   if (isMounted) {
                     document.getElementById("video-gallery")?.scrollIntoView({ behavior: "smooth" })
@@ -226,7 +226,7 @@ export default function TestimonialVideosPage() {
                       <div key={video.videoId}>
                         <h2 className="text-2xl font-bold mb-2 text-dubai-navy">{video.title}</h2>
                         <div className="flex items-center gap-4 mb-4">
-                          <Badge className="bg-dubai-gold text-white">{video.category}</Badge>
+                          <Badge className="bg-[#cf4512] text-white">{video.category}</Badge>
                           <div className="flex items-center">
                             {Array.from({ length: 5 }).map((_, i) => (
                               <Star
@@ -271,7 +271,7 @@ export default function TestimonialVideosPage() {
                           key={category}
                           variant={selectedCategory === category ? "default" : "outline"}
                           className={
-                            selectedCategory === category ? "bg-dubai-gold text-white" : "hover:bg-dubai-gold/10"
+                            selectedCategory === category ? "bg-[#cf4512] text-white" : "hover:bg-dubai-gold/10"
                           }
                           onClick={() => setSelectedCategory(category)}
                         >
@@ -421,7 +421,7 @@ export default function TestimonialVideosPage() {
               provider in the UAE.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-dubai-gold hover:bg-dubai-darkgold text-white" asChild>
+              <Button size="lg" className="bg-[#cf4512] hover:bg-[#b83b0b] text-white" asChild>
                 <a href="/get-quote">Get a Free Quote</a>
               </Button>
               <a href='tel:+971505773388'><Button variant="outline" size="lg" className="bg-white text-black border-white hover:bg-gray-100">
@@ -518,7 +518,7 @@ function TestimonialCarousel({
                     </div>
                   </div>
                   {video.featured && (
-                    <div className="absolute top-2 right-2 bg-dubai-gold text-white text-xs font-bold px-2 py-1 rounded">
+                    <div className="absolute top-2 right-2 bg-[#cf4512] text-white text-xs font-bold px-2 py-1 rounded">
                       FEATURED
                     </div>
                   )}

@@ -198,13 +198,13 @@ export default function InternationalRelocationPage() {
             </div>
             <div className={p.split2Photo} style={{ aspectRatio: "1733 / 907" } as CSSProperties}>
               <Image
+                priority
                 src="/landing/international-relocation-hero.webp"
                 alt="A SafeStorage crew loading a shipping container for an international move from Dubai"
                 width={1733}
                 height={907}
                 sizes="(max-width: 900px) 94vw, 50vw"
                 quality={85}
-                loading="eager"
               />
               <div className={s.heroRating}>
                 <strong>4.9★</strong>

@@ -41,7 +41,7 @@ export default function FloatingContactButtons() {
                     href={env.WHATSAPP_LINK}
                     target="_blank"
                     rel="noopener noreferrer nofollow"
-                    className="flex items-center gap-3 bg-green-600 hover:bg-green-700 text-white px-4 py-3 rounded-full shadow-lg transition-colors group"
+                    className="flex items-center gap-3 bg-green-700 hover:bg-green-800 text-white px-4 py-3 rounded-full shadow-lg transition-colors group"
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
                   >
@@ -66,10 +66,12 @@ export default function FloatingContactButtons() {
             {/* Main toggle button */}
             <m.button
               onClick={() => setIsExpanded(!isExpanded)}
+              aria-label={isExpanded ? "Close contact options" : "Open contact options"}
+              aria-expanded={isExpanded}
               className={`w-14 h-14 rounded-full shadow-lg flex items-center justify-center transition-colors ${
                 isExpanded
                   ? "bg-red-600 hover:bg-red-700 text-white"
-                  : "bg-dubai-gold hover:bg-dubai-darkgold text-white"
+                  : "bg-[#cf4512] hover:bg-[#b83b0b] text-white"
               }`}
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.9 }}

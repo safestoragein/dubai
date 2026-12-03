@@ -176,7 +176,7 @@ export default function VillaMovingGuideDubaiPage() {
               <p className="text-white/80 mb-6">Storing during your villa move? SafeStorage provides door-to-door pickup for villa contents. Large and extra-large units available for full villa storage.</p>
               <div className="flex flex-wrap gap-4 justify-center">
                 <Link href="https://safestorage.ae/get-quote">
-                  <Button className="bg-dubai-gold hover:bg-dubai-darkgold text-white px-8 py-3 text-lg">Get a Villa Storage Quote</Button>
+                  <Button className="bg-[#cf4512] hover:bg-[#b83b0b] text-white px-8 py-3 text-lg">Get a Villa Storage Quote</Button>
                 </Link>
                 <a href="tel:+971505773388">
                   <Button variant="outline" className="border-white text-white hover:bg-white hover:text-dubai-navy px-8 py-3">

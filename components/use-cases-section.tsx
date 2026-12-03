@@ -85,7 +85,7 @@ export default function UseCasesSection() {
         <div className="text-center mt-12">
           <Link
             href="/get-quote"
-            className="inline-flex items-center gap-2 bg-dubai-gold text-white font-bold px-8 py-4 rounded-xl hover:bg-dubai-darkgold transition-colors text-lg"
+            className="inline-flex items-center gap-2 bg-[#cf4512] text-white font-bold px-8 py-4 rounded-xl hover:bg-[#b83b0b] transition-colors text-lg"
           >
             Get a Free Quote — We Come to You
             <ArrowRight className="h-5 w-5" />

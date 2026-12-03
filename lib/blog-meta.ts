@@ -7,6 +7,7 @@
 // reader and give Google nothing to differentiate the posts by.
 
 import { ADDRESS_FULL, EMAIL, HOURS_DISPLAY } from "@/lib/company-facts"
+import { unifyOwnPrice, plainClimate } from "./blog-claims"
 import moversRetired from "./blog-movers-redirects.json"
 
 /**
@@ -406,8 +407,8 @@ export function rewriteFeedUrls(html: string): string {
  * Empty elements left behind are removed. Third-party AED figures are untouched:
  * the pattern only matches our 12.6x rate.
  */
-const OWN_PRICE = String.raw`(?:(?:AED|Dhs?)\s*(?<![\d.])12(?:\.6[05])?(?![\d.,])|(?<![\d.])12\.6[05]|(?<![\d.,])12(?=\s*AED)|(?:AED|Dhs?)\s*(?:99(?:\.00)?|24|9)(?![\d.,])(?:\s*\(\$\s*25\))?)\+?\s*(?:AED)?(?:\s*(?:\/|per|a|for each|each)\s*(?:sq\.?\s*ft\.?|sqft|square\s+f(?:oo|ee)t|month|box))?(?:\s*(?:per|a)\s+month|\s*monthly)?(?:,?\s*\(?(?:VAT[- ]inclusive|inclusive\s+of\s+VAT|VAT\s+inclusive|incl\.?\s*VAT|\+\s*VAT)\)?)?`
-const HAS_OWN_PRICE = /12\.6[05]|AED\s*12(?![\d.,])|(?<![\d.,])12\s*AED|(?:AED|Dhs?)\s*(?:99|24|9)(?![\d.,])/
+const OWN_PRICE = String.raw`(?:(?:AED|Dhs?)\s*(?:99(?:\.00)?|24|9)(?![\d.,])(?:\s*\(\$\s*25\))?)\+?\s*(?:AED)?(?:\s*(?:\/|per|a|for each|each)\s*(?:sq\.?\s*ft\.?|sqft|square\s+f(?:oo|ee)t|month|box))?(?:\s*(?:per|a)\s+month|\s*monthly)?(?:,?\s*\(?(?:VAT[- ]inclusive|inclusive\s+of\s+VAT|VAT\s+inclusive|incl\.?\s*VAT|\+\s*VAT)\)?)?`
+const HAS_OWN_PRICE = /(?:AED|Dhs?)\s*(?:99|24|9)(?![\d.,])/
 const OWN_PRICE_RE = new RegExp(OWN_PRICE, "gi")
 const MARK = "\u0000P\u0000"
 const PRICE_PHRASE_RE = new RegExp(
@@ -436,6 +437,9 @@ function scrubPriceText(txt: string): string {
 }
 
 export function stripOwnPrice(text: string): string {
+  // House rules (lib/blog-claims.ts): one price, 12 AED per sq ft per month; climate control
+  // stated plainly with no set-point figures.
+  text = plainClimate(unifyOwnPrice(text))
   if (!HAS_OWN_PRICE.test(text)) return text
   // Inside any block that states the price, unwrap inline formatting first so a
   // sentence split across <strong>…</strong> is removed whole, not half.

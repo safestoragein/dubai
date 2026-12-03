@@ -105,7 +105,7 @@ export default function EmirateHub({ emirate }: { emirate: EmirateDef }) {
                 <strong className="text-dubai-gold">No minimum term.</strong>
               </p>
               <div className="flex flex-col gap-4 sm:flex-row">
-                <Button size="lg" className="bg-dubai-gold text-white hover:bg-dubai-darkgold" asChild>
+                <Button size="lg" className="bg-[#cf4512] text-white hover:bg-[#b83b0b]" asChild>
                   <Link href="/get-quote">Get a free quote</Link>
                 </Button>
                 <Button
@@ -272,7 +272,7 @@ export default function EmirateHub({ emirate }: { emirate: EmirateDef }) {
                 the transport. {HOURS_DISPLAY}.
               </p>
               <div className="flex flex-col justify-center gap-4 sm:flex-row">
-                <Button size="lg" className="bg-dubai-gold text-white hover:bg-dubai-darkgold" asChild>
+                <Button size="lg" className="bg-[#cf4512] text-white hover:bg-[#b83b0b]" asChild>
                   <Link href="/get-quote">Get a free quote</Link>
                 </Button>
                 <Button

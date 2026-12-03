@@ -67,6 +67,8 @@ export default function GetQuote() {
       {/* the quote flow is the page: hide the floating Get Free Quote / call / WhatsApp bar here only,
           and the body padding that keeps it clear of the footer */}
       <style>{"[data-sticky-cta],[data-site-footer]{display:none!important}body{padding-bottom:0!important}"}</style>
+      {/* Page had no <h1>; visually hidden so the layout is unchanged. */}
+      <h1 className="sr-only">Get a Free Storage Quote in Dubai</h1>
       <Suspense fallback={<div>Loading...</div>}>
         <QuotePage />
       </Suspense>

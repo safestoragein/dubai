@@ -7,7 +7,42 @@ let isLoading = false
 let isLoaded = false
 let loadError: Error | null = null
 
-export const loadGoogleMapsScript = (): Promise<void> => {
+/*
+ * Interaction gate (speed): Maps + Places is ~465 KiB of third-party JavaScript. Fetching it on
+ * page load delayed the first paint on /contact (mobile PageSpeed 69). Nothing needs it until the
+ * visitor touches the page, so loading waits for the first interaction (or 10 s). Once the visitor
+ * has interacted - e.g. the /get-quote pickup step, which only appears after a click - it loads
+ * immediately, exactly as before.
+ */
+let interacted = false
+const GATE_EVENTS = ['pointerdown', 'keydown', 'scroll', 'touchstart', 'mousemove', 'focusin'] as const
+if (typeof window !== 'undefined') {
+  const mark = () => {
+    interacted = true
+    GATE_EVENTS.forEach((e) => window.removeEventListener(e, mark, true))
+  }
+  GATE_EVENTS.forEach((e) => window.addEventListener(e, mark, { capture: true, passive: true }))
+}
+
+const interactionGate = (): Promise<void> => {
+  if (typeof window === 'undefined' || interacted) return Promise.resolve()
+  return new Promise((resolve) => {
+    const done = () => {
+      clearInterval(poll)
+      clearTimeout(timer)
+      resolve()
+    }
+    const poll = setInterval(() => interacted && done(), 100)
+    const timer = setTimeout(() => {
+      interacted = true
+      done()
+    }, 10000)
+  })
+}
+
+export const loadGoogleMapsScript = (): Promise<void> => interactionGate().then(loadGoogleMapsNow)
+
+const loadGoogleMapsNow = (): Promise<void> => {
   return new Promise((resolve, reject) => {
     // Check if already loaded
     if (isLoaded && window.google?.maps?.places) {

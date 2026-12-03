@@ -219,13 +219,13 @@ export default function TestimonialsPage() {
                 "More Space Happier Lives" banner, not over the review cards */}
             <div className={p.split2Photo} style={{ aspectRatio: "1670 / 942" }}>
               <Image
+                priority
                 src="/landing/testimonials-photo.webp"
                 alt="SafeStorage Dubai customers holding five-star review cards in the reception"
                 width={1400}
                 height={790}
                 sizes="(max-width: 900px) 94vw, 50vw"
                 quality={85}
-                loading="eager"
               />
               <div className={s.heroRating}>
                 <strong>4.9★</strong>

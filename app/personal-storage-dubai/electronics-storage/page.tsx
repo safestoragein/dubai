@@ -188,13 +188,13 @@ export default function ElectronicsStoragePage() {
             </div>
             <div className={p.split2Photo} style={{ aspectRatio: "1733 / 907" } as CSSProperties}>
               <Image
+                priority
                 src="/landing/electronics-storage-hero.webp"
                 alt="A SafeStorage crew member bubble-wrapping a television in a Dubai apartment"
                 width={1733}
                 height={907}
                 sizes="(max-width: 900px) 94vw, 50vw"
                 quality={85}
-                loading="eager"
               />
               <div className={s.heroRating}>
                 <strong>4.9★</strong>

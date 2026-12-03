@@ -78,7 +78,7 @@ export default function ServicesOverview() {
                 </Link>
                 <Link
                   href="/get-quote"
-                  className="inline-flex items-center gap-2 bg-dubai-gold text-white text-sm font-semibold px-4 py-2 rounded-lg hover:bg-dubai-darkgold transition-colors"
+                  className="inline-flex items-center gap-2 bg-[#cf4512] text-white text-sm font-semibold px-4 py-2 rounded-lg hover:bg-[#b83b0b] transition-colors"
                 >
                   Get a Quote <ArrowRight className="h-4 w-4" />
                 </Link>

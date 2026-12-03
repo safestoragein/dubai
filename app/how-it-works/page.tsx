@@ -155,9 +155,9 @@ export default function HowItWorks() {
               </div>
             </div>
             <div className={h.split2Photo}>
-              {/* loading="lazy" on purpose: React preloads a non-lazy <img>, and every
-                  page that prefetches this route then downloads this picture too. */}
+              {/* priority: this hero photo is the page's LCP element (lazy-loading it pushed mobile LCP to 4-7 s) */}
               <Image
+                priority
                 src="/landing/how-hero-scene-v2.webp"
                 alt="SafeStorage team loading boxes into a SafeStorage van in Dubai"
                 width={1672}

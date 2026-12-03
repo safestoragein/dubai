@@ -176,13 +176,13 @@ export default function GuidesHubPage() {
             </div>
             <div className={p.split2Photo} style={{ aspectRatio: "1730 / 909" }}>
               <Image
+                priority
                 src="/landing/guides-banner-v2.webp"
                 alt="A SafeStorage Dubai crew loading a truck outside a villa, with the city behind"
                 width={1400}
                 height={736}
                 sizes="(max-width: 900px) 94vw, 50vw"
                 quality={85}
-                loading="eager"
               />
               <div className={s.heroRating}>
                 <strong>4.9★</strong>

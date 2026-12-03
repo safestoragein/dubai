@@ -40,7 +40,7 @@ export default function StorageSizes() {
               onClick={() => setActiveTab('household')}
               className={`flex items-center gap-2 px-6 py-3 rounded-md transition-all duration-300 ${
                 activeTab === 'household'
-                  ? 'bg-dubai-gold text-white shadow-md'
+                  ? 'bg-[#cf4512] text-white shadow-md'
                   : 'text-gray-600 hover:text-dubai-navy'
               }`}
             >
@@ -51,7 +51,7 @@ export default function StorageSizes() {
               onClick={() => setActiveTab('business')}
               className={`flex items-center gap-2 px-6 py-3 rounded-md transition-all duration-300 ${
                 activeTab === 'business'
-                  ? 'bg-dubai-gold text-white shadow-md'
+                  ? 'bg-[#cf4512] text-white shadow-md'
                   : 'text-gray-600 hover:text-dubai-navy'
               }`}
             >
@@ -106,7 +106,7 @@ export default function StorageSizes() {
                 className="relative bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition-all duration-300 hover:-translate-y-1"
               >
                 {option.popular && (
-                  <div className="absolute top-0 right-0 bg-dubai-gold text-white px-3 py-1 rounded-bl-lg text-sm font-medium z-10">
+                  <div className="absolute top-0 right-0 bg-[#cf4512] text-white px-3 py-1 rounded-bl-lg text-sm font-medium z-10">
                     Most Popular
                   </div>
                 )}
@@ -218,7 +218,7 @@ export default function StorageSizes() {
 
                   <p className="text-gray-600 mb-5 text-sm leading-relaxed">{option.description}</p>
 
-                  <Button asChild className="w-full bg-dubai-gold hover:bg-dubai-darkgold text-white">
+                  <Button asChild className="w-full bg-[#cf4512] hover:bg-[#b83b0b] text-white">
                     <Link href={`/get-quote?size=${option.id}&type=${option.type}`}>
                       {option.isCustom ? "Fill Your Details" : "Get A Free Quote"}
                       <ArrowRight className="ml-2 h-4 w-4" />

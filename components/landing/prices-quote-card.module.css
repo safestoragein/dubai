@@ -6,7 +6,7 @@
 .size[aria-pressed=true]{border-color:#ee5824;color:#ee5824;background:#fff5ef}
 .durs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:20px}
 .dur{padding:11px 4px;border-radius:10px;border:0;background:#eceef8;color:#25315a;font:700 13px/1 var(--font-sora),sans-serif;cursor:pointer}
-.dur[aria-pressed=true]{background:#ee5824;color:#fff}
+.dur[aria-pressed=true]{background:#cf4512;color:#fff}
 .sum{text-align:center;border-top:1px solid #e5e4dc;padding-top:18px;margin-bottom:18px}
 .sum strong{display:block;font:800 18px/1.2 var(--font-sora),sans-serif;color:#25315a;margin-bottom:6px}
 .sum span{color:#68708a;font-size:15px}

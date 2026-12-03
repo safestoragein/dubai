@@ -134,7 +134,7 @@ export default function WhyChooseUs() {
                 variants={item}
                 className="relative group bg-white rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300 overflow-hidden border border-gray-100"
               >
-                <div className="absolute top-0 right-0 bg-dubai-gold text-white text-xs font-medium px-3 py-1 rounded-bl-lg">
+                <div className="absolute top-0 right-0 bg-[#cf4512] text-white text-xs font-medium px-3 py-1 rounded-bl-lg">
                   {feature.highlight}
                 </div>
                 <div className="p-6 pt-8">
@@ -162,7 +162,7 @@ export default function WhyChooseUs() {
           transition={{ delay: 0.4 }}
           className="flex justify-center mt-12"
         >
-          <Button size="lg" className="bg-dubai-gold hover:bg-dubai-darkgold text-white" asChild>
+          <Button size="lg" className="bg-[#cf4512] hover:bg-[#b83b0b] text-white" asChild>
             <Link href="/get-quote" className="group">
               Join 100,000+ Happy Customers
               <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />

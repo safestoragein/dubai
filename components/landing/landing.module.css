@@ -101,7 +101,9 @@
   transform: translateY(-2px);
 }
 .btnAccent {
-  background: var(--accent);
+  /* #cf4512 (not the logo orange #ee5824): white text on #ee5824 is only 3.5:1,
+     below the 4.5:1 WCAG AA minimum; this is 4.65:1 and still reads as the brand orange. */
+  background: #cf4512;
   color: #fff;
 }
 .btnAccent:hover {
@@ -615,19 +617,19 @@
   white-space: nowrap;
 }
 .vGold {
-  color: #e5a50a;
+  color: #9a6200; /* was #e5a50a: 2.2:1 on white, needs 4.5:1 */
 }
 .vOrange {
-  color: var(--accent);
+  color: #cf4512; /* var(--accent) is only 3.5:1 as text */
 }
 .vBlue {
   color: #3b6fe0;
 }
 .vPurple {
-  color: #9a55e8;
+  color: #8a3fd8;
 }
 .vGreen {
-  color: #1f8a56;
+  color: #1a7a4a;
 }
 .trustItem b {
   display: block;

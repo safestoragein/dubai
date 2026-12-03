@@ -383,13 +383,13 @@ export default async function LocalSelfStoragePage() {
             </div>
             <div className={lp.split2Photo} style={{ aspectRatio: "1733 / 907" }}>
               <Image
+                priority
                 src="/landing/local-self-storage-photo.webp"
                 alt="SafeStorage team collecting and packing a home in Dubai"
                 width={1733}
                 height={907}
                 sizes="(max-width: 900px) 94vw, 50vw"
                 quality={85}
-                loading="eager"
               />
               <div className={ls.heroRating}>
                 <strong>4.9★</strong>

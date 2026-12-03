@@ -58,7 +58,7 @@ export default function SiloPage({ content, hub = false }: { content: SiloPageCo
                 </p>
               ))}
               <div className="flex flex-col gap-4 sm:flex-row">
-                <Button size="lg" className="bg-dubai-gold text-white hover:bg-dubai-darkgold" asChild>
+                <Button size="lg" className="bg-[#cf4512] text-white hover:bg-[#b83b0b]" asChild>
                   <Link href="/get-quote">Get a free quote</Link>
                 </Button>
                 <Button
@@ -113,7 +113,7 @@ export default function SiloPage({ content, hub = false }: { content: SiloPageCo
               <h2 className="mb-4 text-3xl font-bold">{content.cta.h2}</h2>
               <p className="mb-8 text-white/90">{content.cta.p}</p>
               <div className="flex flex-col justify-center gap-4 sm:flex-row">
-                <Button size="lg" className="bg-dubai-gold text-white hover:bg-dubai-darkgold" asChild>
+                <Button size="lg" className="bg-[#cf4512] text-white hover:bg-[#b83b0b]" asChild>
                   <Link href="/get-quote">Get a storage quote</Link>
                 </Button>
                 <Button
@@ -202,7 +202,7 @@ function SectionBody({ section }: { section: Section }) {
           <ol className="space-y-4">
             {section.items.map((item, i) => (
               <li key={item.h} className="flex gap-4">
-                <span className="flex h-7 w-7 flex-none items-center justify-center rounded-full bg-dubai-gold text-sm font-semibold text-white">
+                <span className="flex h-7 w-7 flex-none items-center justify-center rounded-full bg-[#cf4512] text-sm font-semibold text-white">
                   {i + 1}
                 </span>
                 <p className="text-gray-700">

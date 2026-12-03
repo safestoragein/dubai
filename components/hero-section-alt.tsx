@@ -24,7 +24,7 @@ export default function HeroSection() {
             transition={{ duration: 0.5 }}
             className="space-y-6"
           >
-            <div className="inline-block rounded-full bg-dubai-gold px-4 py-1.5 text-sm font-medium text-white">
+            <div className="inline-block rounded-full bg-[#cf4512] px-4 py-1.5 text-sm font-medium text-white">
               Secure Storage Solutions
             </div>
             <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl text-white">
@@ -34,7 +34,7 @@ export default function HeroSection() {
               Flexible self-storage solutions for homes & businesses. Safe, secure, and accessible 24/7.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
-              <Button size="lg" className="bg-dubai-gold hover:bg-dubai-darkgold text-white">
+              <Button size="lg" className="bg-[#cf4512] hover:bg-[#b83b0b] text-white">
                 Book Your Space Now
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Button>

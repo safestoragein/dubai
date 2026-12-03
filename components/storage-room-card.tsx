@@ -24,7 +24,7 @@ export default function StorageRoomCard({ room, index }: StorageRoomCardProps) {
       className="relative bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden group hover:shadow-md transition-all duration-300"
     >
       {room.popular && (
-        <div className="absolute top-0 right-0 bg-dubai-gold text-white px-4 py-1 rounded-bl-lg text-sm font-medium z-10">
+        <div className="absolute top-0 right-0 bg-[#cf4512] text-white px-4 py-1 rounded-bl-lg text-sm font-medium z-10">
           Most Popular
         </div>
       )}
@@ -55,7 +55,7 @@ export default function StorageRoomCard({ room, index }: StorageRoomCardProps) {
         <p className="text-dubai-navy/70 mb-6">{room.description}</p>
 
         {/* Added CTA Button */}
-        <Button className="w-full bg-dubai-gold hover:bg-dubai-darkgold text-white" asChild>
+        <Button className="w-full bg-[#cf4512] hover:bg-[#b83b0b] text-white" asChild>
           <Link href={`/get-quote?size=${encodeURIComponent(room.name.toLowerCase())}`}>
             Get a Free Quote
             <ArrowRight className="ml-2 h-4 w-4" />
