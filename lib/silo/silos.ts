@@ -129,6 +129,13 @@ export const SILOS: Record<SiloKey, SiloDef> = {
     anchor: "self storage in Ajman",
     blurb: "Self, household, business and document storage in Ajman.",
   },
+  s16: {
+    key: "s16",
+    name: "Storage UAE",
+    hub: "/self-storage-uae",
+    anchor: "self storage in the UAE",
+    blurb: "Self, personal and business storage collected from any emirate.",
+  },
   guides: {
     key: "guides",
     name: "Guides",
