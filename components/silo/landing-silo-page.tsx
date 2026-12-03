@@ -32,7 +32,7 @@ import { LandingReviews } from "@/components/landing/landing-reviews"
 import { LandingSteps } from "@/components/landing/landing-services"
 import { RENT_FORM_ID, RENT_LIKE, RENT_PATH, SERVICES_PATH, RentBeforeAfter, RentFacility, RentCompare, RentHero, RentIntro, RentPriceBand, RentProtection } from "./rent-extras"
 import { LandingConnect } from "@/components/landing/landing-connect"
-import UaeQuoteSection from "@/components/landing/uae-quote-section"
+import UaeHero from "@/components/landing/uae-hero"
 import { UspRail } from "@/components/landing/usp-rail"
 import FaqAccordion from "@/components/landing/faq-accordion"
 import HomeReveal from "@/components/landing/home-reveal"
@@ -723,7 +723,9 @@ export default function LandingSiloPage({ content, hub = false, quoteForm = fals
       <div
         className={`${s.page} ${sora.variable} ${manrope.variable}${SMALL_TYPE.has(content.path) ? ` ${g.smallType}` : ""}`}
       >
-        {RENT_LIKE.has(content.path) ? (
+        {quoteForm ? (
+          <UaeHero kicker={silo.name} title={title} accent={accent} lede={content.description} />
+        ) : RENT_LIKE.has(content.path) ? (
           <RentHero path={content.path} />
         ) : SIDE_HERO.has(content.path) ? (
           <section
@@ -817,7 +819,7 @@ export default function LandingSiloPage({ content, hub = false, quoteForm = fals
             </Fragment>
           ) : quoteForm && section.kind === "steps" ? (
             // UAE-wide pages use the same animated van journey as the home page.
-            <LandingSteps key={section.h2} uae ctaHref="#get-your-quote" showMore={false} />
+            <LandingSteps key={section.h2} uae ctaHref="#quote" showMore={false} />
           ) : (
           <SectionView
             section={section}
@@ -910,7 +912,7 @@ export default function LandingSiloPage({ content, hub = false, quoteForm = fals
           callLabel="Call Now"
         />
 
-        {quoteForm ? <UaeQuoteSection /> : <LandingConnect />}
+        <LandingConnect />
       </div>
     </>
   )
