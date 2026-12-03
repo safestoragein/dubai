@@ -5,5 +5,5 @@ import { UAE_PERSONAL_STORAGE, uaeMetadata } from "@/lib/silo/uae-services"
 export const metadata: Metadata = uaeMetadata(UAE_PERSONAL_STORAGE)
 
 export default function Page() {
-  return <LandingSiloPage content={UAE_PERSONAL_STORAGE} hub />
+  return <LandingSiloPage content={UAE_PERSONAL_STORAGE} hub quoteForm />
 }

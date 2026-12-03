@@ -32,6 +32,7 @@ import { LandingReviews } from "@/components/landing/landing-reviews"
 import { LandingSteps } from "@/components/landing/landing-services"
 import { RENT_FORM_ID, RENT_LIKE, RENT_PATH, SERVICES_PATH, RentBeforeAfter, RentFacility, RentCompare, RentHero, RentIntro, RentPriceBand, RentProtection } from "./rent-extras"
 import { LandingConnect } from "@/components/landing/landing-connect"
+import UaeQuoteSection from "@/components/landing/uae-quote-section"
 import { UspRail } from "@/components/landing/usp-rail"
 import FaqAccordion from "@/components/landing/faq-accordion"
 import HomeReveal from "@/components/landing/home-reveal"
@@ -676,7 +677,7 @@ function ExploreCard({ href, label, blurb }: { href: string; label: string; blur
   )
 }
 
-export default function LandingSiloPage({ content, hub = false }: { content: SiloPageContent; hub?: boolean }) {
+export default function LandingSiloPage({ content, hub = false, quoteForm = false }: { content: SiloPageContent; hub?: boolean; quoteForm?: boolean }) {
   const silo = SILOS[content.silo]
   const h1Lead = H1_SPLIT[content.path]
   const [title, accent] = h1Lead
@@ -814,6 +815,9 @@ export default function LandingSiloPage({ content, hub = false }: { content: Sil
               <RentProtection />
               <RentBeforeAfter />
             </Fragment>
+          ) : quoteForm && section.kind === "steps" ? (
+            // UAE-wide pages use the same animated van journey as the home page.
+            <LandingSteps key={section.h2} uae ctaHref="#get-your-quote" showMore={false} />
           ) : (
           <SectionView
             section={section}
@@ -906,7 +910,7 @@ export default function LandingSiloPage({ content, hub = false }: { content: Sil
           callLabel="Call Now"
         />
 
-        <LandingConnect />
+        {quoteForm ? <UaeQuoteSection /> : <LandingConnect />}
       </div>
     </>
   )
