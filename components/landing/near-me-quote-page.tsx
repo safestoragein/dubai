@@ -1,4 +1,5 @@
 import Image from "next/image"
+import Link from "next/link"
 import { Award, Barcode, Bike, Boxes, Bug, Building2, CalendarDays, Camera, Check, Clock, Droplet, Droplets, FileText, Home, Lock, MapPin, Package, ShieldCheck, Snowflake, Star, Truck, User, UserCheck, UserRound, Users, Video, Warehouse, Wind, X, Zap } from "lucide-react"
 import { manrope, sora } from "@/components/landing/fonts"
 import SchemaScript from "@/components/schema-script"
@@ -29,7 +30,7 @@ export type NearMeCity = {
   explain: { h: string; p: string }[]
   explainHead: string
   explainIntro: string
-  areas: string[]
+  areas: { name: string; href: string }[]
   areasIntro: string
   faqs: { q: string; a: string }[]
 }
@@ -246,7 +247,9 @@ export default function NearMeQuotePage({ c }: { c: NearMeCity }) {
         </div>
         <div className={n.areaChips}>
           {c.areas.map((a) => (
-            <span key={a}>{a}</span>
+            <Link href={a.href} key={a.name}>
+              {a.name}
+            </Link>
           ))}
         </div>
       </section>
