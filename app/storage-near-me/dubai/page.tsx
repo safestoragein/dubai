@@ -1,0 +1,40 @@
+import type { Metadata } from "next"
+import NearMeQuotePage, { type NearMeCity } from "@/components/landing/near-me-quote-page"
+
+/** Google Ads landing page — "storage near me", Dubai. noindex (organic near-me intent is owned by /self-storage-dubai/near-me). */
+export const metadata: Metadata = {
+  title: { absolute: "Storage Near Me in Dubai | Pickup From Your Door | SafeStorage" },
+  description: "Looking for storage near you in Dubai? We pick up from your door, store your things safely and deliver them back when you need them. Get a free quote.",
+  robots: { index: false, follow: true },
+  alternates: { canonical: "https://safestorage.ae/storage-near-me/dubai" },
+}
+
+const c: NearMeCity = {
+  slug: "dubai",
+  city: "Dubai",
+  kicker: "Storage near you in Dubai",
+  lede: "Skip the drive to a warehouse. We pick up from your door, store your belongings securely and deliver them back when you need them. No lock-in.",
+  explainHead: "Storage near me, without the trip",
+  explainIntro: "Most people searching for storage near them want the shortest hassle between their flat and a safe place for their things.",
+  explain: [
+    { h: "We come to you", p: "A crew wraps, carries and loads at your address, so you do not need a van, fuel or help." },
+    { h: "Secure shared storage", p: "Your items are kept in our CCTV-monitored, access-controlled warehouse in Dubai." },
+    { h: "Itemised and barcoded", p: "Every item is logged, so you can ask for one box instead of the whole load." },
+    { h: "Month to month", p: "Store for a few weeks or many months with no long-term contract." },
+  ],
+  areasIntro: "Tell us your area and building when you request your quote — we plan the pickup around its access.",
+  areas: ["Dubai Marina", "JVC", "Al Barsha", "Business Bay", "Downtown Dubai", "Jumeirah", "Al Quoz", "Deira", "Bur Dubai", "Al Nahda", "Mirdif", "Dubai Hills", "Arabian Ranches", "Silicon Oasis"],
+  faqs: [
+    { q: "Do you have a storage facility near me?", a: "We run warehouses in Dubai, Sharjah and Ajman and pick up from your address, so you do not need to drive to the facility. Tell us your area in the form and we confirm pickup when we call." },
+    { q: "Is this a private storage unit?", a: "No. Your items are stored in secure shared warehouse space, itemised and barcoded, rather than in a locker or private unit of your own." },
+    { q: "Is there a long-term contract?", a: "No. Storage is month to month, so you can extend, add items or collect everything back when it suits you." },
+    { q: "How does pricing work?", a: "You pay only for the space your items use. Share what you are storing and we send a written, itemised quote after your call. There is no obligation to go ahead." },
+    { q: "Can I get a single item back?", a: "Yes. Because everything is itemised and barcoded, you can ask for one box or one piece of furniture and we deliver it to your address on a date you choose." },
+    { q: "What happens after I submit the form?", a: "A member of our team calls you, usually within about 15 minutes in business hours, to confirm what you are storing and access at your address. Then we send your quote." },
+    { q: "Which areas of Dubai do you cover?", a: "We pick up across Dubai. Add your area and building in the form and we confirm access and timing when we call." },
+  ],
+}
+
+export default function Page() {
+  return <NearMeQuotePage c={c} />
+}

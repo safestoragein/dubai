@@ -47,7 +47,7 @@ function withPageSource(a: Record<string, string>): Record<string, string> {
   return { ...a, ads_landing_page: `${landing} | from: ${ref}`.slice(0, 255) }
 }
 
-export default function StorageQuoteForm({ anchorId = "quote" }: { anchorId?: string } = {}) {
+export default function StorageQuoteForm({ anchorId = "quote", defaultEmirate = "" }: { anchorId?: string; defaultEmirate?: string } = {}) {
   // Emirates come from ss_city (country AE) so the list follows what the business has switched on;
   // the static list only shows until that answers (or if it fails).
   const [emirates, setEmirates] = useState<string[]>(EMIRATES)
@@ -267,7 +267,7 @@ export default function StorageQuoteForm({ anchorId = "quote" }: { anchorId?: st
           <label htmlFor="sq-emirate">Emirate</label>
           <div className={q.in}>
             <MapPin aria-hidden="true" />
-            <select id="sq-emirate" name="emirate" defaultValue="">
+            <select id="sq-emirate" name="emirate" defaultValue={defaultEmirate}>
               <option value="" disabled>
                 Select your emirate
               </option>
