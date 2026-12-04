@@ -19,11 +19,13 @@ export default function UaeHero({
   title,
   accent,
   lede,
+  defaultEmirate,
 }: {
   kicker: string
   title: string
   accent: string
   lede: string
+  defaultEmirate?: string
 }) {
   return (
     <div className={q.root}>
@@ -47,7 +49,7 @@ export default function UaeHero({
               ))}
             </div>
           </div>
-          <StorageQuoteForm anchorId="quote" />
+          <StorageQuoteForm anchorId="quote" defaultEmirate={defaultEmirate} />
         </div>
       </section>
     </div>

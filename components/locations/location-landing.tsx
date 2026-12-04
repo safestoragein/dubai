@@ -5,6 +5,7 @@ import Link from "next/link"
 
 import { manrope, sora } from "@/components/landing/fonts"
 import { CtaBand } from "@/components/landing/page-hero"
+import UaeHero from "@/components/landing/uae-hero"
 import { LandingTrust } from "@/components/landing/landing-top"
 import { env } from "@/lib/env"
 import { UspRail } from "@/components/landing/usp-rail"
@@ -49,6 +50,8 @@ export type LocationLandingProps = {
   ctaBlurb: string
   emirate: string
   area: string
+  /** Replace the photo hero with the /storage-quote hero: copy left, quote form right (creates a quotation, then /thank-you). */
+  heroForm?: boolean
 }
 
 const idx = (i: number) => ({ ["--i" as string]: i }) as CSSProperties
@@ -85,10 +88,14 @@ export default function LocationLanding({
   ctaBlurb,
   emirate,
   area,
+  heroForm = false,
 }: LocationLandingProps) {
   return (
     <div className={`${s.page} ${sora.variable} ${manrope.variable}`}>
-      {/* hero: copy on the left, the area's own photo big on the right */}
+      {heroForm ? (
+        <UaeHero kicker={eyebrow} title={title} accent={titleAccent} lede={blurb} defaultEmirate={emirate === "dubai" ? "Dubai" : emirate === "abu-dhabi" ? "Abu Dhabi" : undefined} />
+      ) : (
+      /* hero: copy on the left, the area's own photo big on the right */
       <section className={`${s.hero} ${s.wrap} ${p.split2}`}>
         <div className={p.split2Inner}>
           <div className={`${s.heroContent} ${p.split2Copy}`}>
@@ -120,6 +127,7 @@ export default function LocationLanding({
           </div>
         </div>
       </section>
+      )}
 
       <LandingTrust />
 
