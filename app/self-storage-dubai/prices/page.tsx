@@ -124,6 +124,14 @@ const cheapTraps = [
   { Icon: Users, h: "Undeclared handling", p: "Subcontracted labour hired for the day is cheaper for the operator — and is how a wardrobe door arrives with a corner missing." },
 ]
 
+const hiddenFees = [
+  { Icon: Truck, h: "Pickup and transport quoted separately", p: "A low monthly rate that leaves out collection, crew and delivery is only the first invoice. Ask for one written quote that covers all of it." },
+  { Icon: Lock, h: "Minimum terms and exit charges", p: "Get the minimum rental period, the notice period and any early-exit fee in writing before you sign. Month-to-month means none of the three." },
+  { Icon: ClipboardList, h: "A charge every time you visit or retrieve", p: "Per-visit or per-retrieval fees add up fast if you pull items often. Check what is included and how fast a retrieval is delivered." },
+  { Icon: Package, h: "Packing materials billed at a markup", p: "Boxes, wrap and mattress covers charged per piece can quietly lift the bill. Ask for an itemised packing list before anything is packed." },
+  { Icon: Banknote, h: "Renewal increases and auto-debit", p: "A promotional rate that rises at renewal, paid by auto-debit, can change what you pay without you noticing. Ask how long the rate is fixed and how much notice you get." },
+]
+
 const compareQuestions = [
   "Does this include collection and delivery, or is transport extra?",
   "Is there a minimum term or a lock-in?",
@@ -311,6 +319,32 @@ export default function StoragePricesPage() {
               </span>
             ))}
           </div>
+        </section>
+
+        {/* hidden fees — merged here from the retired /blog/self-storage-for-rent-in-dubai-avoid-these-7-hidden-fees-costs (Dec 2026) */}
+        <section className={`${s.section} ${s.wrap}`} id="hidden-fees" style={{ paddingTop: 0, paddingBottom: 24 }}>
+          <div className={s.howHead}>
+            <div>
+              <span className={s.howEyebrow}>Read the small print</span>
+              <h2 className={p.longH2}>
+                Hidden fees to check <em>before you book.</em>
+              </h2>
+            </div>
+            <p>Most people only find these on the second or third invoice. Ask about each one up front, with any provider.</p>
+          </div>
+          <HomeReveal className={`${s.miniGrid} ${s.miniTight}`}>
+            {hiddenFees.map((f, i) => (
+              <div className={s.miniCard} key={f.h} style={{ ["--i"]: i } as CSSProperties}>
+                <span className={s.miniIcon}>
+                  <f.Icon strokeWidth={1.9} aria-hidden="true" />
+                </span>
+                <span>
+                  <b>{f.h}</b>
+                  <small>{f.p}</small>
+                </span>
+              </div>
+            ))}
+          </HomeReveal>
         </section>
 
         <section className={`${s.section} ${s.wrap}`} style={{ paddingTop: 0, paddingBottom: 24 }}>
