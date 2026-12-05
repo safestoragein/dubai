@@ -7,6 +7,7 @@ import { AR_MOVERS_PAGES } from "@/lib/ar/movers-pages"
 import { SILO_PAGES, HAND_WRITTEN } from "@/lib/silo/registry"
 import { allAreaPaths } from "@/lib/areas/registry"
 import { isNoindexAreaPath } from "@/lib/areas/noindex"
+import pageLastmod from "@/lib/page-lastmod.json"
 
 // The money page is listed explicitly above with a higher priority, so it is
 // filtered out here to avoid a duplicate entry the de-duplication would have
@@ -40,12 +41,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     path: string,
     priority: number,
     changeFrequency: "weekly" | "monthly" | "yearly" = "monthly",
-  ) => ({
-    url: `${baseUrl}${path}`,
-    lastModified: new Date(),
-    changeFrequency,
-    priority,
-  })
+  ) => {
+    // The page's real last-edit date (scripts/page-lastmod.mjs -> lib/page-lastmod.json).
+    // Not in the ledger -> NO <lastmod>: a missing date is honest, `new Date()` made all
+    // 278 entries claim "changed at build time" and Google cannot use that.
+    const at = (pageLastmod as Record<string, string>)[path || "/"]
+    return {
+      url: `${baseUrl}${path}`,
+      ...(at ? { lastModified: new Date(at) } : {}),
+      changeFrequency,
+      priority,
+    }
+  }
 
   const routes: MetadataRoute.Sitemap = [
     // Home and the conversion path
@@ -87,6 +94,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
     // Arabic mirror.
     ...AR_MOVERS_PAGES.map((m) => p(m.path, m.slug === "uae" ? 0.7 : 0.6)),
+    p("/ar", 0.7),
     p("/ar/locations", 0.6),
     ...AR_EMIRATES.flatMap((e) => [
       p(`/ar/locations/${e.slug}`, 0.6),
@@ -150,10 +158,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // 293 raw against 303 actually listed, which put /blog/page/7 outside the
     // sitemap while the listing linked to it from every other page.
     const totalListingPages = getTotalPages(blogs.length)
+    const newestPost = blogs.map((b) => new Date(b.date)).filter((d) => !isNaN(d.getTime())).sort((a, b) => b.getTime() - a.getTime())[0]
     for (let page = 2; page <= totalListingPages; page++) {
       blogRoutes.push({
         url: `${baseUrl}/blog/page/${page}`,
-        lastModified: new Date(),
+        // changes when a post is published, so the newest post's date is the honest value
+        ...(newestPost ? { lastModified: newestPost } : {}),
         changeFrequency: "weekly" as const,
         priority: 0.5,
       })
