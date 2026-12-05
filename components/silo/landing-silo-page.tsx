@@ -33,6 +33,8 @@ import { LandingSteps } from "@/components/landing/landing-services"
 import { RENT_FORM_ID, RENT_LIKE, RENT_PATH, SERVICES_PATH, RentBeforeAfter, RentFacility, RentCompare, RentHero, RentIntro, RentPriceBand, RentProtection } from "./rent-extras"
 import { LandingConnect } from "@/components/landing/landing-connect"
 import UaeHero from "@/components/landing/uae-hero"
+import { QuoteCompare, QuoteFacts } from "@/components/landing/quote-extras"
+import QuoteLinkIntercept from "@/components/landing/quote-link-intercept"
 import { UspRail } from "@/components/landing/usp-rail"
 import FaqAccordion from "@/components/landing/faq-accordion"
 import HomeReveal from "@/components/landing/home-reveal"
@@ -672,7 +674,21 @@ function ExploreCard({ href, label, blurb }: { href: string; label: string; blur
   )
 }
 
-export default function LandingSiloPage({ content, hub = false, quoteForm = false }: { content: SiloPageContent; hub?: boolean; quoteForm?: boolean }) {
+export default function LandingSiloPage({
+  content,
+  hub = false,
+  quoteForm = false,
+  emirate,
+  quoteExtras = false,
+}: {
+  content: SiloPageContent
+  hub?: boolean
+  quoteForm?: boolean
+  /** Emirate preselected in the hero form (city pages). */
+  emirate?: string
+  /** Add the /storage-quote proof strip + "vs traditional warehouse" table around the unchanged copy. */
+  quoteExtras?: boolean
+}) {
   const silo = SILOS[content.silo]
   const h1Lead = H1_SPLIT[content.path]
   const [title, accent] = h1Lead
@@ -719,7 +735,7 @@ export default function LandingSiloPage({ content, hub = false, quoteForm = fals
         className={`${s.page} ${sora.variable} ${manrope.variable}${SMALL_TYPE.has(content.path) ? ` ${g.smallType}` : ""}`}
       >
         {quoteForm ? (
-          <UaeHero kicker={silo.name} title={title} accent={accent} lede={content.description} />
+          <UaeHero kicker={silo.name} title={title} accent={accent} lede={content.description} defaultEmirate={emirate} />
         ) : RENT_LIKE.has(content.path) ? (
           <RentHero path={content.path} />
         ) : SIDE_HERO.has(content.path) ? (
@@ -773,7 +789,7 @@ export default function LandingSiloPage({ content, hub = false, quoteForm = fals
           />
         )}
 
-        <LandingTrust />
+        {quoteExtras ? <><QuoteLinkIntercept /><QuoteFacts /></> : <LandingTrust />}
 
         {/* INTRO — the page's opening paragraphs, unchanged. The first carries the
             mandatory up-link to the silo hub. */}
@@ -828,6 +844,8 @@ export default function LandingSiloPage({ content, hub = false, quoteForm = fals
           />
           ),
         )}
+
+        {quoteExtras && <QuoteCompare />}
 
         {NO_REVIEWS.has(content.path) ? null : <LandingReviews padTop={0} />}
 
