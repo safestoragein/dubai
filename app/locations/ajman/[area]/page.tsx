@@ -8,6 +8,7 @@ import { EMIRATE_BY_SLUG, dynamicAreaParams } from "@/lib/areas/registry"
 import { faqPageSchema } from "@/lib/emirate-faqs"
 import { visibleAreaFaqs } from "@/components/locations/area-landing"
 import { RETRIEVAL_WINDOW } from "@/lib/company-facts"
+import { isNoindexAreaPath } from "@/lib/areas/noindex"
 
 /*
  * District pages for ajman.
@@ -47,6 +48,7 @@ export async function generateMetadata({
   const description = `Self storage for ${area.name}, ${emirate.name}. We collect from your door, wrap and load. No minimum term, partial retrieval.`
 
   return {
+    ...(isNoindexAreaPath(`/locations/${emirate.slug}/${area.slug}`) ? { robots: { index: false, follow: true } } : {}),
     title: { absolute: title },
     description,
     keywords: `${area.keywords}, storage ${emirate.name.toLowerCase()}, self storage ${emirate.name.toLowerCase()}`,

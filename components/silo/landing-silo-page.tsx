@@ -89,7 +89,6 @@ const HERO_IMAGE: Record<string, string> = {
   "/guides/dubai-tenancy-and-moving-calendar": "/landing/moving-calendar-photo-v2.webp",
   "/guides/best-storage-companies-uae": "/landing/companies-uae-photo.webp",
   "/moving-storage-abu-dhabi": "/landing/abu-dhabi-hero.webp",
-  "/self-storage-dubai/near-me": "/landing/near-me-hero.webp",
   "/self-storage-dubai/long-term": "/landing/long-term-hero.webp",
   "/self-storage-dubai/storage-space-for-rent": "/landing/space-for-rent-hero.webp",
   "/self-storage-dubai/monthly-storage": "/landing/monthly-storage-hero.webp",
@@ -134,7 +133,6 @@ const DEFAULT_HERO_IMAGE = "/landing/movers-illustration.jpg"
  */
 const SIDE_HERO = new Set([
   "/moving-storage-abu-dhabi",
-  "/self-storage-dubai/near-me",
   "/self-storage-dubai/long-term",
   "/self-storage-dubai/storage-space-for-rent",
   "/self-storage-dubai/monthly-storage",
@@ -186,7 +184,6 @@ const TIGHT_TITLE = new Set([
 /** Pages whose card icons sit in a smaller square than the homepage default. */
 const SMALL_CARD_ICONS = new Set([
   "/moving-storage-abu-dhabi",
-  "/self-storage-dubai/near-me",
   "/self-storage-dubai/long-term",
   "/self-storage-dubai/storage-space-for-rent",
   "/self-storage-dubai/monthly-storage",
@@ -229,7 +226,6 @@ const SMALL_CARD_ICONS = new Set([
 /** Pages whose table cards carry a small coloured icon. */
 const TABLE_ICONS = new Set([
   "/moving-storage-abu-dhabi",
-  "/self-storage-dubai/near-me",
   "/self-storage-dubai/long-term",
   "/self-storage-dubai/storage-space-for-rent",
   "/self-storage-dubai/monthly-storage",
@@ -315,7 +311,6 @@ const SMALL_TYPE = new Set(["/guides/best-storage-companies-uae"])
 /** Pages whose rail cards drop the big faint 01, 02, 03. */
 const NO_CARD_NUMBERS = new Set([
   "/moving-storage-abu-dhabi",
-  "/self-storage-dubai/near-me",
   "/self-storage-dubai/long-term",
   "/self-storage-dubai/storage-space-for-rent",
   "/self-storage-dubai/monthly-storage",

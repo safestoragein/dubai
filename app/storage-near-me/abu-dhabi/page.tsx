@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import NearMeQuotePage, { type NearMeCity } from "@/components/landing/near-me-quote-page"
 
-/** Google Ads landing page — "storage near me", Abu Dhabi. noindex (organic near-me intent is owned by /self-storage-dubai/near-me). */
+/** Google Ads landing page — "storage near me", Abu Dhabi. noindex (organic near-me intent is owned by /self-storage-dubai/local-self-storage). */
 export const metadata: Metadata = {
   title: { absolute: "Storage Near Me in Abu Dhabi | Pickup From Your Door | SafeStorage" },
   description: "Need storage in Abu Dhabi? We pick up from your door, store your things securely and deliver them back when you need them. Get a free quote.",

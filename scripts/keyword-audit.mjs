@@ -36,8 +36,8 @@ const CONCURRENCY = 8
  */
 const REGISTER = [
   { kw: "local self storage",              owner: "/self-storage-dubai/local-self-storage" },
-  { kw: "self storage near me",            owner: "/self-storage-dubai/near-me" },
-  { kw: "storage units near me",           owner: "/self-storage-dubai/near-me" },
+  { kw: "self storage near me",            owner: "/self-storage-dubai/local-self-storage" },
+  { kw: "storage units near me",           owner: "/self-storage-dubai/local-self-storage" },
   { kw: "storage units dubai",             owner: "/self-storage-dubai/storage-units" },
   { kw: "storage unit sizes",              owner: "/self-storage-dubai/unit-sizes" },
   { kw: "short term storage dubai",        owner: "/self-storage-dubai/short-term" },
@@ -49,7 +49,7 @@ const REGISTER = [
   { kw: "rent storage dubai",              owner: "/self-storage-dubai/monthly-storage" },
   { kw: "storage room dubai",              owner: "/self-storage-dubai/storage-room" },
   { kw: "self storage dubai",              owner: "/self-storage-dubai",
-    allow: ["/self-storage-dubai/local-self-storage", "/self-storage-dubai/near-me"] },
+    allow: ["/self-storage-dubai/local-self-storage"] },
   { kw: "storage dubai",                   owner: "/self-storage-dubai",
     // Every Silo 1 child's owned keyword contains this phrase.
     allow: ["/self-storage-dubai/"] },

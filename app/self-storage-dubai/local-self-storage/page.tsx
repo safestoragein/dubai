@@ -188,6 +188,14 @@ const pageSchemas = [
   },
 ]
 
+const nearMe = [
+  { title: "Getting it there", text: "Self-drive: van hire, fuel and a day of your time, often two trips. Collected: the crew arrives at your door on the agreed date." },
+  { title: "Wrapping and lifting", text: "Self-drive: yours, plus whoever you can persuade. Collected: included, wrapped before it leaves." },
+  { title: "Service lift booking", text: "Self-drive: you arrange it with the building. Collected: we arrange it as part of the collection." },
+  { title: "What you pay for", text: "Self-drive: a fixed size whether you fill it or not. Collected: the floor space your items occupy." },
+  { title: "Getting one box back", text: "Self-drive: drive there, find it, drive home. Collected: delivered, normally within 24–48 hours." },
+]
+
 const coverage = [
   {
     band: "Central and coastal",
@@ -445,6 +453,42 @@ export default async function LocalSelfStoragePage() {
         </section>
 
         {/* COVERAGE — one moving line per band */}
+        {/* NEAR ME — merged here from the retired /self-storage-dubai/near-me (Dec 2026): one owner for the "near me" intent */}
+        <section className={`${ls.section} ${ls.wrap}`} id="near-me" style={{ paddingTop: 0, paddingBottom: 26 }}>
+          <div className={ls.howHead}>
+            <div>
+              <span className={ls.howEyebrow}>Searching &ldquo;near me&rdquo;?</span>
+              <h2 className={lp.longH2}>
+                The nearest yard saves a drive, <em>not the work.</em>
+              </h2>
+            </div>
+            <p>
+              Most people searching self storage near me want the shortest trip between their flat and their
+              things. With collection, our crew does that trip, so how far the warehouse is stops mattering.
+            </p>
+          </div>
+          <HomeReveal className={`${ls.miniGrid} ${ls.miniTight}`}>
+            {nearMe.map((n, i) => (
+              <div className={ls.miniCard} key={n.title} style={{ ["--i"]: i } as CSSProperties}>
+                <span className={ls.miniIcon}>
+                  <MapPin strokeWidth={1.9} aria-hidden="true" />
+                </span>
+                <span>
+                  <b>{n.title}</b>
+                  <small>{n.text}</small>
+                </span>
+              </div>
+            ))}
+          </HomeReveal>
+          <div className={ls.movingTip}>
+            <p>
+              If you want a unit you can visit unannounced at midnight, a yard close to you suits you better,
+              and we would rather say so. If you want your things out of the flat and safely stored,{" "}
+              <Link href="/how-it-works">here is how collection works</Link>.
+            </p>
+          </div>
+        </section>
+
         <section className={`${ls.section} ${ls.wrap}`} id="coverage" style={{ paddingTop: 0, paddingBottom: 26 }}>
           <div className={ls.howHead}>
             <div>

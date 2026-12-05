@@ -302,7 +302,9 @@ const nextConfig = {
       { source: '/self-storage-dubai/storage-unit-sizes', destination: '/self-storage-dubai/unit-sizes',              permanent: true },
       { source: '/self-storage-dubai/security-insurance', destination: '/self-storage-dubai/secure-storage',          permanent: true },
       { source: '/self-storage-dubai/faqs',              destination: '/faq',                                         permanent: true },
-      { source: '/self-storage-dubai/near/:location',    destination: '/self-storage-dubai/near-me',                  permanent: true },
+      { source: '/self-storage-dubai/near/:location',    destination: '/self-storage-dubai/local-self-storage',        permanent: true },
+      // Dec 2026: near-me merged into local-self-storage (one owner for the "near me" intent).
+      { source: '/self-storage-dubai/near-me',           destination: '/self-storage-dubai/local-self-storage',        permanent: true },
 
       // ---------------------------------------------------------------------
       // 2026-09-09 — URLs that were 404 on the live site.

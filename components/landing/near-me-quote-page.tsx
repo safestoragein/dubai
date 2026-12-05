@@ -18,7 +18,7 @@ import n from "@/components/landing/near-me-lp.module.css"
 /**
  * "Storage near me" ad landing pages (Dubai, Abu Dhabi). Same UI, same quote form (/api/storage-quote)
  * and same /thank-you as /storage-quote, plus near-me content. noindex: the organic near-me intent is
- * owned by /self-storage-dubai/near-me, so these only serve paid clicks.
+ * owned by /self-storage-dubai/local-self-storage, so these only serve paid clicks.
  * Rules (CLAUDE.md): no prices; storage is SHARED space (no lockers/private units); pickup is NOT free.
  */
 export type NearMeCity = {

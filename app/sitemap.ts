@@ -6,6 +6,7 @@ import { AR_EMIRATES } from "@/lib/ar/registry"
 import { AR_MOVERS_PAGES } from "@/lib/ar/movers-pages"
 import { SILO_PAGES, HAND_WRITTEN } from "@/lib/silo/registry"
 import { allAreaPaths } from "@/lib/areas/registry"
+import { isNoindexAreaPath } from "@/lib/areas/noindex"
 
 // The money page is listed explicitly above with a higher priority, so it is
 // filtered out here to avoid a duplicate entry the de-duplication would have
@@ -82,7 +83,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...SILO_PAGES.map((page) => p(page.path, page.silo === "guides" ? 0.7 : 0.8)),
 
     // Silo 4 — every emirate hub and every area page, in both trees.
-    ...allAreaPaths().map((path) => p(path, path.split("/").length === 3 ? 0.85 : 0.7)),
+    ...allAreaPaths().filter((path) => !isNoindexAreaPath(path)).map((path) => p(path, path.split("/").length === 3 ? 0.85 : 0.7)),
 
     // Arabic mirror.
     ...AR_MOVERS_PAGES.map((m) => p(m.path, m.slug === "uae" ? 0.7 : 0.6)),

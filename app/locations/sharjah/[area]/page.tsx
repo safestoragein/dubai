@@ -6,6 +6,7 @@ import SchemaScript from "@/components/schema-script"
 import { locationBusinessSchema } from "@/lib/structured-data"
 import { SHARJAH_AREAS, AREA_BY_SLUG } from "@/lib/sharjah-areas"
 import { SHARJAH } from "@/lib/areas/sharjah"
+import { isNoindexAreaPath } from "@/lib/areas/noindex"
 import { emirateFaqs } from "@/lib/emirate-faqs"
 import { CCTV_COVERAGE, FACILITY_ACCESS_NOTE, RETRIEVAL_WINDOW } from "@/lib/company-facts"
 
@@ -43,6 +44,7 @@ export async function generateMetadata({
   const description = `Self storage for ${area.name}, Sharjah. We collect from your door, wrap and load. No minimum term, partial retrieval.`
 
   return {
+    ...(isNoindexAreaPath(`/locations/sharjah/${area.slug}`) ? { robots: { index: false, follow: true } } : {}),
     title: { absolute: title },
     description,
     keywords: `${area.keywords}, storage sharjah, self storage sharjah, storage units sharjah`,

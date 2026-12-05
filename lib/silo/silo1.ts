@@ -25,102 +25,6 @@ import type { SiloPageContent } from "./types"
  */
 
 export const SILO1_PAGES: SiloPageContent[] = [
-  /* ---------------------------------------------------------------- near-me */
-  {
-    silo: "s1",
-    path: "/self-storage-dubai/near-me",
-    crumb: "Self Storage Near Me",
-    navLabel: "Self storage near me",
-    navBlurb: "Why the nearest facility matters less than you think in Dubai.",
-    title: "Self Storage Near Me — Dubai Collection From Your Door",
-    description:
-      "Searching self storage near me in Dubai? We collect from your address instead, so the distance to the warehouse stops being your problem. Pay only for the space you use.",
-    keywords:
-      "self storage near me, storage units near me, storage near me, storage facility near me dubai, self storage near me dubai, storage close to me",
-    ogTitle: "Self Storage Near Me — We Come To You Instead",
-    h1: "Self Storage Near Me — We Come To You",
-    hero: [
-      "Almost everyone typing *self storage near me* is solving a transport problem, not a location problem: you want the shortest distance between your flat and wherever your things end up, because you are the one driving it. That is the part of [self storage in Dubai](/self-storage-dubai) we removed.",
-      "Our crew comes to your address, wraps your furniture, carries it down and loads it. Once that is true, how far the warehouse is stops being a number you have to care about. You pay only for **the floor space your items occupy**, with transport quoted separately and both numbers agreed before anything is booked.",
-    ],
-    sections: [
-      {
-        kind: "prose",
-        h2: "What “near me” actually costs you in Dubai",
-        paras: [
-          "The yards in Al Quoz, Ras Al Khor, DIP and Umm Ramool are cheap per sq ft because they sit on industrial land. That is fine for the operator; it is less fine at 7am on a Friday when you are making the trip.",
-          "Price the whole job, not the rate: a 1BHK move to a self-drive unit is a van hire, fuel, Salik, friends who expect lunch and most of a day — then a shortened version every time you need something back. And in this city most towers want the service lift booked in advance, with the vehicle and crew registered at the gate.",
-          "If you want a space you hold a key to and can visit unannounced at midnight, a nearby yard genuinely suits you better and we would rather say so. If you want your things out of the flat and safely somewhere, [how the collection works](/how-it-works) is the shorter path.",
-        ],
-      },
-      {
-        kind: "table",
-        h2: "Nearest yard vs collected storage",
-        intro: "The same 1BHK, about 75 sq ft of goods, held for three months.",
-        columns: ["What you compare", "Self-drive unit nearby", "Collected storage"],
-        rows: [
-          ["Getting it there", "Van hire, fuel, your day, usually two trips", "Crew arrives at your door on the agreed date"],
-          ["Wrapping and lifting", "Yours, plus whoever you can persuade", "Included — wrapped before it leaves"],
-          ["Service lift booking", "You arrange it with the building", "We arrange it with the collection"],
-          ["What you pay for", "A fixed size, whether you fill it or not", "The floor space your items occupy"],
-          ["Getting one box back", "Drive there, find it, drive home", "Delivered, normally in 24–48 hours"],
-        ],
-        note: "Neither column is wrong — they suit different people. What they are not is the same product at a different price.",
-      },
-      {
-        kind: "prose",
-        h2: "Where we actually collect from",
-        paras: [
-          "All of Dubai, plus Sharjah and Ajman where we also operate warehouses, and Abu Dhabi and the Northern Emirates as a collection service. The [areas by emirate](/locations) have the access detail that matters locally.",
-          "Collection is priced on your address and its access, not on distance to the warehouse — a ground-floor villa and a ninth-floor flat are not the same job even on the same street. If your area is not listed, send the address anyway.",
-        ],
-      },
-      {
-        kind: "steps",
-        h2: "What happens after you stop searching",
-        items: [
-          { h: "Tell us roughly what you have", p: "Bedroom count is enough. A photo of the room helps more than a list." },
-          { h: "You get both figures", p: "Monthly storage and one-off transport, before anything is committed. [What storage costs](/self-storage-dubai/prices) covers the storage half." },
-          { h: "We collect", p: "A studio is two to three hours, a 1BHK three to five, a villa most of a day." },
-          { h: "You get it back", p: "All of it or one box, to any address, normally within 24–48 hours of asking." },
-        ],
-      },
-    ],
-    faqs: [
-      {
-        q: "Where is your nearest storage facility to me?",
-        a: "Our Dubai warehouse is in DIP-1, and we also operate facilities in Sharjah and Ajman. The distance is not something you need to plan around: our crew does the driving in both directions.",
-      },
-      {
-        q: "Can I just drive my things to you myself?",
-        a: "You can, and some customers do. The price is the same either way, because you are billed on the space your items occupy rather than on the transport.",
-      },
-      {
-        q: "Can I visit my belongings?",
-        a: "Yes, by arrangement rather than by turning up — your things are in a working warehouse. Tell us when you would like to come and we will have your items pulled and ready.",
-      },
-      {
-        q: "How quickly can you collect?",
-        a: "Across most of Dubai, same day for a 2BHK or smaller if you call before midday. Villa loads want a day or two of notice, and late June and August book out about a week ahead.",
-      },
-      {
-        q: "Do you cover Sharjah, Ajman and Abu Dhabi?",
-        a: "Yes. We operate warehouses in Dubai, Sharjah and Ajman. Abu Dhabi and the Northern Emirates are served as a collection service, with storage at the nearest facility.",
-      },
-    ],
-    serviceType: "Self storage collection",
-    cta: {
-      h2: "Stop looking for the nearest one",
-      p: "Send us your area and roughly what needs storing. You will have both numbers the same day.",
-    },
-    siblings: [
-      "/self-storage-dubai/local-self-storage",
-      "/self-storage-dubai/prices",
-      "/self-storage-dubai/secure-storage",
-      "/self-storage-dubai/storage-room",
-    ],
-  },
-
   /* -------------------------------------------------------------- long-term */
   {
     silo: "s1",
@@ -514,7 +418,7 @@ export const SILO1_PAGES: SiloPageContent[] = [
     },
     siblings: [
       "/self-storage-dubai/storage-space-for-rent",
-      "/self-storage-dubai/near-me",
+      "/self-storage-dubai/secure-storage",
       "/self-storage-dubai/monthly-storage",
       "/self-storage-dubai/unit-sizes",
     ],
@@ -902,7 +806,7 @@ export const SILO1_PAGES: SiloPageContent[] = [
     },
     siblings: [
       "/self-storage-dubai/secure-storage",
-      "/self-storage-dubai/near-me",
+      "/self-storage-dubai/long-term",
       "/self-storage-dubai/monthly-storage",
       "/self-storage-dubai/storage-calculator",
     ],
