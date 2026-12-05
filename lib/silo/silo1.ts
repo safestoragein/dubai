@@ -221,6 +221,7 @@ export const SILO1_PAGES: SiloPageContent[] = [
     siblings: [
       "/self-storage-dubai/monthly-storage",
       "/self-storage-dubai/storage-room",
+      "/self-storage-dubai/storage-units",
       "/self-storage-dubai/unit-sizes",
       "/self-storage-dubai/prices",
     ],
@@ -318,6 +319,7 @@ export const SILO1_PAGES: SiloPageContent[] = [
     },
     siblings: [
       "/self-storage-dubai/storage-space-for-rent",
+      "/self-storage-dubai/storage-units",
       "/self-storage-dubai/short-term",
       "/self-storage-dubai/long-term",
       "/self-storage-dubai/prices",
@@ -418,7 +420,8 @@ export const SILO1_PAGES: SiloPageContent[] = [
     },
     siblings: [
       "/self-storage-dubai/storage-space-for-rent",
-      "/self-storage-dubai/secure-storage",
+      "/self-storage-dubai/storage-units",
+      "/self-storage-dubai/storage-services",
       "/self-storage-dubai/monthly-storage",
       "/self-storage-dubai/unit-sizes",
     ],
@@ -518,7 +521,7 @@ export const SILO1_PAGES: SiloPageContent[] = [
     },
     siblings: [
       "/self-storage-dubai/storage-room",
-      "/self-storage-dubai/monthly-storage",
+      "/self-storage-dubai/storage-units",
       "/self-storage-dubai/unit-sizes",
       "/self-storage-dubai/storage-space-for-rent",
       "/self-storage-dubai/short-term",
@@ -1121,6 +1124,7 @@ export const SILO1_PAGES: SiloPageContent[] = [
     siblings: [
       "/self-storage-dubai/unit-sizes",
       "/self-storage-dubai/prices",
+      "/self-storage-dubai/storage-units",
       "/self-storage-dubai/storage-space-for-rent",
       "/self-storage-dubai/vs-warehouse-rental",
     ],

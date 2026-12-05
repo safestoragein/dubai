@@ -6,6 +6,7 @@ import { ArrowLeft, Calendar, User, Tag } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
 import Link from "next/link"
+import { ownerForPost } from "@/lib/blog-owner"
 import Image from "next/image"
 import { formatDate } from "@/lib/utils"
 import LikeButton from "./like-button"
@@ -441,6 +442,21 @@ export default function BlogPostDetail({
             </div>
           </div>
         </m.div>
+
+        {/* One link to the page that owns this topic (see lib/blog-owner.ts) */}
+        {(() => {
+          const owner = ownerForPost(slug, post.title)
+          if (!owner) return null
+          return (
+            <p className="mb-10 rounded-xl bg-gray-50 p-5 text-dubai-navy/80">
+              {owner.lead}{" "}
+              <Link href={owner.href} className="font-semibold text-dubai-blue hover:underline">
+                {owner.anchor}
+              </Link>
+              .
+            </p>
+          )
+        })()}
 
         {/* Social Interactions */}
         <div className="flex flex-col md:flex-row gap-8 mb-12">
