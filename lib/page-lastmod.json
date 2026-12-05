@@ -34,7 +34,7 @@
  "/business-storage-dubai/ecommerce-fulfilment": "2026-11-23T16:03:07+05:30",
  "/moving-storage-dubai/international-relocation": "2026-12-02T10:37:03+05:30",
  "/moving-storage-sharjah": "2026-11-23T16:03:07+05:30",
- "/self-storage-abu-dhabi": "2026-11-23T16:03:07+05:30",
+ "/self-storage-abu-dhabi": "2026-12-05T16:02:08+05:30",
  "/self-storage-sharjah": "2026-11-23T16:03:07+05:30",
  "/self-storage-ajman": "2026-11-23T16:03:07+05:30",
  "/guides/dubai-cost-of-living": "2026-11-23T16:03:07+05:30",
@@ -106,8 +106,8 @@
  "/moving-storage-sharjah/furniture-movers": "2026-10-17T15:07:23+05:30",
  "/moving-storage-sharjah/house-movers": "2026-10-17T15:07:23+05:30",
  "/moving-storage-sharjah/moving-cost": "2026-10-17T15:07:23+05:30",
- "/personal-storage-abu-dhabi": "2026-11-23T16:03:07+05:30",
- "/business-storage-abu-dhabi": "2026-11-23T16:03:07+05:30",
+ "/personal-storage-abu-dhabi": "2026-12-05T16:02:08+05:30",
+ "/business-storage-abu-dhabi": "2026-12-05T16:02:08+05:30",
  "/business-storage-abu-dhabi/document-storage": "2026-11-23T16:03:07+05:30",
  "/personal-storage-sharjah": "2026-11-23T16:03:07+05:30",
  "/business-storage-sharjah": "2026-11-23T16:03:07+05:30",
@@ -192,6 +192,7 @@
  "/ar/moving-storage/fujairah": "2026-11-21T12:37:40+05:30",
  "/ar/moving-storage/umm-al-quwain": "2026-11-21T12:37:40+05:30",
  "/ar/moving-storage/ras-al-khaimah": "2026-11-21T12:37:40+05:30",
+ "/ar": "2026-09-04T13:53:54+05:30",
  "/ar/locations": "2026-09-18T15:25:10+05:30",
  "/ar/locations/sharjah": "2026-09-21T15:19:41+05:30",
  "/ar/locations/sharjah/al-nahda": "2026-09-04T13:53:54+05:30",
@@ -276,6 +277,5 @@
  "/blog/page/4": "2026-09-09T10:28:30+05:30",
  "/blog/page/5": "2026-09-09T10:28:30+05:30",
  "/blog/page/6": "2026-09-09T10:28:30+05:30",
- "/blog/page/7": "2026-09-09T10:28:30+05:30",
- "/ar": "2026-09-04T13:53:54+05:30"
+ "/blog/page/7": "2026-09-09T10:28:30+05:30"
 }

@@ -16,6 +16,7 @@ const HUB = "/self-storage-abu-dhabi"
 const PERSONAL = "/personal-storage-abu-dhabi"
 const BUSINESS = "/business-storage-abu-dhabi"
 const DOCS = "/business-storage-abu-dhabi/document-storage"
+const STUDENT = "/student-storage-abu-dhabi"
 
 export const AD_STORAGE_HUB: SiloPageContent = {
   silo: "s13",
@@ -54,7 +55,7 @@ export const AD_STORAGE_HUB: SiloPageContent = {
       h2: "What people store with us from Abu Dhabi",
       items: [
         { icon: "🛋️", h: "Furniture and flat contents", p: "Sofas, beds, wardrobes and dining sets, wrapped and kept off the floor. The full picture is on our [personal storage in Abu Dhabi](/personal-storage-abu-dhabi) page." },
-        { icon: "📦", h: "Boxes and seasonal items", p: "Winter clothing, books, children's things and decorations you want out of a small flat for a few months." },
+        { icon: "📦", h: "Boxes and seasonal items", p: "Winter clothing, books, children's things and decorations you want out of a small flat for a few months. Students holding a room over the summer can read about [student storage in Abu Dhabi](/student-storage-abu-dhabi)." },
         { icon: "🏭", h: "Stock and equipment", p: "Pallets, fixtures and spare equipment for companies; see [business storage in Abu Dhabi](/business-storage-abu-dhabi)." },
         { icon: "📦", h: "Records and archives", p: "Boxed files kept offsite and fetched on notice, covered under [document storage in Abu Dhabi](/business-storage-abu-dhabi/document-storage)." },
       ],
@@ -133,7 +134,7 @@ export const AD_STORAGE_HUB: SiloPageContent = {
     h2: "Get a free itemised quote for Abu Dhabi storage",
     p: "Tell us the district, what is going and when. You will get the collection and storage quoted line by line.",
   },
-  siblings: [PERSONAL, BUSINESS, DOCS],
+  siblings: [PERSONAL, BUSINESS, DOCS, STUDENT],
 }
 
 export const AD_STORAGE_PAGES: SiloPageContent[] = [
@@ -168,7 +169,7 @@ export const AD_STORAGE_PAGES: SiloPageContent[] = [
           { icon: "🚪", h: "Wardrobes and wall units", p: "Doors and mirrors are taken off and wrapped separately so the unit reassembles correctly." },
           { icon: "🍽️", h: "Tables, glass and chairs", p: "Tops travel upright with corners protected, and chairs are grouped into sets." },
           { icon: "🔌", h: "Appliances", p: "Freestanding ones move upright with doors secured; anything plumbed in needs a technician to disconnect it first." },
-          { icon: "📦", h: "Boxes", p: "Clothes, books, kitchenware and keepsakes, labelled by room and listed on the inventory." },
+          { icon: "📦", h: "Boxes", p: "Clothes, books, kitchenware and keepsakes, labelled by room and listed on the inventory. A single room's worth for a term break is covered on our [student storage](/student-storage-abu-dhabi) page." },
         ],
       },
       {
@@ -255,7 +256,7 @@ export const AD_STORAGE_PAGES: SiloPageContent[] = [
       h2: "Quote for storing your home contents",
       p: "Send the district, the rough contents and your dates. We reply with a free itemised quote.",
     },
-    siblings: [BUSINESS, DOCS, HUB],
+    siblings: [BUSINESS, DOCS, STUDENT, HUB],
   },
 
   /* ------------------------------ BUSINESS ------------------------------ */
@@ -491,5 +492,128 @@ export const AD_STORAGE_PAGES: SiloPageContent[] = [
       p: "Tell us roughly how many boxes and where your office is. You will get a free itemised quote.",
     },
     siblings: [PERSONAL, BUSINESS, HUB],
+  },
+  /* ------------------------------ STUDENT ------------------------------ */
+  {
+    silo: "s13",
+    path: STUDENT,
+    crumb: "Student Storage Abu Dhabi",
+    navLabel: "Student storage",
+    navBlurb: "Room contents held over the summer or a semester break, collected from your residence.",
+    title: "Student Storage in Abu Dhabi | Collected From Your Residence",
+    description:
+      "Student storage in Abu Dhabi: we collect boxes, luggage and small furniture from your residence, store them over the break, and deliver back when term starts.",
+    keywords:
+      "student storage abu dhabi, student storage near me, university storage abu dhabi, summer storage for students, student luggage storage abu dhabi, student furniture storage abu dhabi",
+    ogTitle: "Student Storage in Abu Dhabi",
+    h1: "Student Storage in Abu Dhabi: Collection From Your Residence",
+    introH2: "Storage for the break, without a campus unit",
+    hero: [
+      "If you need [self storage in Abu Dhabi](/self-storage-abu-dhabi) for a room's worth of belongings over the summer or a semester break, the awkward part is rarely the volume. It is that you are leaving in days, the residence closes, and nothing you own fits in a suitcase.",
+      "We collect from your residence or flat in Abu Dhabi, barcode each box and item, and store them at our nearest SafeStorage facility. We do not have a warehouse in Abu Dhabi, and we are not located on or run by any university: this is a collection and delivery service, so the things you leave behind are held in one of our facilities outside the city until you ask for them.",
+      "When term starts we deliver everything back to the same address, or to a new one if you have moved.",
+    ],
+    sections: [
+      {
+        kind: "cards",
+        h2: "What students store with us",
+        intro: "If it fits a room, it can be collected. Most student orders are made up of a few of these.",
+        items: [
+          { icon: "📦", h: "Boxes and books", p: "Textbooks, notes, kitchenware and keepsakes, labelled by room and listed on your inventory." },
+          { icon: "🧳", h: "Luggage and suitcases", p: "Empty cases and travel bags that you will not need until you are back, kept off the floor and covered." },
+          { icon: "👕", h: "Clothes and bedding", p: "Winter clothing, duvets and linen boxed or bagged so they stay clean and dry." },
+          { icon: "🪑", h: "Small furniture", p: "Desks, chairs, shelving, a mini fridge or a bedside unit, wrapped individually." },
+          { icon: "💻", h: "Electronics you are leaving", p: "A monitor, printer or speakers, in their own packaging where you still have it, otherwise padded and boxed." },
+          { icon: "🎒", h: "Sports and hobby gear", p: "Bikes, instruments and equipment that live in a small room all year and are not needed over the break." },
+        ],
+      },
+      {
+        kind: "prose",
+        h2: "Summer break and semester break",
+        paras: [
+          "The summer break is the longest and the commonest. Residences often ask you to clear the room, and going home for two or three months with a full room behind you means either paying to keep it or taking it all to the airport. Storing it monthly means you pay for the weeks it is with us, and no more.",
+          "Shorter breaks work the same way. Between semesters, or while a room is changed or a lease ends and the next one begins, a handful of boxes can be collected and delivered back to a new address in Abu Dhabi with no minimum term.",
+          "Graduating or moving on is the third case. If you are not sure yet whether you will return, holding your things month to month gives you time to decide, and you can ask for everything to be delivered to another emirate when you do.",
+        ],
+      },
+      {
+        kind: "steps",
+        h2: "How collection and return work",
+        items: [
+          { h: "Tell us what you have", p: "Send the area, the rough number of boxes and any larger pieces, with your leave date. The quote is free and itemised." },
+          { h: "We arrange access", p: "Residences and towers have their own gate, lift and visitor rules. We confirm a collection time that works with them." },
+          { h: "Wrapped and barcoded at your door", p: "Each box and item is scanned, so the inventory shows exactly what was collected." },
+          { h: "Stored at our nearest facility", p: "Your things are held at one of our facilities outside Abu Dhabi, month to month, with no lock-in." },
+          { h: "Delivered back when term starts", p: "Tell us the date and the address. A single box or the whole lot can come back, normally within 24 to 48 hours of asking." },
+        ],
+      },
+      {
+        kind: "table",
+        h2: "Areas we collect student storage from",
+        columns: ["Area", "What to expect", "Worth knowing"],
+        rows: [
+          ["[Al Reem Island](/locations/abu-dhabi/al-reem-island)", "Towers with shared and private rooms", "Service lift slots book up at month-ends, so ask early"],
+          ["[Yas Island](/locations/abu-dhabi/yas-island)", "Apartments and residences", "Gate and visitor rules differ by community"],
+          ["[Khalifa City](/locations/abu-dhabi/khalifa-city)", "Villas, shared homes and apartments", "Allow for the drive when choosing a collection date"],
+          ["Other districts", "Send the address and we confirm", "See the full list at [Abu Dhabi coverage](/locations/abu-dhabi)"],
+        ],
+        note: "Not seeing your area? Send the address in the quote form and we will confirm whether we can collect from it.",
+      },
+      {
+        kind: "checklist",
+        h2: "Before the collection",
+        items: [
+          "Keep passports, laptops, chargers and anything you need for the trip out of the boxes.",
+          "Empty and defrost a mini fridge a day ahead and leave the door open.",
+          "Label each box by room or contents, so the inventory is easy to read later.",
+          "Tell us which items you may want first when you return, so they are stored where they can be reached.",
+        ],
+      },
+      {
+        kind: "prose",
+        h2: "Flexible duration, and what it costs",
+        paras: [
+          "Storage is billed monthly on the space your things use, and it stops when they are delivered back. There is no lock-in, so a long summer and a short break are billed as exactly what they are.",
+          "The price depends on how much you store and where you are collected from, with transport shown separately. We give a free itemised quote through the form on this page rather than a flat figure. If your things come from a larger move, see [personal storage in Abu Dhabi](/personal-storage-abu-dhabi) for furniture and full flat contents.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do you have a student storage facility in Abu Dhabi?",
+        a: "No. Our warehouses are in Dubai, Sharjah and Ajman. We collect from your residence in Abu Dhabi and store your things at our nearest facility. We are not located on a campus.",
+      },
+      {
+        q: "Can you store my things over the summer?",
+        a: "Yes. Many students store a room's worth of belongings over the summer break. Storage is month to month, so you pay for the weeks your things are with us.",
+      },
+      {
+        q: "What can I store?",
+        a: "Boxes, books, clothes, bedding, luggage, small furniture and electronics. Tell us about anything unusual or very large when you ask for a quote.",
+      },
+      {
+        q: "Is there a minimum storage period?",
+        a: "No lock-in. You can ask for delivery whenever you are ready and storage stops from then.",
+      },
+      {
+        q: "Will you collect from my residence or tower?",
+        a: "In most cases, yes. We arrange the access, lift or permit your building requires. Send the address and we confirm it.",
+      },
+      {
+        q: "How do I get my things back?",
+        a: "Tell us the date and the address. We deliver everything, or a single box, normally within 24 to 48 hours of asking.",
+      },
+      {
+        q: "How much does student storage cost?",
+        a: "It depends on how much you store and where you are collected from. Send the details through the quote form and we reply with a free itemised quote.",
+      },
+    ],
+    serviceType: "Student storage with door-to-door collection",
+    areaServed: "Abu Dhabi",
+    cta: {
+      h2: "Get a free quote for student storage",
+      p: "Tell us the area, roughly how many boxes and when you leave. You will get a free itemised quote.",
+    },
+    siblings: [PERSONAL, BUSINESS, DOCS, HUB],
   },
 ]

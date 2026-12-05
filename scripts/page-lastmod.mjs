@@ -24,7 +24,7 @@ const sitemap = (await (await fetch(process.env.SITEMAP_URL || "https://safestor
 const urls = [...sitemap.matchAll(/<loc>https:\/\/safestorage\.ae([^<]*)<\/loc>/g)].map((m) => m[1] || "/")
 
 // pages added to the sitemap in code that the live one does not list yet
-for (const extra of ["/ar"]) if (!urls.includes(extra)) urls.push(extra)
+for (const extra of ["/ar", "/student-storage-abu-dhabi"]) if (!urls.includes(extra)) urls.push(extra)
 
 const walk = (dir) =>
   fs.readdirSync(path.join(root, dir), { withFileTypes: true }).flatMap((e) =>
