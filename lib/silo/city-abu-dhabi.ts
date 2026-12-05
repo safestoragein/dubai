@@ -6,7 +6,9 @@ import type { SiloPageContent } from "./types"
  * SCOPE HONESTY: SafeStorage has warehouses in Dubai, Sharjah and Ajman only.
  * Abu Dhabi is a door-to-door collection service; goods are stored at our
  * nearest facility. No page here claims an Abu Dhabi facility, and per the
- * owner rule for AE pages there are no prices anywhere.
+ * owner rule for AE pages there are no prices anywhere — EXCEPT the one
+ * "from 12 AED/sq ft per month" starting figure on PRICES (owner request 2026-12-05, same figure as
+ * /self-storage-dubai/prices). No other page here states a number.
  *
  * LINKING: own silo pages, other silos' HUBS, /locations/abu-dhabi[/slug],
  * /get-quote, /contact, /faq only.
@@ -17,6 +19,7 @@ const PERSONAL = "/personal-storage-abu-dhabi"
 const BUSINESS = "/business-storage-abu-dhabi"
 const DOCS = "/business-storage-abu-dhabi/document-storage"
 const STUDENT = "/student-storage-abu-dhabi"
+const PRICES = "/storage-prices-abu-dhabi"
 
 export const AD_STORAGE_HUB: SiloPageContent = {
   silo: "s13",
@@ -134,7 +137,7 @@ export const AD_STORAGE_HUB: SiloPageContent = {
     h2: "Get a free itemised quote for Abu Dhabi storage",
     p: "Tell us the district, what is going and when. You will get the collection and storage quoted line by line.",
   },
-  siblings: [PERSONAL, BUSINESS, DOCS, STUDENT],
+  siblings: [PERSONAL, BUSINESS, DOCS, STUDENT, PRICES],
 }
 
 export const AD_STORAGE_PAGES: SiloPageContent[] = [
@@ -256,7 +259,7 @@ export const AD_STORAGE_PAGES: SiloPageContent[] = [
       h2: "Quote for storing your home contents",
       p: "Send the district, the rough contents and your dates. We reply with a free itemised quote.",
     },
-    siblings: [BUSINESS, DOCS, STUDENT, HUB],
+    siblings: [BUSINESS, DOCS, STUDENT, PRICES, HUB],
   },
 
   /* ------------------------------ BUSINESS ------------------------------ */
@@ -574,7 +577,7 @@ export const AD_STORAGE_PAGES: SiloPageContent[] = [
         h2: "Flexible duration, and what it costs",
         paras: [
           "Storage is billed monthly on the space your things use, and it stops when they are delivered back. There is no lock-in, so a long summer and a short break are billed as exactly what they are.",
-          "The price depends on how much you store and where you are collected from, with transport shown separately. We give a free itemised quote through the form on this page rather than a flat figure. If your things come from a larger move, see [personal storage in Abu Dhabi](/personal-storage-abu-dhabi) for furniture and full flat contents.",
+          "The price depends on how much you store and where you are collected from, with transport shown separately. See [storage prices in Abu Dhabi](/storage-prices-abu-dhabi) for the starting rate, then use the form on this page for a free itemised quote. If your things come from a larger move, see [personal storage in Abu Dhabi](/personal-storage-abu-dhabi) for furniture and full flat contents.",
         ],
       },
     ],
@@ -615,5 +618,117 @@ export const AD_STORAGE_PAGES: SiloPageContent[] = [
       p: "Tell us the area, roughly how many boxes and when you leave. You will get a free itemised quote.",
     },
     siblings: [PERSONAL, BUSINESS, DOCS, HUB],
+  },
+  /* ------------------------------ PRICES ------------------------------ */
+  {
+    silo: "s13",
+    path: PRICES,
+    crumb: "Storage Prices Abu Dhabi",
+    navLabel: "Storage prices",
+    navBlurb: "Storage starts from 12 AED/sq ft per month, with collection quoted separately.",
+    title: "Storage Prices in Abu Dhabi | From 12 AED/sq ft per Month",
+    description:
+      "Storage prices in Abu Dhabi start from 12 AED/sq ft per month. Collection from your address is quoted separately, with no lock-in. Get a free itemised quote.",
+    keywords:
+      "storage abu dhabi prices, storage prices abu dhabi, storage cost abu dhabi, self storage abu dhabi price, how much is storage in abu dhabi, cheap storage abu dhabi, monthly storage abu dhabi price",
+    ogTitle: "Storage Prices in Abu Dhabi: From 12 AED/sq ft per Month",
+    h1: "Storage Prices in Abu Dhabi: From 12 AED/sq ft per Month",
+    introH2: "What storage in Abu Dhabi costs",
+    hero: [
+      "Storage prices in Abu Dhabi start from 12 AED/sq ft per month. That is the starting rate for [self storage in Abu Dhabi](/self-storage-abu-dhabi), and it is charged on the space your things take up, not on a fixed unit size.",
+      "We collect from your address in Abu Dhabi and store your goods at our nearest SafeStorage facility. We do not have a warehouse in Abu Dhabi itself, so the collection and delivery is a separate line on your quote.",
+      "There is no lock-in. Billing is monthly and stops when your things are delivered back, so a short stay is billed as a short stay.",
+    ],
+    sections: [
+      {
+        kind: "table",
+        h2: "How the price is made up",
+        intro: "Every quote shows each line separately, so you can see what you are paying for.",
+        columns: ["Line", "What it covers", "How it is worked out"],
+        rows: [
+          ["Storage", "Space for your goods at our nearest facility", "From 12 AED/sq ft per month, on the space used"],
+          ["Collection and delivery", "Crew and vehicle from your Abu Dhabi address, and back again", "Quoted separately, by district, floor and access"],
+          ["Packing materials", "Wrap, boxes and protection, if you want us to pack", "Only if you ask for them"],
+          ["Retrieval", "Bringing one item or everything back to you", "Quoted when you ask, normally 24 to 48 hours"],
+        ],
+        note: "The 12 AED/sq ft figure is the starting rate for storage only. Your quote adds collection and anything else you choose.",
+      },
+      {
+        kind: "cards",
+        h2: "What changes your quote",
+        intro: "Two people storing the same number of boxes can get different quotes. These are the reasons.",
+        items: [
+          { icon: "📐", h: "How much space you use", p: "Storage is charged on the space your goods occupy, so fewer or smaller items cost less than a full flat." },
+          { icon: "📍", h: "Where we collect from", p: "The district and distance affect the collection line. See the [Abu Dhabi coverage](/locations/abu-dhabi) list for the areas we serve." },
+          { icon: "🏢", h: "Floor and access", p: "A ground-floor villa and a tower with a service-lift booking are not the same job, so the crew time differs." },
+          { icon: "🗓️", h: "How long you store", p: "Billing is monthly with no lock-in, so the total follows the months your things are with us." },
+          { icon: "📦", h: "Packing", p: "If you pack yourself, there are no materials to pay for. If we wrap and barcode, that is added." },
+          { icon: "🛋️", h: "What you are storing", p: "Furniture, boxes and pallets take space differently. See [personal storage](/personal-storage-abu-dhabi) or [business storage](/business-storage-abu-dhabi) for how each is handled." },
+        ],
+      },
+      {
+        kind: "steps",
+        h2: "How to get your exact price",
+        items: [
+          { h: "Send the details", p: "Fill in the form on this page with your area, the floor and roughly what you are storing." },
+          { h: "We call you back", p: "A member of our team confirms access at your address and asks about anything unusual." },
+          { h: "You get an itemised quote", p: "Storage, collection and any extras are shown line by line, with no hidden fees." },
+          { h: "We collect and store", p: "Your goods are wrapped, barcoded and stored at our nearest facility, month to month." },
+          { h: "Delivered back on request", p: "Tell us the date and address. Billing stops once your things are delivered." },
+        ],
+      },
+      {
+        kind: "checklist",
+        h2: "How to keep the cost down",
+        items: [
+          "Store only what you need to. Items you will not use for months are the ones worth storing.",
+          "Disassemble large furniture if you can, so it takes less space and less crew time.",
+          "Pack boxes yourself if you have the time, so no packing materials are added.",
+          "Choose a collection date away from month-end, when towers book their service lifts first.",
+          "Ask for the whole job in one visit, rather than several small collections.",
+        ],
+      },
+      {
+        kind: "prose",
+        h2: "Compared with a unit you drive to",
+        paras: [
+          "A traditional unit asks you to hire a van, load it, drive to the facility and repeat that whenever you want something back. That cost sits outside the monthly price, and it is the part people tend to forget.",
+          "Here the collection is on the quote from the start. For other kinds of storage, see [student storage in Abu Dhabi](/student-storage-abu-dhabi) or [document storage in Abu Dhabi](/business-storage-abu-dhabi/document-storage).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does storage cost in Abu Dhabi?",
+        a: "Storage prices in Abu Dhabi start from 12 AED/sq ft per month. Collection from your address is quoted separately, and the total depends on what you store and where you are collected from.",
+      },
+      {
+        q: "Is the 12 AED/sq ft price everything I pay?",
+        a: "No. It is the starting rate for storage space only. Collection and delivery, packing if you want it, and retrieval are shown as separate lines on your quote.",
+      },
+      {
+        q: "Is there a minimum storage period?",
+        a: "No lock-in. Storage is billed monthly and stops when your goods are delivered back.",
+      },
+      {
+        q: "Do you have a storage facility in Abu Dhabi?",
+        a: "No. Our warehouses are in Dubai, Sharjah and Ajman. We collect from your address in Abu Dhabi and store your goods at our nearest facility.",
+      },
+      {
+        q: "Are there hidden fees?",
+        a: "No. The quote lists storage, collection and any extras line by line before you agree to anything.",
+      },
+      {
+        q: "How do I get an exact price?",
+        a: "Send the details through the quote form on this page. We call you back, confirm access at your address and send a free itemised quote.",
+      },
+    ],
+    serviceType: "Storage with door-to-door collection",
+    areaServed: "Abu Dhabi",
+    cta: {
+      h2: "Get your exact storage price for Abu Dhabi",
+      p: "Tell us the district, what you are storing and your dates. You will get a free quote, line by line.",
+    },
+    siblings: [PERSONAL, BUSINESS, DOCS, STUDENT, HUB],
   },
 ]
