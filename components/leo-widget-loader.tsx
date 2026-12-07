@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation"
 
 // Pages where the Leo/Storo chat launcher must not appear (lead-form landing pages
 // already put the form in the hero). Everything else loads it as before.
-const NO_WIDGET = ["/storage-quote", "/thank-you", "/self-storage-dubai/storage-space-for-rent", "/get-quote"]
+const NO_WIDGET = ["/storage-quote", "/thank-you", "/self-storage-dubai/storage-space-for-rent", "/get-quote", "/ru/hranenie-veshchey"]
 
 // On desktop the round "customer support" button owns the bottom-right corner, so the Storo launcher
 // is lifted to sit directly above it (56px button + 16px gap, from the 20px corner inset). The widget

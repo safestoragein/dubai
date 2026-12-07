@@ -167,6 +167,12 @@ const steps = [
     short: "Get one box or everything back, anytime.",
   },
 ]
+const stepsRu = [
+  { title: "Заявка онлайн", body: "Напишите, что нужно хранить, и выберите дату вывоза. Это меньше двух минут.", short: "Что хранить и когда забрать." },
+  { title: "Вывоз от двери", body: "Наша команда приедет в любой район Дубая, упакует что нужно и всё погрузит.", short: "Упакуем и заберём от двери." },
+  { title: "Надёжное хранение", body: "Чистый склад с климат-контролем и видеонаблюдением, учёт каждой вещи.", short: "Климат-контроль и камеры." },
+  { title: "Возврат по запросу", body: "Попросите одну коробку или всё сразу — доставим к двери, когда будете готовы.", short: "Одна коробка или всё, в любое время." },
+]
 const stepClass = [j.jstep1, j.jstep2, j.jstep3, j.jstep4]
 
 const VAN_SHELL = "M-42 -4v-30c0-3 2-5 5-5h40l12 10 12 4c3 1 4 3 4 6v15c0 3-2 5-5 5h-63c-3 0-5-2-5-5z"
@@ -279,7 +285,9 @@ export function LandingSteps({
   ctaHref = "/get-quote",
   showMore = true,
   uae = false,
+  lang = "en",
 }: {
+  lang?: "en" | "ru"
   /** Common (UAE-wide) pages pass this to swap the Dubai wording. */
   uae?: boolean
   /** Where the closing button goes. Landing pages with their own form pass "#quote". */
@@ -287,18 +295,21 @@ export function LandingSteps({
   /** The "See the full process" link; landing pages that must keep the visitor on the form hide it. */
   showMore?: boolean
 } = {}) {
+  const ru = lang === "ru"
+  const list = ru ? steps.map((st, i) => ({ icon: st.icon, bodyUae: undefined, ...stepsRu[i] })) : steps
   return (
     <section className={`${s.section} ${s.wrap}`} id="how-it-works" style={{ paddingTop: 24 }}>
       <div className={s.howHead}>
         <div>
-          <span className={s.howEyebrow}>How it works</span>
+          <span className={s.howEyebrow}>{ru ? "Как это работает" : "How it works"}</span>
           <h2>
-            Storage made <em>completely effortless.</em>
+            {ru ? <>Хранение <em>без лишних хлопот.</em></> : <>Storage made <em>completely effortless.</em></>}
           </h2>
         </div>
         <p>
-          From doorstep pickup to secure storage and return, we handle the truck, the lifting and
-          the paperwork.
+          {ru
+            ? "От вывоза до хранения и возврата: машину, погрузку и бумаги берём на себя."
+            : "From doorstep pickup to secure storage and return, we handle the truck, the lifting and the paperwork."}
         </p>
       </div>
 
@@ -333,8 +344,8 @@ export function LandingSteps({
               <circle className={j.jyHub} cx="33" cy="22" r="1.2" />
             </svg>
           </span>
-          <ol className={j.track} aria-label="The four steps">
-            {steps.map((step, i) => (
+          <ol className={j.track} aria-label={ru ? "Четыре шага" : "The four steps"}>
+            {list.map((step, i) => (
               <li className={`${j.jstep} ${stepClass[i]}`} key={step.title}>
                 <span className={j.jstepDot} aria-hidden="true">
                   <span className={j.jstepRing} />
@@ -352,9 +363,9 @@ export function LandingSteps({
       </JourneyPlayer>
 
       <div className={s.howCta}>
-        <span>Ready to get started?</span>
+        <span>{ru ? "Готовы начать?" : "Ready to get started?"}</span>
         <Link className={`${s.btn} ${s.btnAccent}`} href={ctaHref}>
-          Get a Free Quote →
+          {ru ? "Бесплатный расчёт →" : "Get a Free Quote →"}
         </Link>
         {showMore ? (
           <Link className={s.howMore} href="/how-it-works">

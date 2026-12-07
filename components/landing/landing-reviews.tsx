@@ -59,13 +59,16 @@ const reviews = [
 export function LandingReviews({
   padTop,
   reviewCount = "11,000+",
+  lang = "en",
 }: {
+  lang?: "en" | "ru"
   /** override the section's top padding where the band above already ends in white space */
   padTop?: number
   /** Google review count quoted in the intro line. Default matches every other page. */
   reviewCount?: string
 } = {}) {
   const track = useRef<HTMLDivElement>(null)
+  const ru = lang === "ru"
 
   // 320px card + 16px gap — one card per click, matching the comp.
   const scroll = (dir: number) => track.current?.scrollBy({ left: dir * 336, behavior: "smooth" })
@@ -78,19 +81,20 @@ export function LandingReviews({
     >
       <div className={s.howHead}>
         <div>
-          <span className={s.howEyebrow}>Testimonials</span>
+          <span className={s.howEyebrow}>{ru ? "Отзывы" : "Testimonials"}</span>
           <h2>
-            What our <em>clients say.</em>
+            {ru ? <>Что говорят <em>клиенты.</em></> : <>What our <em>clients say.</em></>}
           </h2>
         </div>
         <p>
-          Real experiences from the 100,000+ customers SafeStorage serves worldwide — rated 4.9/5
-          across {reviewCount} Google reviews.
+          {ru
+            ? `Отзывы из более чем 100,000 клиентов SafeStorage по всему миру (на английском): оценка 4.9/5 по ${reviewCount} отзывам в Google.`
+            : `Real experiences from the 100,000+ customers SafeStorage serves worldwide — rated 4.9/5 across ${reviewCount} Google reviews.`}
         </p>
       </div>
 
       <div className={s.revWrap}>
-        <button className={`${s.revArrow} ${s.revPrev}`} aria-label="Previous reviews" onClick={() => scroll(-1)} type="button">
+        <button className={`${s.revArrow} ${s.revPrev}`} aria-label={ru ? "Предыдущие отзывы" : "Previous reviews"} onClick={() => scroll(-1)} type="button">
           ‹
         </button>
 
@@ -113,14 +117,14 @@ export function LandingReviews({
           ))}
         </div>
 
-        <button className={`${s.revArrow} ${s.revNext}`} aria-label="Next reviews" onClick={() => scroll(1)} type="button">
+        <button className={`${s.revArrow} ${s.revNext}`} aria-label={ru ? "Следующие отзывы" : "Next reviews"} onClick={() => scroll(1)} type="button">
           ›
         </button>
       </div>
 
       <div style={{ textAlign: "center", marginTop: 28 }}>
         <Link className={`${s.btn} ${s.btnAccent}`} href="/get-quote">
-          Join 100,000+ Happy Customers →
+          {ru ? "Присоединяйтесь к 100,000+ клиентов →" : "Join 100,000+ Happy Customers →"}
         </Link>
       </div>
     </section>

@@ -22,14 +22,14 @@ import { useEffect } from "react"
  * og:locale=ar_AE. This component fixes the <html> element for browsers,
  * screen readers and text selection after hydration.
  */
-export default function HtmlLangSync() {
+export default function HtmlLangSync({ lang = "ar" }: { lang?: string } = {}) {
   useEffect(() => {
     const el = document.documentElement
     const prevLang = el.lang
-    el.lang = "ar"
+    el.lang = lang
     return () => {
       el.lang = prevLang || "en"
     }
-  }, [])
+  }, [lang])
   return null
 }

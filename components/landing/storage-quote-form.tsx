@@ -26,6 +26,53 @@ import q from "./storage-quote.module.css"
 const EMIRATES = ["Dubai", "Abu Dhabi", "Sharjah", "Ajman"]
 const FLOORS = ["Ground", "Basement", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "Above 10"]
 
+const RU: Record<string, string> = {
+  "Please enter your name": "Введите ваше имя",
+  "Enter a valid UAE mobile": "Введите номер ОАЭ",
+  "Enter a valid e-mail": "Проверьте e-mail",
+  "Select your emirate": "Выберите эмират",
+  "Please enter your pickup area": "Укажите район вывоза",
+  "Please select your address from the suggestions": "Выберите адрес из подсказок",
+  "Select the floor": "Выберите этаж",
+  "Please choose": "Сделайте выбор",
+  "Please check this field": "Проверьте это поле",
+  "Pickup & Delivery · Across the UAE": "Вывоз и доставка · по всем ОАЭ",
+  "Thank you!": "Спасибо!",
+  "Our team will call you shortly with your storage quote.": "Мы скоро позвоним вам с расчётом стоимости хранения.",
+  "Chat on WhatsApp →": "Написать в WhatsApp →",
+  "Get your storage quote": "Расчёт стоимости",
+  "We will call you back shortly.": "Мы скоро перезвоним.",
+  "Your name": "Ваше имя",
+  "Enter your name": "Введите имя",
+  "Mobile number": "Телефон",
+  "Email": "E-mail",
+  "Emirate": "Эмират",
+  "Pickup area": "Район вывоза",
+  "Area or building, e.g. Dubai Marina": "Район или здание, напр. Dubai Marina",
+  "Floor": "Этаж",
+  "Select floor": "Выберите",
+  "Lift available?": "Есть лифт?",
+  "Select": "Выберите",
+  "Yes": "Да",
+  "No": "Нет",
+  "Sending…": "Отправка…",
+  "Get my free quote": "Получить расчёт",
+  "100% privacy. We never spam.": "Данные защищены. Без спама.",
+  "We couldn't send that just now. Please call": "Не получилось отправить. Позвоните",
+  "or WhatsApp us.": "или напишите в WhatsApp.",
+  "Dubai": "Дубай",
+  "Abu Dhabi": "Абу-Даби",
+  "Sharjah": "Шарджа",
+  "Ajman": "Аджман",
+  "Al Ain": "Аль-Айн",
+  "Ras Al Khaimah": "Рас-эль-Хайма",
+  "Fujairah": "Фуджейра",
+  "Umm Al Quwain": "Умм-эль-Кайвайн",
+  "Ground": "Ground (уровень земли)",
+  "Basement": "Подвал",
+  "Above 10": "Выше 10"
+}
+
 type Field = "name" | "mobile" | "email" | "emirate" | "area" | "floor" | "lift"
 type Errors = Partial<Record<Field, string>>
 
@@ -47,7 +94,9 @@ function withPageSource(a: Record<string, string>): Record<string, string> {
   return { ...a, ads_landing_page: `${landing} | from: ${ref}`.slice(0, 255) }
 }
 
-export default function StorageQuoteForm({ anchorId = "quote", defaultEmirate = "" }: { anchorId?: string; defaultEmirate?: string } = {}) {
+export default function StorageQuoteForm({ anchorId = "quote", defaultEmirate = "", lang = "en" }: { anchorId?: string; defaultEmirate?: string; lang?: "en" | "ru" } = {}) {
+  // Only the visible text is translated: option values stay English because the API validates them.
+  const t = (en: string) => (lang === "ru" ? RU[en] ?? en : en)
   // Emirates come from ss_city (country AE) so the list follows what the business has switched on;
   // the static list only shows until that answers (or if it fails).
   const [emirates, setEmirates] = useState<string[]>(EMIRATES)
@@ -130,15 +179,15 @@ export default function StorageQuoteForm({ anchorId = "quote", defaultEmirate = 
     }
 
     const next: Errors = {}
-    if (v("name").length < 2) next.name = "Please enter your name"
+    if (v("name").length < 2) next.name = t("Please enter your name")
     const mob = uaeMobile(v("mobile"))
-    if (!mob) next.mobile = "Enter a valid UAE mobile"
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v("email"))) next.email = "Enter a valid e-mail"
-    if (!v("emirate")) next.emirate = "Select your emirate"
-    if (v("area").length < 2) next.area = "Please enter your pickup area"
-    else if (geo.current.ac && geo.current.saw && !geo.current.picked) next.area = "Please select your address from the suggestions"
-    if (!v("floor")) next.floor = "Select the floor"
-    if (!v("lift")) next.lift = "Please choose"
+    if (!mob) next.mobile = t("Enter a valid UAE mobile")
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v("email"))) next.email = t("Enter a valid e-mail")
+    if (!v("emirate")) next.emirate = t("Select your emirate")
+    if (v("area").length < 2) next.area = t("Please enter your pickup area")
+    else if (geo.current.ac && geo.current.saw && !geo.current.picked) next.area = t("Please select your address from the suggestions")
+    if (!v("floor")) next.floor = t("Select the floor")
+    if (!v("lift")) next.lift = t("Please choose")
     setErrors(next)
     if (Object.keys(next).length) return
 
@@ -180,7 +229,7 @@ export default function StorageQuoteForm({ anchorId = "quote", defaultEmirate = 
       }
       // Saved, but no quotation/pass: confirm in place (the thank-you page is for created quotations only).
       if (j.status === "ok" || j.status === "saved") return setStatus("ok")
-      if (j.field) setErrors({ [j.field]: j.message || "Please check this field" })
+      if (j.field) setErrors({ [j.field]: (lang === "en" && j.message) || t("Please check this field") })
       setStatus("error")
     } catch {
       setStatus("error")
@@ -190,7 +239,7 @@ export default function StorageQuoteForm({ anchorId = "quote", defaultEmirate = 
   const shell = (children: React.ReactNode) => (
     <div className={q.formCol} id={anchorId}>
       <span className={q.pill}>
-        <ShieldCheck aria-hidden="true" /> Pickup &amp; Delivery · Across the UAE
+        <ShieldCheck aria-hidden="true" /> {t("Pickup & Delivery · Across the UAE")}
       </span>
       {children}
     </div>
@@ -203,10 +252,10 @@ export default function StorageQuoteForm({ anchorId = "quote", defaultEmirate = 
           <div className={q.tick}>
             <CheckCircle2 />
           </div>
-          <h2>Thank you!</h2>
-          <p>Our team will call you shortly with your storage quote.</p>
+          <h2>{t("Thank you!")}</h2>
+          <p>{t("Our team will call you shortly with your storage quote.")}</p>
           <a className={`${s.btn} ${s.btnAccent}`} href={env.WHATSAPP_LINK} target="_blank" rel="noopener noreferrer nofollow">
-            Chat on WhatsApp →
+            {t("Chat on WhatsApp →")}
           </a>
         </div>
       </div>,
@@ -222,22 +271,22 @@ export default function StorageQuoteForm({ anchorId = "quote", defaultEmirate = 
           <CalendarDays aria-hidden="true" />
         </span>
         <div>
-          <h2>Get your storage quote</h2>
-          <p>We will call you back shortly.</p>
+          <h2>{t("Get your storage quote")}</h2>
+          <p>{t("We will call you back shortly.")}</p>
         </div>
       </div>
 
       <div className={q.row}>
         <div className={f("name")}>
-          <label htmlFor="sq-name">Your name</label>
+          <label htmlFor="sq-name">{t("Your name")}</label>
           <div className={q.in}>
             <User aria-hidden="true" />
-            <input id="sq-name" name="name" autoComplete="name" placeholder="Enter your name" />
+            <input id="sq-name" name="name" autoComplete="name" placeholder={t("Enter your name")} />
           </div>
           <div className={q.err}>{errors.name}</div>
         </div>
         <div className={f("mobile")}>
-          <label htmlFor="sq-mobile">Mobile number</label>
+          <label htmlFor="sq-mobile">{t("Mobile number")}</label>
           <div className={q.in}>
             <Phone aria-hidden="true" />
             <span className={q.cc}>+971</span>
@@ -256,7 +305,7 @@ export default function StorageQuoteForm({ anchorId = "quote", defaultEmirate = 
 
       <div className={q.row}>
         <div className={f("email")}>
-          <label htmlFor="sq-email">Email</label>
+          <label htmlFor="sq-email">{t("Email")}</label>
           <div className={q.in}>
             <Mail aria-hidden="true" />
             <input id="sq-email" name="email" type="email" autoComplete="email" placeholder="you@example.com" />
@@ -264,15 +313,15 @@ export default function StorageQuoteForm({ anchorId = "quote", defaultEmirate = 
           <div className={q.err}>{errors.email}</div>
         </div>
         <div className={f("emirate")}>
-          <label htmlFor="sq-emirate">Emirate</label>
+          <label htmlFor="sq-emirate">{t("Emirate")}</label>
           <div className={q.in}>
             <MapPin aria-hidden="true" />
             <select id="sq-emirate" name="emirate" defaultValue={defaultEmirate}>
               <option value="" disabled>
-                Select your emirate
+                {t("Select your emirate")}
               </option>
               {emirates.map((c) => (
-                <option key={c}>{c}</option>
+                <option key={c} value={c}>{t(c)}</option>
               ))}
             </select>
             <ChevronDown className={q.chev} aria-hidden="true" />
@@ -282,25 +331,25 @@ export default function StorageQuoteForm({ anchorId = "quote", defaultEmirate = 
       </div>
 
       <div className={`${f("area")} ${q.full}`}>
-        <label htmlFor="sq-area">Pickup area</label>
+        <label htmlFor="sq-area">{t("Pickup area")}</label>
         <div className={q.in}>
           <MapPin aria-hidden="true" />
-          <input id="sq-area" name="area" ref={areaRef} onFocus={loadPlaces} onPointerDown={loadPlaces} autoComplete="off" placeholder="Area or building, e.g. Dubai Marina" />
+          <input id="sq-area" name="area" ref={areaRef} onFocus={loadPlaces} onPointerDown={loadPlaces} autoComplete="off" placeholder={t("Area or building, e.g. Dubai Marina")} />
         </div>
         <div className={q.err}>{errors.area}</div>
       </div>
 
       <div className={q.row}>
         <div className={f("floor")}>
-          <label htmlFor="sq-floor">Floor</label>
+          <label htmlFor="sq-floor">{t("Floor")}</label>
           <div className={q.in}>
             <Building2 aria-hidden="true" />
             <select id="sq-floor" name="floor" defaultValue="">
               <option value="" disabled>
-                Select floor
+                {t("Select floor")}
               </option>
               {FLOORS.map((c) => (
-                <option key={c}>{c}</option>
+                <option key={c} value={c}>{t(c)}</option>
               ))}
             </select>
             <ChevronDown className={q.chev} aria-hidden="true" />
@@ -308,15 +357,15 @@ export default function StorageQuoteForm({ anchorId = "quote", defaultEmirate = 
           <div className={q.err}>{errors.floor}</div>
         </div>
         <div className={f("lift")}>
-          <label htmlFor="sq-lift">Lift available?</label>
+          <label htmlFor="sq-lift">{t("Lift available?")}</label>
           <div className={q.in}>
             <ArrowUpDown aria-hidden="true" />
             <select id="sq-lift" name="lift" defaultValue="">
               <option value="" disabled>
-                Select
+                {t("Select")}
               </option>
-              <option>Yes</option>
-              <option>No</option>
+              <option value="Yes">{t("Yes")}</option>
+              <option value="No">{t("No")}</option>
             </select>
             <ChevronDown className={q.chev} aria-hidden="true" />
           </div>
@@ -328,20 +377,20 @@ export default function StorageQuoteForm({ anchorId = "quote", defaultEmirate = 
 
       <button className={`${s.btn} ${s.btnAccent} ${q.submit}`} type="submit" disabled={status === "sending"}>
         {status === "sending" ? (
-          "Sending…"
+          t("Sending…")
         ) : (
           <>
-            <Phone size={18} aria-hidden="true" /> Get my free quote <ArrowRight size={18} aria-hidden="true" />
+            <Phone size={18} aria-hidden="true" /> {t("Get my free quote")} <ArrowRight size={18} aria-hidden="true" />
           </>
         )}
       </button>
       <p className={q.privacy}>
-        <ShieldCheck aria-hidden="true" /> 100% privacy. We never spam.
+        <ShieldCheck aria-hidden="true" /> {t("100% privacy. We never spam.")}
       </p>
 
       {status === "error" && (
         <p className={q.formErr} role="alert">
-          We couldn&apos;t send that just now. Please call <a href={env.PHONE_LINK}>050-577-3388</a> or WhatsApp us.
+          {t("We couldn't send that just now. Please call")} <a href={env.PHONE_LINK}>050-577-3388</a> {t("or WhatsApp us.")}
         </p>
       )}
     </form>,
