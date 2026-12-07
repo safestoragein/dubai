@@ -1,6 +1,7 @@
 "use client"
 
 import { useEffect } from "react"
+import { refCode, withRef } from "@/lib/wa-ref"
 
 // Records every tap on a phone (tel:) or WhatsApp (wa.me / api.whatsapp.com) link, with the ad / campaign / source
 // the visitor arrived from, so a call or WhatsApp chat can be tied to its ad later. Same recorder the India site
@@ -51,7 +52,7 @@ function classify(href: string): { t: "call" | "wa"; h: string } | null {
   return null
 }
 
-function send(kind: { t: "call" | "wa"; h: string }) {
+function send(kind: { t: "call" | "wa"; h: string }, el: HTMLAnchorElement) {
   try {
     const ad = readAd()
     const ft = readFirstTouch()
@@ -60,7 +61,24 @@ function send(kind: { t: "call" | "wa"; h: string }) {
     try {
       if (document.referrer) refHost = new URL(document.referrer).host
     } catch {}
+    // Put the reference code into the message before the browser follows the link.
+    let rf = ""
+    if (kind.t === "wa") {
+      const code = refCode({
+        gclid: ad.gclid || "",
+        campaign: ad.ads_cid || ad.gad_campaignid || "",
+        utmSource: ad.utm_source || s(ft.s),
+        utmMedium: ad.utm_medium || s(ft.m),
+        referrer: s(ft.r, 300),
+      })
+      const next = withRef(el.getAttribute("href") || "", code)
+      if (next) {
+        el.setAttribute("href", next)
+        rf = code
+      }
+    }
     const body = {
+      rf,
       t: kind.t,
       h: kind.h,
       p: window.location.pathname,
@@ -101,10 +119,11 @@ function send(kind: { t: "call" | "wa"; h: string }) {
 export default function TapTracker() {
   useEffect(() => {
     const onClick = (e: MouseEvent) => {
-      const el = (e.target as Element | null)?.closest?.("a[href]") as HTMLAnchorElement | null
+      // composedPath, not e.target: the chat widget lives in a shadow root, where the target is only its host.
+      const el = e.composedPath().find((n): n is HTMLAnchorElement => n instanceof HTMLAnchorElement && n.hasAttribute("href"))
       if (!el) return
       const kind = classify(el.getAttribute("href") || "")
-      if (kind) send(kind)
+      if (kind) send(kind, el)
     }
     document.addEventListener("click", onClick, true)
     return () => document.removeEventListener("click", onClick, true)
