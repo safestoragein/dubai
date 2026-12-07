@@ -173,6 +173,12 @@ const stepsRu = [
   { title: "Надёжное хранение", body: "Чистый склад с климат-контролем и видеонаблюдением, учёт каждой вещи.", short: "Климат-контроль и камеры." },
   { title: "Возврат по запросу", body: "Попросите одну коробку или всё сразу — доставим к двери, когда будете готовы.", short: "Одна коробка или всё, в любое время." },
 ]
+const stepsAr = [
+  { title: "احجز أونلاين", body: "أخبرنا بما تريد تخزينه واختر موعد الاستلام. يستغرق أقل من دقيقتين.", short: "ماذا تخزّن ومتى نستلم." },
+  { title: "استلام من الباب", body: "يصل فريقنا إلى أي مكان في دبي، فيغلّف ما يحتاج ويحمّل كل شيء.", short: "نغلّف ونستلم من بابك." },
+  { title: "تخزين آمن", body: "مستودع نظيف بتحكم في المناخ ومراقبة بالكاميرات، مع تسجيل كل قطعة.", short: "تحكم بالمناخ وكاميرات." },
+  { title: "الإرجاع عند الطلب", body: "اطلب كرتوناً واحداً أو كل شيء، ونوصله إلى بابك متى شئت.", short: "قطعة واحدة أو الكل، في أي وقت." },
+]
 const stepClass = [j.jstep1, j.jstep2, j.jstep3, j.jstep4]
 
 const VAN_SHELL = "M-42 -4v-30c0-3 2-5 5-5h40l12 10 12 4c3 1 4 3 4 6v15c0 3-2 5-5 5h-63c-3 0-5-2-5-5z"
@@ -287,7 +293,7 @@ export function LandingSteps({
   uae = false,
   lang = "en",
 }: {
-  lang?: "en" | "ru"
+  lang?: "en" | "ru" | "ar"
   /** Common (UAE-wide) pages pass this to swap the Dubai wording. */
   uae?: boolean
   /** Where the closing button goes. Landing pages with their own form pass "#quote". */
@@ -296,23 +302,28 @@ export function LandingSteps({
   showMore?: boolean
 } = {}) {
   const ru = lang === "ru"
-  const list = ru ? steps.map((st, i) => ({ icon: st.icon, bodyUae: undefined, ...stepsRu[i] })) : steps
+  const ar = lang === "ar"
+  const local = ar ? stepsAr : ru ? stepsRu : null
+  const list = local ? steps.map((st, i) => ({ icon: st.icon, bodyUae: undefined, ...local[i] })) : steps
   return (
     <section className={`${s.section} ${s.wrap}`} id="how-it-works" style={{ paddingTop: 24 }}>
       <div className={s.howHead}>
         <div>
-          <span className={s.howEyebrow}>{ru ? "Как это работает" : "How it works"}</span>
+          <span className={s.howEyebrow}>{ar ? "كيف تعمل الخدمة" : ru ? "Как это работает" : "How it works"}</span>
           <h2>
-            {ru ? <>Хранение <em>без лишних хлопот.</em></> : <>Storage made <em>completely effortless.</em></>}
+            {ar ? <>نقل وتخزين <em>بدون أي عناء.</em></> : ru ? <>Хранение <em>без лишних хлопот.</em></> : <>Storage made <em>completely effortless.</em></>}
           </h2>
         </div>
         <p>
-          {ru
+          {ar
+            ? "من الاستلام إلى التخزين والإرجاع: السيارة والتحميل والأوراق علينا."
+            : ru
             ? "От вывоза до хранения и возврата: машину, погрузку и бумаги берём на себя."
             : "From doorstep pickup to secure storage and return, we handle the truck, the lifting and the paperwork."}
         </p>
       </div>
 
+      {((player) => (ar ? <div data-ar-journey dir="ltr">{player}</div> : player))(
       <JourneyPlayer>
         <JourneyScene />
         <div className={j.trackWrap}>
@@ -344,7 +355,7 @@ export function LandingSteps({
               <circle className={j.jyHub} cx="33" cy="22" r="1.2" />
             </svg>
           </span>
-          <ol className={j.track} aria-label={ru ? "Четыре шага" : "The four steps"}>
+          <ol className={j.track} aria-label={ar ? "الخطوات الأربع" : ru ? "Четыре шага" : "The four steps"}>
             {list.map((step, i) => (
               <li className={`${j.jstep} ${stepClass[i]}`} key={step.title}>
                 <span className={j.jstepDot} aria-hidden="true">
@@ -361,11 +372,12 @@ export function LandingSteps({
           </ol>
         </div>
       </JourneyPlayer>
+      )}
 
       <div className={s.howCta}>
-        <span>{ru ? "Готовы начать?" : "Ready to get started?"}</span>
+        <span>{ar ? "جاهز للبدء؟" : ru ? "Готовы начать?" : "Ready to get started?"}</span>
         <Link className={`${s.btn} ${s.btnAccent}`} href={ctaHref}>
-          {ru ? "Бесплатный расчёт →" : "Get a Free Quote →"}
+          {ar ? "احصل على عرض سعر ←" : ru ? "Бесплатный расчёт →" : "Get a Free Quote →"}
         </Link>
         {showMore ? (
           <Link className={s.howMore} href="/how-it-works">

@@ -73,6 +73,53 @@ const RU: Record<string, string> = {
   "Above 10": "Выше 10"
 }
 
+const AR: Record<string, string> = {
+  "Please enter your name": "يرجى إدخال الاسم",
+  "Enter a valid UAE mobile": "أدخل رقم إماراتي صحيح",
+  "Enter a valid e-mail": "أدخل بريداً صحيحاً",
+  "Select your emirate": "اختر الإمارة",
+  "Please enter your pickup area": "أدخل منطقة الاستلام",
+  "Please select your address from the suggestions": "اختر العنوان من الاقتراحات",
+  "Select the floor": "اختر الطابق",
+  "Please choose": "يرجى الاختيار",
+  "Please check this field": "يرجى مراجعة هذا الحقل",
+  "Pickup & Delivery · Across the UAE": "استلام وتوصيل · في كل الإمارات",
+  "Thank you!": "شكراً لك!",
+  "Our team will call you shortly with your storage quote.": "سيتصل بك فريقنا قريباً بعرض سعر التخزين.",
+  "Chat on WhatsApp →": "راسلنا على واتساب ←",
+  "Get your storage quote": "احصل على سعر التخزين",
+  "We will call you back shortly.": "سنعاود الاتصال بك قريباً.",
+  "Your name": "الاسم",
+  "Enter your name": "أدخل اسمك",
+  "Mobile number": "رقم الجوال",
+  "Email": "البريد الإلكتروني",
+  "Emirate": "الإمارة",
+  "Pickup area": "منطقة الاستلام",
+  "Area or building, e.g. Dubai Marina": "المنطقة أو المبنى، مثل دبي مارينا",
+  "Floor": "الطابق",
+  "Select floor": "اختر الطابق",
+  "Lift available?": "هل يوجد مصعد؟",
+  "Select": "اختر",
+  "Yes": "نعم",
+  "No": "لا",
+  "Sending…": "جارٍ الإرسال…",
+  "Get my free quote": "احصل على عرض السعر",
+  "100% privacy. We never spam.": "خصوصيتك محفوظة. لا رسائل مزعجة.",
+  "We couldn't send that just now. Please call": "تعذر الإرسال الآن. يرجى الاتصال على",
+  "or WhatsApp us.": "أو مراسلتنا على واتساب.",
+  "Dubai": "دبي",
+  "Abu Dhabi": "أبوظبي",
+  "Sharjah": "الشارقة",
+  "Ajman": "عجمان",
+  "Al Ain": "العين",
+  "Ras Al Khaimah": "رأس الخيمة",
+  "Fujairah": "الفجيرة",
+  "Umm Al Quwain": "أم القيوين",
+  "Ground": "الأرضي",
+  "Basement": "القبو",
+  "Above 10": "أعلى من 10"
+}
+
 type Field = "name" | "mobile" | "email" | "emirate" | "area" | "floor" | "lift"
 type Errors = Partial<Record<Field, string>>
 
@@ -94,9 +141,9 @@ function withPageSource(a: Record<string, string>): Record<string, string> {
   return { ...a, ads_landing_page: `${landing} | from: ${ref}`.slice(0, 255) }
 }
 
-export default function StorageQuoteForm({ anchorId = "quote", defaultEmirate = "", lang = "en" }: { anchorId?: string; defaultEmirate?: string; lang?: "en" | "ru" } = {}) {
+export default function StorageQuoteForm({ anchorId = "quote", defaultEmirate = "", lang = "en" }: { anchorId?: string; defaultEmirate?: string; lang?: "en" | "ru" | "ar" } = {}) {
   // Only the visible text is translated: option values stay English because the API validates them.
-  const t = (en: string) => (lang === "ru" ? RU[en] ?? en : en)
+  const t = (en: string) => (lang === "ru" ? RU[en] ?? en : lang === "ar" ? AR[en] ?? en : en)
   // Emirates come from ss_city (country AE) so the list follows what the business has switched on;
   // the static list only shows until that answers (or if it fails).
   const [emirates, setEmirates] = useState<string[]>(EMIRATES)
@@ -289,7 +336,7 @@ export default function StorageQuoteForm({ anchorId = "quote", defaultEmirate = 
           <label htmlFor="sq-mobile">{t("Mobile number")}</label>
           <div className={q.in}>
             <Phone aria-hidden="true" />
-            <span className={q.cc}>+971</span>
+            <span className={q.cc} dir="ltr">+971</span>
             <input
               id="sq-mobile"
               name="mobile"
@@ -380,7 +427,7 @@ export default function StorageQuoteForm({ anchorId = "quote", defaultEmirate = 
           t("Sending…")
         ) : (
           <>
-            <Phone size={18} aria-hidden="true" /> {t("Get my free quote")} <ArrowRight size={18} aria-hidden="true" />
+            <Phone size={18} aria-hidden="true" /> {t("Get my free quote")} <ArrowRight size={18} aria-hidden="true" style={lang === "ar" ? { transform: "scaleX(-1)" } : undefined} />
           </>
         )}
       </button>

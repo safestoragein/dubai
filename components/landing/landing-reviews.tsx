@@ -61,7 +61,7 @@ export function LandingReviews({
   reviewCount = "11,000+",
   lang = "en",
 }: {
-  lang?: "en" | "ru"
+  lang?: "en" | "ru" | "ar"
   /** override the section's top padding where the band above already ends in white space */
   padTop?: number
   /** Google review count quoted in the intro line. Default matches every other page. */
@@ -69,6 +69,7 @@ export function LandingReviews({
 } = {}) {
   const track = useRef<HTMLDivElement>(null)
   const ru = lang === "ru"
+  const ar = lang === "ar"
 
   // 320px card + 16px gap — one card per click, matching the comp.
   const scroll = (dir: number) => track.current?.scrollBy({ left: dir * 336, behavior: "smooth" })
@@ -81,20 +82,22 @@ export function LandingReviews({
     >
       <div className={s.howHead}>
         <div>
-          <span className={s.howEyebrow}>{ru ? "Отзывы" : "Testimonials"}</span>
+          <span className={s.howEyebrow}>{ar ? "آراء العملاء" : ru ? "Отзывы" : "Testimonials"}</span>
           <h2>
-            {ru ? <>Что говорят <em>клиенты.</em></> : <>What our <em>clients say.</em></>}
+            {ar ? <>ماذا يقول <em>عملاؤنا.</em></> : ru ? <>Что говорят <em>клиенты.</em></> : <>What our <em>clients say.</em></>}
           </h2>
         </div>
         <p>
-          {ru
+          {ar
+            ? `تجارب من أكثر من 100,000 عميل لسيف ستوريج حول العالم (بالإنجليزية): تقييم 4.9/5 من \u2066${reviewCount}\u2069 تقييم على Google.`
+            : ru
             ? `Отзывы из более чем 100,000 клиентов SafeStorage по всему миру (на английском): оценка 4.9/5 по ${reviewCount} отзывам в Google.`
             : `Real experiences from the 100,000+ customers SafeStorage serves worldwide — rated 4.9/5 across ${reviewCount} Google reviews.`}
         </p>
       </div>
 
       <div className={s.revWrap}>
-        <button className={`${s.revArrow} ${s.revPrev}`} aria-label={ru ? "Предыдущие отзывы" : "Previous reviews"} onClick={() => scroll(-1)} type="button">
+        <button className={`${s.revArrow} ${s.revPrev}`} aria-label={ar ? "السابق" : ru ? "Предыдущие отзывы" : "Previous reviews"} onClick={() => scroll(-1)} type="button">
           ‹
         </button>
 
@@ -117,14 +120,14 @@ export function LandingReviews({
           ))}
         </div>
 
-        <button className={`${s.revArrow} ${s.revNext}`} aria-label={ru ? "Следующие отзывы" : "Next reviews"} onClick={() => scroll(1)} type="button">
+        <button className={`${s.revArrow} ${s.revNext}`} aria-label={ar ? "التالي" : ru ? "Следующие отзывы" : "Next reviews"} onClick={() => scroll(1)} type="button">
           ›
         </button>
       </div>
 
       <div style={{ textAlign: "center", marginTop: 28 }}>
         <Link className={`${s.btn} ${s.btnAccent}`} href="/get-quote">
-          {ru ? "Присоединяйтесь к 100,000+ клиентов →" : "Join 100,000+ Happy Customers →"}
+          {ar ? "انضم إلى أكثر من 100,000 عميل ←" : ru ? "Присоединяйтесь к 100,000+ клиентов →" : "Join 100,000+ Happy Customers →"}
         </Link>
       </div>
     </section>
