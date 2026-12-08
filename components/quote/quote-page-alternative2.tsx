@@ -1082,6 +1082,9 @@ export default function QuotePage() {
           pickupLng: q.pickupLng ?? prev.pickupLng,
         }))
 
+        // A warehouse-arrival quote opens on Self Drop.
+        if (q.deliveryMode === 'self_drop') setDeliveryMode('self_drop')
+
         setResumedQuote({
           name: (q.fullName || '').split(/\s+/)[0] || '',
           booked: Boolean(q.alreadyBooked),

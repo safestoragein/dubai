@@ -23,6 +23,8 @@ export interface QuotationEmailData {
   pickupAddress?: string | null
   /** Out-of-area: no tier price applies, so transport is quoted by hand. */
   transportCustomQuote?: boolean
+  /** Warehouse arrival: the customer brings the goods, so no pickup is quoted. */
+  dropOff?: boolean
   bookingUrl: string
   supportPhone: string
   supportEmail: string
@@ -80,7 +82,11 @@ export function renderQuotationEmail(d: QuotationEmailData): string {
     })
     .join("")
 
-  const transportCard = d.transportCustomQuote
+  const transportCard = d.dropOff
+    ? `<div style="padding-top:10px;"><span style="font-size:20px;color:#ffffff;font-weight:800;line-height:1.25;">You drop off</span></div>
+       <div style="padding-top:4px;font-size:13px;color:${ORANGE_TINT};">no pickup charge</div>
+       <div style="font-size:12px;line-height:1.5;color:${ORANGE_TINT};border-top:1px solid ${ORANGE_LINE};margin-top:12px;padding-top:12px;">Bring your items to our warehouse. An AED ${money(d.selfDropTokenAed)} booking token comes off your storage bill.</div>`
+    : d.transportCustomQuote
     ? `<div style="padding-top:10px;"><span style="font-size:20px;color:#ffffff;font-weight:800;line-height:1.25;">Custom quote</span></div>
        <div style="padding-top:4px;font-size:13px;color:${ORANGE_TINT};">our team will confirm</div>
        <div style="font-size:12px;line-height:1.5;color:${ORANGE_TINT};border-top:1px solid ${ORANGE_LINE};margin-top:12px;padding-top:12px;">Your address is outside our standard pickup area, so we'll price the collection and get in touch.</div>`
@@ -119,7 +125,7 @@ export function renderQuotationEmail(d: QuotationEmailData): string {
 </head>
 <body style="margin:0;padding:0;background:${PAGE};">
 <div style="display:none;max-height:0;overflow:hidden;opacity:0;font-size:1px;line-height:1px;color:${PAGE};">
-  Your storage quotation is ready — AED ${money(d.monthlyStorageAed)}/month${d.transportCustomQuote ? "" : ` + AED ${money(d.transportAed)} pickup`}.
+  Your storage quotation is ready — AED ${money(d.monthlyStorageAed)}/month${d.dropOff ? " (warehouse drop-off)" : d.transportCustomQuote ? "" : ` + AED ${money(d.transportAed)} pickup`}.
 </div>
 
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:${PAGE};">
@@ -158,7 +164,7 @@ export function renderQuotationEmail(d: QuotationEmailData): string {
       </td>
       <td class="stack" width="50%" valign="top" style="padding-left:8px;">
         <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:${ORANGE};border-radius:12px;font-family:${F};"><tr><td style="padding:22px 22px 20px;">
-          <div style="font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:${ORANGE_DARK};font-weight:700;">Door-to-door pickup</div>
+          <div style="font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:${ORANGE_DARK};font-weight:700;">${d.dropOff ? "Warehouse arrival" : "Door-to-door pickup"}</div>
           ${transportCard}
         </td></tr></table>
       </td>
@@ -166,18 +172,18 @@ export function renderQuotationEmail(d: QuotationEmailData): string {
   </td></tr>
 
   <tr><td class="px" style="padding:14px 40px 0;font-family:${F};">
-    <div style="font-size:13px;color:${GREY};line-height:1.5;">Prefer to drop off yourself? Bring your items to our warehouse for a <strong style="color:${NAVY};">AED ${money(d.selfDropTokenAed)}</strong> token that comes off your storage bill.</div>
+    <div style="font-size:13px;color:${GREY};line-height:1.5;">${d.dropOff ? "Prefer us to collect instead? Choose SafeStorage Transport when you book." : `Prefer to drop off yourself? Bring your items to our warehouse for a <strong style="color:${NAVY};">AED ${money(d.selfDropTokenAed)}</strong> token that comes off your storage bill.`}</div>
   </td></tr>
 
   <tr><td class="px" style="padding:24px 40px 6px;" align="center">
     <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td align="center" bgcolor="${ORANGE}" class="btn" style="border-radius:10px;background:${ORANGE};">
-        <a href="${d.bookingUrl}" class="btn" style="display:block;padding:16px 24px;font-family:${F};font-size:16px;font-weight:700;color:#ffffff;text-decoration:none;border-radius:10px;">Choose a pickup date</a>
+        <a href="${d.bookingUrl}" class="btn" style="display:block;padding:16px 24px;font-family:${F};font-size:16px;font-weight:700;color:#ffffff;text-decoration:none;border-radius:10px;">${d.dropOff ? "Choose a drop-off date" : "Choose a pickup date"}</a>
       </td>
     </tr></table>
   </td></tr>
   <tr><td class="px" style="padding:10px 40px 0;font-family:${F};" align="center">
-    <div style="font-size:12px;color:${FAINT};">Your slot is confirmed once transport is paid.</div>
+    <div style="font-size:12px;color:${FAINT};">${d.dropOff ? "Your slot is confirmed once the booking token is paid." : "Your slot is confirmed once transport is paid."}</div>
   </td></tr>
 
   <tr><td class="px" style="padding:28px 40px 4px;font-family:${F};">${label("What you&rsquo;re storing")}</td></tr>
@@ -193,7 +199,7 @@ export function renderQuotationEmail(d: QuotationEmailData): string {
           ${detailRow("Quote reference", "SS-" + String(d.quotationId))}
           ${detailRow("Estimated space", `${d.totalSqft} sq ft \u00b7 ${d.totalPallets} pallet${d.totalPallets === 1 ? "" : "s"}`)}
           ${detailRow("Storage type", "Shared warehouse")}
-          ${d.pickupAddress ? detailRow("Pickup address", d.pickupAddress) : ""}
+          ${d.dropOff ? detailRow("Transport", "Warehouse arrival (own transport)") : d.pickupAddress ? detailRow("Pickup address", d.pickupAddress) : ""}
         </table>
       </td></tr>
     </table>
@@ -203,13 +209,13 @@ export function renderQuotationEmail(d: QuotationEmailData): string {
   <tr><td class="px" style="padding:10px 40px 0;font-family:${F};">
     <div style="font-size:13px;line-height:1.7;color:${BODY};">
       1. Our relationship manager calls to explain the process after booking.<br>
-      2. On pickup day, our transport team packs everything listed in the quotation.<br>
-      3. Inventory is prepared from the actual packed items and moved to the warehouse safely.<br>
+      2. ${d.dropOff ? "On your drop-off day, bring everything listed in the quotation to our warehouse." : "On pickup day, our transport team packs everything listed in the quotation."}<br>
+      3. ${d.dropOff ? "Inventory is prepared from the items we receive." : "Inventory is prepared from the actual packed items and moved to the warehouse safely."}<br>
       4. Our warehouse manager acknowledges receipt; any damages are notified.<br>
       5. Your dashboard is updated with inventory, stacking images and final charges.<br>
       6. You receive a welcome note with complete details.<br>
       7. If you arrange your own transport, handing-over charges apply based on volume and item list.<br>
-      8. KYC is mandatory and must be uploaded at the time of pickup.
+      8. KYC is mandatory and must be uploaded at the time of ${d.dropOff ? "drop-off" : "pickup"}.
     </div>
   </td></tr>
 
@@ -238,9 +244,9 @@ export function renderQuotationEmail(d: QuotationEmailData): string {
   <tr><td class="px" style="padding:24px 40px 4px;font-family:${F};">${label("Payment terms")}</td></tr>
   <tr><td class="px" style="padding:10px 40px 0;font-family:${F};">
     <div style="font-size:13px;line-height:1.7;color:${BODY};">
-      1. <strong style="color:${NAVY};">Cost adjustment:</strong> any increase or decrease in the number of items affects both storage and transport charges.<br>
-      2. <strong style="color:${NAVY};">Transport:</strong> the full transport charge is paid online at booking, which confirms your pickup slot.<br>
-      3. <strong style="color:${NAVY};">Storage:</strong> billed monthly and settled separately, starting from the pickup date.<br>
+      1. <strong style="color:${NAVY};">Cost adjustment:</strong> any increase or decrease in the number of items affects ${d.dropOff ? "storage charges" : "both storage and transport charges"}.<br>
+      2. <strong style="color:${NAVY};">${d.dropOff ? "Booking token" : "Transport"}:</strong> ${d.dropOff ? `AED ${money(d.selfDropTokenAed)} is paid online at booking to confirm your drop-off slot, and comes off your storage bill.` : "the full transport charge is paid online at booking, which confirms your pickup slot."}<br>
+      3. <strong style="color:${NAVY};">Storage:</strong> billed monthly and settled separately, starting from the ${d.dropOff ? "drop-off" : "pickup"} date.<br>
       4. <strong style="color:${NAVY};">Cost verification:</strong> you can regenerate the quotation through our portal to verify updated costs at any time.
     </div>
   </td></tr>
@@ -250,12 +256,12 @@ export function renderQuotationEmail(d: QuotationEmailData): string {
     <div style="font-size:12px;line-height:1.7;color:${GREY};">
       1. This quotation is based on the items mentioned; the price may change based on the actual number and volume of items received.<br>
       2. We do not store liquids, packed or any food items, edibles, ornaments, cosmetics, medicines or flammable items. Empty LPG cylinders are allowed; any gas will be diffused before storage.<br>
-      3. Transport charges cover pickup from your location to the SafeStorage warehouse only. Delivery charges are estimated at retrieval based on location, floor and lift availability.<br>
+      3. ${d.dropOff ? "You arrange transport to the SafeStorage warehouse." : "Transport charges cover pickup from your location to the SafeStorage warehouse only."} Delivery charges are estimated at retrieval based on location, floor and lift availability.<br>
       4. A valid VAT / TRN number must be provided in advance before a tax invoice is generated.<br>
-      5. Zero cancellation fees before 48 hours of pickup.<br>
-      6. Lift-to-loading area distance cannot exceed 100 metres; beyond that, charges apply based on storage charges.<br>
+      5. Zero cancellation fees before 48 hours of ${d.dropOff ? "drop-off" : "pickup"}.<br>
+      6. ${d.dropOff ? "Please unload at the warehouse loading area." : "Lift-to-loading area distance cannot exceed 100 metres; beyond that, charges apply based on storage charges."}<br>
       7. If payment is not made within 7 days of billing, late charges apply on the unpaid amount.<br>
-      8. Please disconnect the water connection for washing machines and purifiers to avoid leakage, and keep them ready for pickup.<br>
+      8. Please disconnect the water connection for washing machines and purifiers to avoid leakage, and keep them ready ${d.dropOff ? "before you bring them in" : "for pickup"}.<br>
       9. This quotation is valid for 7 days only.<br>
       10. For day-wise or weekly storage in the first month, a minimum of one full month&rsquo;s storage charge is mandatory.<br>
       11. If you opt for self-transport at retrieval, mandatory handing-over charges apply based on the volume of goods.<br>
@@ -304,7 +310,10 @@ export function renderQuotationEmail(d: QuotationEmailData): string {
  */
 export function renderQuotationText(d: QuotationEmailData): string {
   const items = d.items.map((i) => `  - ${i.name} x${i.quantity}`).join("\n")
-  const transport = d.transportCustomQuote
+  const transport = d.dropOff
+    ? `WAREHOUSE ARRIVAL: you bring your items to our warehouse. No pickup charge.
+An AED ${money(d.selfDropTokenAed)} booking token comes off your storage bill.`
+    : d.transportCustomQuote
     ? "DOOR-TO-DOOR PICKUP: our team will price this and get in touch (your address is outside our standard pickup area)."
     : `DOOR-TO-DOOR PICKUP: AED ${money(d.transportAed)} one-time
 We collect, load and transport everything to our warehouse. Includes labour and packing.`
@@ -319,14 +328,12 @@ Estimated ${d.totalSqft} sq ft at AED 12 / sq ft. Billed monthly, cancel anytime
 
 ${transport}
 
-Prefer to drop off yourself? Bring your items to our warehouse for an AED ${money(
-    d.selfDropTokenAed
-  )} token
-that comes off your storage bill.
+${d.dropOff ? "Prefer us to collect instead? Choose SafeStorage Transport when you book." : `Prefer to drop off yourself? Bring your items to our warehouse for an AED ${money(d.selfDropTokenAed)} token
+that comes off your storage bill.`}
 
-CHOOSE A PICKUP DATE
+${d.dropOff ? "CHOOSE A DROP-OFF DATE" : "CHOOSE A PICKUP DATE"}
 ${d.bookingUrl}
-Your slot is confirmed once transport is paid.
+Your slot is confirmed once ${d.dropOff ? "the booking token" : "transport"} is paid.
 
 WHAT YOU'RE STORING
 ${items}
@@ -336,17 +343,17 @@ QUOTE DETAILS
   Estimated space: ${d.totalSqft} sq ft, ${d.totalPallets} pallet${
     d.totalPallets === 1 ? "" : "s"
   }
-  Storage type   : Shared warehouse${d.pickupAddress ? `\n  Pickup address : ${d.pickupAddress}` : ""}
+  Storage type   : Shared warehouse${d.dropOff ? "\n  Transport      : Warehouse arrival (own transport)" : d.pickupAddress ? `\n  Pickup address : ${d.pickupAddress}` : ""}
 
 HOW IT WORKS
   1. Our relationship manager calls to explain the process after booking.
-  2. On pickup day, our transport team packs everything listed in the quotation.
-  3. Inventory is prepared from the actual packed items and moved to the warehouse safely.
+  2. ${d.dropOff ? "On your drop-off day, bring everything listed in the quotation to our warehouse." : "On pickup day, our transport team packs everything listed in the quotation."}
+  3. ${d.dropOff ? "Inventory is prepared from the items we receive." : "Inventory is prepared from the actual packed items and moved to the warehouse safely."}
   4. Our warehouse manager acknowledges receipt; any damages are notified.
   5. Your dashboard is updated with inventory, stacking images and final charges.
   6. You receive a welcome note with complete details.
   7. If you arrange your own transport, handing-over charges apply based on volume and item list.
-  8. KYC is mandatory and must be uploaded at the time of pickup.
+  8. KYC is mandatory and must be uploaded at the time of ${d.dropOff ? "drop-off" : "pickup"}.
 
 STATE-OF-THE-ART FACILITIES
   - TV and laptops stored in dedicated racking systems
@@ -363,9 +370,9 @@ and crockery items — and any work requiring a special technician (electrician,
 carpenter) — must be handled by the customer.
 
 PAYMENT TERMS
-  1. Any change in the number of items affects both storage and transport charges.
-  2. The full transport charge is paid online at booking, which confirms your pickup slot.
-  3. Storage is billed monthly and settled separately, starting from the pickup date.
+  1. Any change in the number of items affects ${d.dropOff ? "storage charges" : "both storage and transport charges"}.
+  2. ${d.dropOff ? "The booking token is paid online at booking, which confirms your drop-off slot." : "The full transport charge is paid online at booking, which confirms your pickup slot."}
+  3. Storage is billed monthly and settled separately, starting from the ${d.dropOff ? "drop-off" : "pickup"} date.
   4. You can regenerate the quotation through our portal to verify updated costs.
 
 TERMS & CONDITIONS
@@ -373,15 +380,14 @@ TERMS & CONDITIONS
      number and volume of items received.
   2. We do not store liquids, packed or any food items, edibles, ornaments, cosmetics, medicines
      or flammable items. Empty LPG cylinders are allowed; any gas will be diffused before storage.
-  3. Transport charges cover pickup from your location to the SafeStorage warehouse only.
+  3. ${d.dropOff ? "You arrange transport to the SafeStorage warehouse." : "Transport charges cover pickup from your location to the SafeStorage warehouse only."}
      Delivery charges are estimated at retrieval based on location, floor and lift availability.
   4. A valid VAT / TRN number must be provided in advance before a tax invoice is generated.
-  5. Zero cancellation fees before 48 hours of pickup.
-  6. Lift-to-loading area distance cannot exceed 100 metres; beyond that, charges apply based on
-     storage charges.
+  5. Zero cancellation fees before 48 hours of ${d.dropOff ? "drop-off" : "pickup"}.
+  6. ${d.dropOff ? "Please unload at the warehouse loading area." : "Lift-to-loading area distance cannot exceed 100 metres; beyond that, charges apply based on storage charges."}
   7. If payment is not made within 7 days of billing, late charges apply on the unpaid amount.
   8. Please disconnect the water connection for washing machines and purifiers to avoid leakage,
-     and keep them ready for pickup.
+     and keep them ready ${d.dropOff ? "before you bring them in" : "for pickup"}.
   9. This quotation is valid for 7 days only.
   10. For day-wise or weekly storage in the first month, a minimum of one full month's storage
       charge is mandatory.

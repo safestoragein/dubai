@@ -256,6 +256,8 @@ export interface ResumableQuote {
   sharedPrice: number | null
   closedPrice: number | null
   transportPrice: number | null
+  /** "self_drop" or "transport"; null on older rows. */
+  deliveryMode: string | null
   distanceKm: number | null
   pickupLat: number | null
   pickupLng: number | null
@@ -370,6 +372,7 @@ export async function getResumableQuote(
       sharedPrice: n(pick("shared_storage_price")),
       closedPrice: n(pick("closed_storage_price")),
       transportPrice: n(pick("transport_price")),
+      deliveryMode: t(pick("delivery_mode")),
       distanceKm: n(pick("pickup_distance_km")),
       pickupLat: n(pick("pickup_lat")),
       pickupLng: n(pick("pickup_lng")),

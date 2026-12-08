@@ -46,6 +46,8 @@ interface Body {
   floor?: string | null
   liftAvailable?: string | null
   bedrooms?: string | null
+  /** 'warehouse_arrival' when the customer drops the goods off themselves. */
+  transportType?: string | null
 }
 
 /** "Aisha Khan" -> "Aisha". A full name in a greeting reads like a form letter. */
@@ -85,7 +87,9 @@ export async function POST(request: Request) {
     body.distanceKm === null || body.distanceKm === undefined
       ? null
       : Number(body.distanceKm)
-  const outOfRange = distanceKm !== null && distanceKm > SERVICE_RADIUS_KM
+  const dropOff = body.transportType === "warehouse_arrival"
+  // Pickup distance is irrelevant when nothing is being collected.
+  const outOfRange = !dropOff && distanceKm !== null && distanceKm > SERVICE_RADIUS_KM
 
   const items = (body.items ?? [])
     .filter((i) => i?.name)
@@ -115,6 +119,7 @@ export async function POST(request: Request) {
     totalPallets: pallets,
     monthlyStorageAed: monthly,
     transportAed: transport.totalAed,
+    dropOff,
     selfDropTokenAed: SELF_DROP_TOKEN_AED,
     pickupAddress: body.pickupAddress ?? null,
     transportCustomQuote: outOfRange,
@@ -154,9 +159,12 @@ export async function POST(request: Request) {
       total_sqft: body.totalSqft ?? null,
       total_pallets: pallets,
       shared_storage_price: monthly,
-      transport_price: transport.totalAed,
-      transport_base_price: transport.baseAed,
-      transport_surcharge: transport.surchargeAed,
+      transport_price: dropOff ? 0 : transport.totalAed,
+      transport_base_price: dropOff ? 0 : transport.baseAed,
+      transport_surcharge: dropOff ? 0 : transport.surchargeAed,
+      // Makes the resume link open on Self Drop.
+      delivery_mode: dropOff ? "self_drop" : null,
+      token_amount: dropOff ? SELF_DROP_TOKEN_AED : null,
       transport_custom_quote: outOfRange,
       pickup_distance_km: distanceKm,
       selected_items: captureItems,
