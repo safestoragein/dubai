@@ -27,13 +27,13 @@ const baseMetadata: Metadata = {
   // string stays inside Google's ~60-character display limit.
   // The spec lists this URL twice; the later entry wins, as it did for
   // /document-storage in ee17df0.
-  title: { absolute: "Personal Storage Dubai | Affordable Household storage Units" },
+  title: { absolute: "Personal Storage Dubai | Furniture & Household – SafeStorage" },
   // Spec wording with two corrections. It reads "starting AED 24/mo", a figure
   // published nowhere else on the site — the only price we publish is
   // our own price (the site no longer publishes pricing) — and "free pickup & delivery", which df0df39 / 166d65a
   // removed sitewide because transport is charged.
   description:
-    "Affordable personal storage in Dubai. Secure storage space with door-to-door pickup & delivery — pay only for the space you use.",
+    "Personal storage in Dubai for furniture, boxes and household items. We collect from your door and bring items back when you need them. Free quote.",
   keywords:
     "Personal storage Dubai, Household storage, Home storage Dubai, Furniture storage, Self storage Dubai, Decluttering storage, Student storage Dubai, Seasonal storage, Short term storage, Long term storage, Luggage storage Dubai, Apartment storage, Storage with pickup, SafeStorage personal",
   openGraph: {
@@ -241,7 +241,7 @@ export default async function PersonalStoragePage() {
             <span><CheckCircle2 aria-hidden="true" /> No setup fees</span>
             <span><CheckCircle2 aria-hidden="true" /> Door-to-door service</span>
             <span><CheckCircle2 aria-hidden="true" /> 24/7 security monitoring</span>
-            <span><CheckCircle2 aria-hidden="true" /> Climate controlled as standard</span>
+            <span><CheckCircle2 aria-hidden="true" /> Month to month, no long lock-in</span>
           </div>
 
           <h3 className={s.miniHead}>What Dubai residents typically store</h3>
@@ -269,6 +269,90 @@ export default async function PersonalStoragePage() {
           </div>
         </section>
 
+        {/* BRIEF 2026-12-17: what to store, situations, process, cost factors, links */}
+        <section className={`${s.section} ${s.wrap}`} id="what-to-store" style={{ paddingTop: 0 }}>
+          <div className={s.howHead}>
+            <div>
+              <span className={s.howEyebrow}>Personal storage Dubai</span>
+              <h2>
+                Furniture, boxes and <em>everyday belongings.</em>
+              </h2>
+            </div>
+            <p>
+              Running out of space at home, moving apartment or leaving Dubai for a while? We collect from your home,
+              store your belongings and deliver them back when you need them, so you do not arrange transport yourself.
+            </p>
+          </div>
+          <div className={s.miniGrid}>
+            {[
+              { t: "Furniture storage", b: "Sofas, beds, wardrobes, tables and cabinets kept safe through a move or renovation.", href: "/personal-storage-dubai/furniture-storage" },
+              { t: "Household items", b: "Kitchen items, decor, clothes and suitcases, kept organised in storage." },
+              { t: "Box storage", b: "Packed boxes of books, clothing, seasonal items and personal belongings." },
+              { t: "Appliances", b: "Suitable household appliances. Ask us about preparation before collection." },
+              { t: "Seasonal items", b: "Sports equipment and things you do not need all year." },
+            ].map(({ t: title, b, href }) =>
+              href ? (
+                <Link className={`${s.miniCard} ${s.miniLink}`} href={href} key={title}>
+                  <div><b>{title}</b><small>{b}</small></div>
+                  <span className={s.miniArrow} aria-hidden="true">→</span>
+                </Link>
+              ) : (
+                <div className={s.miniCard} key={title}>
+                  <div><b>{title}</b><small>{b}</small></div>
+                </div>
+              ),
+            )}
+          </div>
+
+          <h3 className={s.miniHead}>Personal storage for your situation</h3>
+          <div className={s.miniGrid}>
+            {[
+              { t: "During a home renovation", b: "Move furniture and belongings out of the work area until your home is ready." },
+              { t: "Expats travelling abroad", b: "Leaving for a few months or longer? Keep what you plan to keep instead of selling it. See " , l: ["expat storage", "/personal-storage-dubai/expat-storage"] },
+              { t: "Smaller apartments", b: "Free up space by storing extra furniture and things you rarely use." },
+            ].map(({ t: title, b, l }) => (
+              <div className={s.miniCard} key={title}>
+                <div>
+                  <b>{title}</b>
+                  <small>
+                    {b}
+                    {l && <Link href={l[1]} style={{ color: "var(--accent)", fontWeight: 600 }}>{l[0]}</Link>}
+                  </small>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <h3 className={s.miniHead}>How personal storage works</h3>
+          <ol className={s.stepper}>
+            {[
+              "Request a storage quotation.",
+              "Share what you want to store and where we collect.",
+              "Receive a recommended plan and an itemised quote.",
+              "Confirm the collection date and any packing you need.",
+              "We collect and store your belongings.",
+              "Ask for delivery back whenever you need them.",
+            ].map((step, i) => (
+              <li className={s.stepperItem} key={step}>
+                <span className={s.stepperDot}>{i + 1}</span>
+                <span>{step}</span>
+              </li>
+            ))}
+          </ol>
+
+          <h3 className={s.miniHead}>What decides the cost</h3>
+          <p className={s.splitBlurb}>
+            The cost depends on the space your belongings use, how long you store them, and extras such as packing,
+            collection and delivery. Everything is in your itemised quote before you commit. Read{" "}
+            <Link href="/self-storage-dubai/prices" style={{ color: "var(--accent)", fontWeight: 600 }}>what affects storage prices in Dubai</Link>, or see our wider{" "}
+            <Link href="/self-storage-dubai" style={{ color: "var(--accent)", fontWeight: 600 }}>self storage in Dubai</Link> service.
+          </p>
+          <div className={s.howCta}>
+            <span>Get a personal storage quote in Dubai.</span>
+            <Link className={`${s.btn} ${s.btnAccent}`} href="/get-quote">Get Your Free Quote →</Link>
+          </div>
+        </section>
+
         <RentBeforeAfter />
 
         <LandingReviews />
@@ -291,7 +375,7 @@ export default async function PersonalStoragePage() {
 
         <CtaBand
           title="Ready to Free Up Space at Home?"
-          blurb="Join the 100,000+ customers who trust SafeStorage worldwide. Get your personalized quote in just 2 minutes."
+          blurb="Tell us what you want to store and get an itemised quote in a few minutes."
           ctaLabel="Get Your Free Quote"
           whatsAppLabel="WhatsApp Us"
           callLabel="Call Now"

@@ -134,7 +134,7 @@ export const SILO1_PAGES: SiloPageContent[] = [
     crumb: "Storage Space For Rent",
     navLabel: "Storage space for rent",
     navBlurb: "Space by the square foot, without renting a warehouse you half fill.",
-    title: "Storage Space For Rent in Dubai | Pay By The Square Foot",
+    title: "Storage Space for Rent in Dubai | By the Sq Ft – SafeStorage",
     description:
       "Storage space for rent in Dubai, by the square foot. Rent the space your goods occupy rather than a fixed unit, with no lease and no minimum term.",
     keywords:
@@ -190,6 +190,38 @@ export const SILO1_PAGES: SiloPageContent[] = [
           { h: "Adjust whenever", p: "Add or take away and the monthly figure follows. See [monthly billing](/self-storage-dubai/monthly-storage)." },
         ],
       },
+      {
+        kind: "cards",
+        h2: "What kind of space people rent",
+        intro: "The rent works the same way for each. Only the goods change.",
+        items: [
+          { icon: "🏠", h: "Personal and household", p: "Boxes, wardrobes and the contents of a spare room. See [personal storage](/personal-storage-dubai)." },
+          { icon: "🛋️", h: "Furniture", p: "Sofas, beds and tables kept safe between leases or during a renovation. See [furniture storage](/personal-storage-dubai/furniture-storage)." },
+          { icon: "📦", h: "Business stock", p: "Inventory and equipment that no longer fits the office. See [business storage](/business-storage-dubai)." },
+          { icon: "🗂️", h: "Documents and archives", p: "Records you must keep but do not need to see. See [document storage](/business-storage-dubai/document-storage)." },
+        ],
+      },
+      {
+        kind: "cards",
+        h2: "Space for different situations",
+        intro: "Most renters arrive from one of these six.",
+        items: [
+          { icon: "🔑", h: "Apartment relocation", p: "Handover dates rarely line up. Keep everything safe in the gap." },
+          { icon: "🛠️", h: "Home renovation", p: "Clear the rooms being worked on and get them back when the dust settles." },
+          { icon: "🛋️", h: "Furniture you cannot place", p: "Keep the pieces you love but cannot fit in the new home." },
+          { icon: "🎄", h: "Seasonal belongings", p: "Winter clothes, decorations and sports gear, out of the way until needed." },
+          { icon: "🏢", h: "Business inventory", p: "Overflow stock and equipment without taking on a warehouse lease." },
+          { icon: "✈️", h: "Time away", p: "Leaving Dubai for a few months or longer? Keep your things instead of selling them." },
+        ],
+      },
+      {
+        kind: "prose",
+        h2: "Renting storage space or renting a bigger place",
+        paras: [
+          "If you only need room for belongings, paying for extra residential or commercial space is one option and storing them is another. Neither is always cheaper.",
+          "Compare on the real numbers: what the extra room would cost against the space your goods would actually occupy, for the months you need it. [The prices page](/self-storage-dubai/prices) lists what changes a quote, and [the calculator](/self-storage-dubai/storage-calculator) helps you estimate the space.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -211,6 +243,22 @@ export const SILO1_PAGES: SiloPageContent[] = [
       {
         q: "Can I get to my things, and what can't I store?",
         a: "Visits are arranged in advance so your items can be pulled and reached, and we can deliver anything back to your door on a date you choose. Hazardous, flammable and perishable goods cannot be stored — the prohibited items list has the full detail.",
+      },
+      {
+        q: "Can I rent storage space monthly?",
+        a: "Yes. Space is billed monthly on what your goods occupy, and the amount can go up or down as you add or take items back.",
+      },
+      {
+        q: "Does SafeStorage collect from my home?",
+        a: "Yes. A crew collects, wraps and loads at your address, and delivers back when you ask. Transport is quoted before you book.",
+      },
+      {
+        q: "Can I retrieve only some of my belongings?",
+        a: "Yes. Every item is logged in an inventory, so you can ask for one box or one piece of furniture without moving the rest.",
+      },
+      {
+        q: "How do I work out how much space I need?",
+        a: "Send a rough list or a photo, or try the storage calculator. We confirm the space after collection and it is the figure you are billed on.",
       },
     ],
     serviceType: "Storage space rental",
@@ -333,7 +381,7 @@ export const SILO1_PAGES: SiloPageContent[] = [
     crumb: "Storage Room",
     navLabel: "Storage room",
     navBlurb: "The extra room your Dubai flat does not have, without moving house.",
-    title: "Storage Room in Dubai | The Spare Room Your Flat Doesn't Have",
+    title: "Storage Room Dubai | Space for Furniture & Boxes – SafeStorage",
     description:
       "Need a storage room in Dubai? We collect what does not fit, store it indoors, billed only on the space it uses, and bring back whatever you ask for in 24–48 hours.",
     keywords:
@@ -390,6 +438,37 @@ export const SILO1_PAGES: SiloPageContent[] = [
           { h: "Get any of it back", p: "One box or all of it, normally within 24–48 hours. [The monthly figure](/self-storage-dubai/monthly-storage) does not change while it sits there." },
         ],
       },
+      {
+        kind: "cards",
+        h2: "What goes into a storage room's worth of space",
+        intro: "Six kinds of things people clear out of a room.",
+        items: [
+          { icon: "📦", h: "Household boxes", p: "Books, clothes and kitchen items, sealed and stacked." },
+          { icon: "🛋️", h: "Furniture", p: "Beds, sofas, desks and cabinets wrapped for the stay." },
+          { icon: "🧺", h: "Appliances", p: "Suitable household appliances. Ask us about preparation before collection." },
+          { icon: "🎄", h: "Seasonal items", p: "Decorations, winter wear and luggage you use once a year." },
+          { icon: "🚲", h: "Sports equipment", p: "Bicycles, golf bags and gear that crowds the hallway." },
+          { icon: "🏢", h: "Business items", p: "Stock, samples and equipment. See [business storage](/business-storage-dubai)." },
+        ],
+      },
+      {
+        kind: "prose",
+        h2: "How the space is protected",
+        paras: [
+          "Goods are stored indoors in a covered, managed warehouse and racked off the floor. The facility is watched by CCTV, access is limited to authorised people, and every item is barcoded against a signed inventory.",
+          "That is the whole list. If you need a specific protection, such as an insurance position, ask for it in writing before you book. [How access works](/self-storage-dubai/24-hour-access) explains visits.",
+        ],
+      },
+      {
+        kind: "steps",
+        h2: "How to book",
+        items: [
+          { h: "Ask for a quote", p: "Tell us your area and what is in the room." },
+          { h: "Get a size recommendation", p: "We estimate the space from your list or photos. The [size guide](/self-storage-dubai/unit-sizes) shows examples." },
+          { h: "Confirm and choose a date", p: "You see the monthly figure and the transport figure first." },
+          { h: "We collect, you get items back later", p: "Ask for any of it back whenever you need, whole load or one box." },
+        ],
+      },
     ],
     faqs: [
       {
@@ -411,6 +490,18 @@ export const SILO1_PAGES: SiloPageContent[] = [
       {
         q: "Can I store a mattress upright to save space?",
         a: "We would rather not: mattresses stored on edge for months deform along the side they rest on. They go in flat and in a cover, which is why they are still usable when they come back.",
+      },
+      {
+        q: "What items can I not store?",
+        a: "Hazardous, flammable and perishable goods, among others. The [prohibited items list](/self-storage-dubai/prohibited-items) has the full detail.",
+      },
+      {
+        q: "How do I choose the right amount of space?",
+        a: "Start from the size guide or send us a photo of the room. We confirm the space after collection and you are billed on it, so nothing is paid for empty floor.",
+      },
+      {
+        q: "Does SafeStorage collect my things?",
+        a: "Yes, from your home or office, and we deliver back on a date you choose. Transport is quoted before you book.",
       },
     ],
     serviceType: "Household storage",
@@ -491,6 +582,18 @@ export const SILO1_PAGES: SiloPageContent[] = [
           { h: "Ask for it back", p: "Any of it, any time, delivered to the address you choose." },
         ],
       },
+      {
+        kind: "cards",
+        h2: "Storage for every kind of goods",
+        intro: "The same collection, storage and delivery, with advice that fits what you are keeping.",
+        items: [
+          { icon: "🏠", h: "Personal storage", p: "Everyday belongings, travel and extra household space. See [personal storage](/personal-storage-dubai)." },
+          { icon: "🛋️", h: "Furniture storage", p: "Wrapping, racking and return for renovation or relocation. See [furniture storage](/personal-storage-dubai/furniture-storage)." },
+          { icon: "🏢", h: "Business storage", p: "Inventory, office equipment and permitted business goods. See [business storage](/business-storage-dubai)." },
+          { icon: "🗂️", h: "Document storage", p: "Records and archives you keep but rarely open. See [document storage](/business-storage-dubai/document-storage)." },
+          { icon: "📅", h: "Long-term storage", p: "Months or years, packed for the duration. See [long term storage](/self-storage-dubai/long-term)." },
+        ],
+      },
     ],
     faqs: [
       {
@@ -512,6 +615,18 @@ export const SILO1_PAGES: SiloPageContent[] = [
       {
         q: "How quickly can I get things back?",
         a: "Normally within 24 to 48 hours of asking. Each delivery is quoted before it happens.",
+      },
+      {
+        q: "Can I store business inventory or documents?",
+        a: "Yes, permitted business goods and records can be stored. See [business storage](/business-storage-dubai) and [document storage](/business-storage-dubai/document-storage).",
+      },
+      {
+        q: "Can I arrange long-term storage?",
+        a: "Yes. There is no maximum term, and billing stays monthly. [Long term storage](/self-storage-dubai/long-term) explains how long bookings are packed.",
+      },
+      {
+        q: "How do I choose the right service?",
+        a: "Tell us what you are keeping and for how long. We recommend the fit and quote it. Moving or renovating usually means personal or furniture storage, stock means business storage.",
       },
     ],
     serviceType: "Household storage",

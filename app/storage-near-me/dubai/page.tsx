@@ -3,7 +3,7 @@ import NearMeQuotePage, { type NearMeCity } from "@/components/landing/near-me-q
 
 /** Google Ads landing page — "storage near me", Dubai. noindex (organic near-me intent is owned by /self-storage-dubai/local-self-storage). */
 export const metadata: Metadata = {
-  title: { absolute: "Storage Near Me in Dubai | Pickup From Your Door | SafeStorage" },
+  title: { absolute: "Storage Near Me in Dubai | Pickup From Your Door" },
   description: "Looking for storage near you in Dubai? We pick up from your door, store your things safely and deliver them back when you need them. Get a free quote.",
   robots: { index: false, follow: true },
   alternates: { canonical: "https://safestorage.ae/storage-near-me/dubai" },
@@ -21,6 +21,8 @@ const c: NearMeCity = {
     { h: "Secure shared storage", p: "Your items are kept in our CCTV-monitored, access-controlled warehouse in Dubai." },
     { h: "Itemised and barcoded", p: "Every item is logged, so you can ask for one box instead of the whole load." },
     { h: "Month to month", p: "Store for a few weeks or many months with no long-term contract." },
+    { h: "Collection and delivery", p: "Pick a date that suits you and your building. Transport is quoted before you book, and we deliver back to any address you choose." },
+    { h: "Homes and businesses", p: "Furniture during a move or renovation, household boxes, or business stock and documents. We size the space from your list." },
   ],
   areasIntro: "Tell us your area and building when you request your quote — we plan the pickup around its access.",
   areas: [
@@ -46,6 +48,9 @@ const c: NearMeCity = {
     { q: "How does pricing work?", a: "You pay only for the space your items use. Share what you are storing and we send a written, itemised quote after your call. There is no obligation to go ahead." },
     { q: "Can I get a single item back?", a: "Yes. Because everything is itemised and barcoded, you can ask for one box or one piece of furniture and we deliver it to your address on a date you choose." },
     { q: "What happens after I submit the form?", a: "A member of our team calls you, usually within about 15 minutes in business hours, to confirm what you are storing and access at your address. Then we send your quote." },
+    { q: "Can you collect furniture from my apartment?", a: "Yes. A crew wraps, carries and loads your furniture at your address, including from apartments with service lifts. Tell us your building when you request the quote." },
+    { q: "Can I arrange storage near Dubai Marina or Business Bay?", a: "Yes. We collect from Dubai Marina, Business Bay and across Dubai, then store in our warehouse. Add your building in the form and we confirm access and timing." },
+    { q: "How do I arrange a collection?", a: "Send the form or call us. We confirm what you are storing, choose a date that suits you, and the crew arrives with wrapping materials." },
     { q: "Which areas of Dubai do you cover?", a: "We pick up across Dubai. Add your area and building in the form and we confirm access and timing when we call." },
   ],
 }

@@ -20,7 +20,15 @@ export const personalFaqs: { q: string; a: string }[] = [
   },
   {
     q: "Can I book short-term personal storage for a few weeks?",
-    a: "The minimum is one month, billed month to month with no lock-in. Retrieve your items and close the account whenever you are done.",
+    a: "Yes. Storage is billed month to month with no long lock-in, so you can store for a few weeks and ask for everything back when you are done.",
+  },
+  {
+    q: "Can I get back only a few items instead of everything?",
+    a: "Yes. Every item is logged in your inventory, so you can ask for one box or one piece of furniture and we deliver it without moving the rest.",
+  },
+  {
+    q: "Can I store belongings while I travel outside Dubai?",
+    a: "Yes. Many customers store furniture and household items while they are abroad, then ask for delivery when they return or move.",
   },
   {
     q: "How do I get started with personal storage at SafeStorage Dubai?",

@@ -84,11 +84,23 @@ const faqData = [
   },
   {
     q: "Is there a minimum storage period or deposit?",
-    a: "Minimum booking is two weeks and there is no lock-in contract. Storage runs month to month after that.",
+    a: "There is no lock-in contract and no deposit. Storage runs month to month, and your quote confirms the dates that suit your move.",
   },
   {
     q: "Am I billed on estimated space or actual space?",
     a: "Actual. Space is re-measured once your goods are racked, so if the load turns out smaller than the phone estimate, the monthly figure comes down.",
+  },
+  {
+    q: "Is VAT added to the quote?",
+    a: "Your itemised quote shows every charge, including any tax, before you confirm. Ask us if you need a VAT invoice.",
+  },
+  {
+    q: "How is storage space calculated?",
+    a: "On the floor space your goods occupy once racked. Use the storage calculator for an estimate, and we confirm the figure after collection.",
+  },
+  {
+    q: "Can I get a personalised quotation?",
+    a: "Yes. Share what you are storing and where we collect, and we send a free, itemised quote with no obligation.",
   },
   {
     q: "Does the quote include collection from my home?",
@@ -370,6 +382,53 @@ export default function StoragePricesPage() {
               </div>
             ))}
           </HomeReveal>
+        </section>
+
+        {/* BRIEF 2026-12-17: furniture cost, short vs long, what the quote includes */}
+        <section className={`${s.section} ${s.wrap}`} id="more-cost" style={{ paddingTop: 0 }}>
+          <div className={s.howHead}>
+            <div>
+              <span className={s.howEyebrow}>More ways to compare</span>
+              <h2 className={p.longH2}>
+                Furniture, duration and <em>what the quote covers.</em>
+              </h2>
+            </div>
+          </div>
+          <div className={s.duo}>
+            <div className={s.panel}>
+              <h3>Furniture storage cost</h3>
+              <ul className={s.checkList}>
+                <li>How many pieces, and how big they are</li>
+                <li>Whether anything needs dismantling</li>
+                <li>Wrapping and packing needed</li>
+                <li>How long you store</li>
+                <li>Collection and return addresses</li>
+              </ul>
+              <p style={{ marginTop: 12 }}>See <Link href="/personal-storage-dubai">personal storage in Dubai</Link> and <Link href="/personal-storage-dubai/furniture-storage">furniture storage</Link>.</p>
+            </div>
+            <div className={s.panel}>
+              <h3>Short term and long term</h3>
+              <p>
+                Short stays suit a renovation or a lease gap. Longer stays are packed and racked for the duration, and the
+                monthly figure can change with how long you commit. We do not promise a discount here: your quote shows
+                the real numbers. See <Link href="/self-storage-dubai/short-term">short term</Link> and <Link href="/self-storage-dubai/long-term">long term</Link> storage.
+              </p>
+            </div>
+          </div>
+          <div className={s.panel} style={{ marginTop: 16 }}>
+            <h3>What your storage quote includes</h3>
+            <ul className={s.checkList}>
+              <li>The space allocated to your goods</li>
+              <li>Collection and delivery arrangements, quoted as their own figure</li>
+              <li>Packing and wrapping, if you choose them</li>
+              <li>A digital inventory of what you store</li>
+              <li>Any taxes and extra charges, shown before you confirm</li>
+            </ul>
+            <p style={{ marginTop: 12 }}>
+              Not sure how much space you need? Try the <Link href="/self-storage-dubai/storage-calculator">storage calculator</Link>, or
+              see <Link href="/self-storage-dubai/storage-space-for-rent">storage space for rent</Link>.
+            </p>
+          </div>
         </section>
 
         {/* five questions */}

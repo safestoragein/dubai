@@ -25,10 +25,10 @@ import { getSeoOverride, withSeoMetadata, schemasWithOverride } from "@/lib/seo-
 import { SeoExtraSections, SeoIntro } from "@/components/seo-extras"
 
 const baseMetadata: Metadata = {
-  title: { absolute: "Self Storage Dubai: Flexible Plans & No Lorry | SafeStorage" },
+  title: { absolute: "Self Storage Dubai | Flexible Plans & Door-to-Door" },
   // Spec wording, minus its "free door-to-door pickup" — transport is charged,
   // and the site stopped advertising it as free in df0df39 / 166d65a.
-  description: "Dubai self storage with door-to-door pickup. No need to rent a truck. Flexible monthly plans, secure units, and 24/7 CCTV monitoring.",
+  description: "Self storage in Dubai with door-to-door pickup. See sizes, how quotes work and how to get items back. Get a free quote from SafeStorage.",
   keywords: "self storage dubai flexible plans, storage with door-to-door pickup dubai, no lorry storage dubai, month to month storage dubai, book storage online dubai, storage unit near me pickup dubai",
   openGraph: {
     images: [{ url: "/og-cover-2026.jpg", width: 1200, height: 630, alt: "SafeStorage Dubai" }],
@@ -47,7 +47,9 @@ const allFaqs = [
   { q: "What is self storage and how does it work in Dubai?", a: "Self storage is a service where individuals or businesses rent secure storage space to keep their belongings. In Dubai, the most convenient model is door-to-door storage, offered by SafeStorage Dubai, where a team collects your items from your location, stores them in a secure facility, and delivers them back when needed. You pay a monthly fee based on the unit size you use. There are no long-term contracts, no lorry hire, and no heavy lifting required." },
   { q: "Is self storage in Dubai expensive?", a: "Not with SafeStorage. You pay only for the space your items actually occupy, so a typical one-bedroom apartment's contents cost far less than renting a larger home to keep them in. There is no truck rental, no deposit for equipment and no hidden handling fee — door-to-door pickup and delivery are part of the service. Longer prepaid plans reduce the effective monthly rate further. Get a free, itemised quote in minutes." },
   { q: "What types of items can I store at SafeStorage Dubai?", a: "SafeStorage accepts all furniture, household appliances, electronics, clothing and textiles, sports equipment (bicycles, golf clubs, surfboards), business inventory, documents and archive files, seasonal decorations, and vehicles in dedicated bays. Please note we do not store the following items: food or grocery items, liquids, detergents, cosmetics, ornaments or jewellery, medicines, and masala or spice items, as well as flammable liquids, hazardous chemicals, live animals, perishable food, and illegal goods. Call +971505773388 to check any specific item." },
-  { q: "What is the minimum storage period?", a: "There is no minimum storage period at SafeStorage. We offer month-to-month plans and short-term arrangements starting from one week for renovation and moving scenarios." },
+  { q: "What is the minimum storage period?", a: "Storage is billed month to month with no long lock-in, and short stays for a renovation or a move are fine. Ask us about your dates and we confirm them in your quote." },
+  { q: "What is the difference between self storage and warehouse storage?", a: "Warehouse storage is usually built for bulk commercial volumes. SafeStorage is a managed service for homes and smaller business needs: we collect, store on the space your goods use and deliver back." },
+  { q: "What items cannot be stored?", a: "Hazardous, flammable and perishable goods, among others. The prohibited items page has the full list." },
   { q: "How do I book self storage at SafeStorage Dubai?", a: "Booking takes under five minutes. Get a quote online at safestorage.ae, call +971505773388, or WhatsApp with details about what you need to store. Our consultant recommends the right size, provides a clear price, and schedules a pickup at a time that suits you. Slots are typically available within 24–48 hours. Same-day pickup is available for bookings placed before 12 PM. You sign the storage agreement on pickup day — no paperwork needed in advance." },
   { q: "How do I get my items back from SafeStorage Dubai?", a: "Contact your dedicated storage consultant by phone, WhatsApp, or email and specify what you need — your entire unit, specific boxes, or individual items. Our team schedules delivery within 24–48 hours to your Dubai address. Partial retrievals (taking some items while leaving the rest in storage) are fully supported. There is no penalty for early retrieval and no restriction on how many retrievals you can request." },
 ]
@@ -303,13 +305,13 @@ export default async function SelfStorageDubaiPage() {
               </div>
               <h3>Long-Term Storage</h3>
               <p>
-                Need stable, long-term storage? Lock in favorable terms and optional scheduled access. Ideal for
+                Need stable, long-term storage? Months or years, billed monthly. Ideal for
                 businesses, extended travel, or permanent downsizing.
               </p>
               <ul className={s.checkList}>
-                <li>Better rates for longer commitments</li>
-                <li>Priority access and support</li>
-                <li>Switch plans anytime as needs change</li>
+                <li>No maximum term</li>
+                <li>Packed and racked for the duration</li>
+                <li>Change what you store as needs change</li>
               </ul>
             </div>
           </div>
@@ -359,6 +361,77 @@ export default async function SelfStorageDubaiPage() {
           <p className={s.chipsNote} style={{ textAlign: "left", marginTop: 18 }}>
             Don&apos;t see your area? <Link href="/contact" style={{ color: "var(--accent)", fontWeight: 600 }}>Contact us</Link>{" "}
             — we likely serve your location too!
+          </p>
+        </section>
+
+        {/* BRIEF 2026-12-17: types, journey, comparison */}
+        <section className={`${s.section} ${s.wrap}`} id="types" style={{ paddingTop: 0 }}>
+          <div className={s.howHead}>
+            <div>
+              <span className={s.howEyebrow}>Types of storage</span>
+              <h2>
+                Self storage in Dubai <em>for homes and businesses.</em>
+              </h2>
+            </div>
+            <p>
+              Self storage gives you extra space for furniture, belongings, stock and equipment. SafeStorage runs it as a
+              managed service: we arrange collection, transport, storage and return, so you do not organise each step.
+            </p>
+          </div>
+          <div className={s.miniGrid}>
+            {[
+              { t: "Personal and household", b: "Boxes, appliances and the contents of a spare room.", href: "/personal-storage-dubai" },
+              { t: "Furniture and apartment", b: "Sofas, beds and wardrobes between leases or during works.", href: "/personal-storage-dubai/furniture-storage" },
+              { t: "Business inventory", b: "Stock, samples and office equipment without a warehouse lease.", href: "/business-storage-dubai" },
+              { t: "Documents and archives", b: "Permitted records you must keep but rarely open.", href: "/business-storage-dubai/document-storage" },
+            ].map(({ t: title, b, href }) => (
+              <Link className={`${s.miniCard} ${s.miniLink}`} href={href} key={title}>
+                <div><b>{title}</b><small>{b}</small></div>
+                <span className={s.miniArrow} aria-hidden="true">→</span>
+              </Link>
+            ))}
+          </div>
+
+          <h3 className={s.miniHead}>How it works</h3>
+          <ol className={s.stepper}>
+            {[
+              "Tell us what you want to store, roughly how much, and for how long.",
+              "We estimate the space from your list or photos.",
+              "You choose a collection date and any packing help.",
+              "We collect, wrap and store your belongings in our warehouse.",
+              "Ask for items back whenever you need them. We deliver to your door.",
+            ].map((step, i) => (
+              <li className={s.stepperItem} key={step}>
+                <span className={s.stepperDot}>{i + 1}</span>
+                <span>{step}</span>
+              </li>
+            ))}
+          </ol>
+
+          <h3 className={s.miniHead}>Self storage or warehouse storage?</h3>
+          <div className={s.duo}>
+            <div className={s.panel}>
+              <h3>What SafeStorage provides</h3>
+              <ul className={s.checkList}>
+                <li>Managed, shared storage billed on the space your goods use</li>
+                <li>Collection, packing and delivery arranged for you</li>
+                <li>Space that goes up or down as you add or take items back</li>
+                <li>Suited to homes, relocations and smaller business needs</li>
+              </ul>
+            </div>
+            <div className={s.panel}>
+              <h3>Traditional warehouse storage</h3>
+              <ul className={s.checkList}>
+                <li>Often built for larger commercial volumes</li>
+                <li>May need a more fixed amount of space</li>
+                <li>Transport usually coordinated separately</li>
+                <li>Suited to bulk stock and logistics</li>
+              </ul>
+            </div>
+          </div>
+          <p className={s.chipsNote} style={{ textAlign: "left", marginTop: 14 }}>
+            Looking for the cost? See <Link href="/self-storage-dubai/prices" style={{ color: "var(--accent)", fontWeight: 600 }}>storage prices in Dubai</Link>, or{" "}
+            <Link href="/self-storage-dubai/storage-space-for-rent" style={{ color: "var(--accent)", fontWeight: 600 }}>storage space for rent</Link> by the square foot.
           </p>
         </section>
 
@@ -505,7 +578,7 @@ export default async function SelfStorageDubaiPage() {
           <div className={s.miniFacts}>
             <span><CheckCircle2 aria-hidden="true" /> Pay only for the space you use</span>
             <span><CheckCircle2 aria-hidden="true" /> No deposit or admin fees</span>
-            <span><CheckCircle2 aria-hidden="true" /> Bigger savings on prepaid plans</span>
+            <span><CheckCircle2 aria-hidden="true" /> Month to month billing</span>
             <span><CheckCircle2 aria-hidden="true" /> Card, bank, cash, Apple &amp; Google Pay</span>
           </div>
         </section>
