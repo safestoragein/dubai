@@ -1,7 +1,11 @@
-import { Manrope } from "next/font/google"
+import localFont from "next/font/local"
+import families from "./font-families.module.css"
 
 // /ru pages: Sora has no Cyrillic, so Manrope serves headings too. Same CSS variable names as
 // ./fonts, so the landing CSS modules work unchanged. Kept in its own file so English pages
 // do not preload Cyrillic files.
-export const manropeRu = Manrope({ subsets: ["cyrillic", "latin"], display: "swap", variable: "--font-manrope" })
-export const headingRu = Manrope({ subsets: ["cyrillic", "latin"], display: "swap", variable: "--font-sora" })
+const cyrillic = localFont({ src: "../../app/fonts/manrope-cyrillic.woff2", weight: "200 800", display: "swap", variable: "--manrope-cyr", declarations: [{ prop: "unicode-range", value: "U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116" }], adjustFontFallback: false })
+const latin = localFont({ src: "../../app/fonts/manrope-latin.woff2", weight: "200 800", display: "swap", variable: "--manrope-lat", declarations: [{ prop: "unicode-range", value: "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD" }] })
+const vars = `${cyrillic.variable} ${latin.variable}`
+export const manropeRu = { variable: `${vars} ${families.bodyRu}` }
+export const headingRu = { variable: `${vars} ${families.headingRu}` }

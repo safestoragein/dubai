@@ -1,7 +1,7 @@
 import type React from "react"
 import type { Metadata, Viewport } from "next"
 import "./globals.css"
-import { Inter } from "next/font/google"
+import localFont from "next/font/local"
 import { ThemeProvider } from "@/components/theme-provider"
 import { NavigationGuardProvider } from "@/components/providers/navigation-guard"
 import Header from "@/components/header"
@@ -19,8 +19,9 @@ import DeferredTags from "@/components/deferred-tags"
 import { allSchemas } from "@/lib/structured-data"
 
 // Optimize font loading
-const inter = Inter({
-  subsets: ["latin"],
+const inter = localFont({
+  src: "./fonts/inter-latin.woff2",
+  weight: "100 900",
   display: "swap",
   preload: true,
   variable: "--font-inter",

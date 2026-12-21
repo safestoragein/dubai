@@ -1,0 +1,6 @@
+/* A family split into two files (script + Latin) is chained under one variable. */
+.cairo { --font-cairo: var(--cairo-ar), var(--cairo-lat); }
+.bodyAr { --font-manrope: var(--cairo-ar), var(--cairo-lat); }
+.headingAr { --font-sora: var(--cairo-ar), var(--cairo-lat); }
+.bodyRu { --font-manrope: var(--manrope-cyr), var(--manrope-lat); }
+.headingRu { --font-sora: var(--manrope-cyr), var(--manrope-lat); }
