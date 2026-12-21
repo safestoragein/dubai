@@ -12,7 +12,7 @@ import LocationLanding from "@/components/locations/location-landing"
    drawn one. FAQs cut to the owner's limit of five. */
 
 export const metadata: Metadata = {
-  title: { absolute: "Self Storage Dubai Investment Park (DIP) | SafeStorage" },
+  title: { absolute: "Dubai Investment Park (DIP) Storage — Door-to-door Pickup | SafeStorage UAE" },
   // "free pickup" in the spec: transport is charged (df0df39 / 166d65a).
   description:
     "Secure storage in Dubai Investment Park (DIP). Self Storage units with door-to-door pickup for business and personal use.",

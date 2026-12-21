@@ -26,7 +26,7 @@ import Reveal from "./Reveal"
    the owner's limit of 5. */
 
 export const metadata: Metadata = {
-  title: { absolute: "Self Storage Dubai Marina | Door-to-Door Collection" },
+  title: { absolute: "Dubai Marina Storage — Door-to-door Pickup | SafeStorage UAE" },
   // "free pickup" in the spec: transport is charged (df0df39 / 166d65a).
   description:
     "Secure storage in Dubai Marina with door-to-door pickup. 24/7 security & secure storage for furniture, sports gear, and more.",
