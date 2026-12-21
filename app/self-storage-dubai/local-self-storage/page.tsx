@@ -14,6 +14,7 @@ import { LandingTrust } from "@/components/landing/landing-top"
 import { CtaBand } from "@/components/landing/page-hero"
 import { FeatScroller } from "@/components/landing/feat-scroller"
 import FaqAccordion from "@/components/landing/faq-accordion"
+import { LandingReviews } from "@/components/landing/landing-reviews"
 import HomeReveal from "@/components/landing/home-reveal"
 import { MilestonesPlayer } from "@/components/landing/milestones-player"
 import { env } from "@/lib/env"
@@ -215,7 +216,7 @@ const coverage = [
       { name: "Downtown Dubai", href: "/locations/dubai/downtown-dubai" },
       { name: "Business Bay", href: "/locations/dubai/business-bay" },
       { name: "DIFC" },
-      { name: "JLT" },
+      { name: "JLT", href: "/locations/dubai/jlt" },
     ],
   },
   {
@@ -224,22 +225,22 @@ const coverage = [
       { name: "JVC", href: "/locations/dubai/jumeirah-village-circle" },
       { name: "JVT" },
       { name: "Dubai Hills", href: "/locations/dubai/dubai-hills" },
-      { name: "Arabian Ranches" },
-      { name: "DAMAC Hills" },
-      { name: "Town Square" },
-      { name: "Motor City" },
-      { name: "Sports City" },
-      { name: "Al Furjan" },
-      { name: "Discovery Gardens" },
+      { name: "Arabian Ranches", href: "/locations/dubai/arabian-ranches" },
+      { name: "DAMAC Hills", href: "/locations/dubai/damac-hills" },
+      { name: "Town Square", href: "/locations/dubai/town-square" },
+      { name: "Motor City", href: "/locations/dubai/motor-city" },
+      { name: "Sports City", href: "/locations/dubai/sports-city" },
+      { name: "Al Furjan", href: "/locations/dubai/al-furjan" },
+      { name: "Discovery Gardens", href: "/locations/dubai/discovery-gardens" },
     ],
   },
   {
     band: "Established Dubai",
     areas: [
       { name: "Al Barsha 1–3", href: "/locations/dubai/al-barsha" },
-      { name: "Barsha Heights" },
+      { name: "Barsha Heights", href: "/locations/dubai/barsha-heights-tecom" },
       { name: "Mirdif", href: "/locations/dubai/mirdif" },
-      { name: "Al Warqa" },
+      { name: "Al Warqa", href: "/locations/dubai/al-warqa" },
       { name: "Rashidiya" },
       { name: "Deira", href: "/locations/dubai/deira" },
       { name: "Bur Dubai" },
@@ -253,9 +254,11 @@ const coverage = [
     areas: [
       { name: "Dubai Silicon Oasis", href: "/locations/dubai/dubai-silicon-oasis" },
       { name: "Academic City" },
-      { name: "International City" },
+      { name: "Meydan", href: "/locations/dubai/meydan" },
+      { name: "Nad Al Sheba", href: "/locations/dubai/nad-al-sheba" },
+      { name: "International City", href: "/locations/dubai/international-city" },
       { name: "Dubai Investment Park", href: "/locations/dubai/dubai-investment-park" },
-      { name: "Dubai South" },
+      { name: "Dubai South", href: "/locations/dubai/dubai-south" },
       { name: "Al Quoz", href: "/locations/dubai/al-quoz" },
       { name: "Ras Al Khor", href: "/locations/dubai/ras-al-khor" },
       { name: "Umm Ramool", href: "/locations/dubai/umm-ramool" },
@@ -631,6 +634,30 @@ export default async function LocalSelfStoragePage() {
           intro="Small bookings work the same way as large ones: collection, inventory, storage and return."
           items={[["Between homes or visas", "A few suitcases and cartons while you sort out your next address."], ["Making room in a small flat", "Off-season clothes, sports gear and spare furniture that crowd a studio or one bedroom."], ["Online sellers and freelancers", "Spare stock, samples and equipment that no longer fit at home."], ["Paper records", "Boxed files you must keep but do not need at your desk."]]}
         />
+
+        <LandingReviews padTop={0} />
+
+        {/* WHERE IT IS STORED — the Dubai warehouse on a map */}
+        <section className={`${ls.section} ${ls.wrap}`} id="warehouse" style={{ paddingTop: 0, paddingBottom: 26 }}>
+          <div className={ls.howHead}>
+            <div>
+              <span className={ls.howEyebrow}>Our Dubai warehouse</span>
+              <h2 className={lp.longH2}>
+                Stored in <em>DIP-1.</em>
+              </h2>
+            </div>
+            <p>Building 23, Warehouse 5, Dubai Investments Park 1. We collect from you, so you do not need to drive here.</p>
+          </div>
+          <iframe
+            src="https://www.google.com/maps?q=24.9903469,55.1539764&z=15&output=embed"
+            title="SafeStorage warehouse in DIP-1, Dubai"
+            width="100%"
+            height="320"
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+            style={{ border: 0, borderRadius: 14 }}
+          />
+        </section>
 
         {/* FAQ */}
         <section className={`${ls.section} ${ls.wrap}`} id="faq" style={{ paddingTop: 0, paddingBottom: 26 }}>
