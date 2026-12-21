@@ -12,6 +12,8 @@ export default function RelatedLinks() {
   const path = usePathname() || "/"
   // Russian has no other pages to link to.
   if (path.startsWith("/ru")) return null
+  // Quote forms carry no extra links, so nothing pulls a visitor away from filling them in.
+  if (path.includes("quote")) return null
   const ar = path === "/ar" || path.startsWith("/ar/")
   // Only sitemap pages and new blog posts: ad landing pages and apps stay free of extra links.
   const list = map[path] ?? (path.startsWith("/blog/") ? data.fallback : undefined)
