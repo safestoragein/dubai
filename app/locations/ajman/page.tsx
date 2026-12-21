@@ -22,7 +22,7 @@ import LocalProof from "@/components/locations/local-proof"
 import { locationBusinessSchema } from "@/lib/structured-data"
 import { storageLocationSentence } from "@/lib/facilities"
 import { emirateFaqs } from "@/lib/emirate-faqs"
-import { SILOS, MONEY_PAGE, HUB_ORDER, moneyAnchor } from "@/lib/silo/silos"
+import { SILOS, MONEY_PAGE, HUB_ORDER } from "@/lib/silo/silos"
 import { EMIRATES } from "@/lib/areas/registry"
 import { CCTV_COVERAGE, FACILITY_ACCESS_NOTE, RETRIEVAL_WINDOW } from "@/lib/company-facts"
 import { manrope, sora } from "@/components/landing/fonts"
@@ -516,7 +516,7 @@ export default function AjmanPage() {
               </li>
             ))}
             <li style={{ listStyle: "none" }}>
-              <Link href={MONEY_PAGE}>{moneyAnchor("/locations/ajman")}</Link>
+              <Link href={MONEY_PAGE}>self storage near me</Link>
             </li>
           </div>
         </section>

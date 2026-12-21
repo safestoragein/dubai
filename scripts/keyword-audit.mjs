@@ -128,7 +128,7 @@ const REGISTER = [
   { kw: "self storage in abu dhabi", owner: "/self-storage-abu-dhabi" },
   { kw: "storage in abu dhabi", owner: "/self-storage-abu-dhabi" },
   { kw: "storage units abu dhabi", owner: "/self-storage-abu-dhabi" },
-  { kw: "self storage sharjah",             owner: "/locations/sharjah" },
+  { kw: "self storage sharjah",             owner: "/self-storage-sharjah" },
   { kw: "self storage ajman",               owner: "/locations/ajman" },
   { kw: "northern emirates self storage",   owner: "/locations/ras-al-khaimah" },
   { kw: "self storage fujairah",            owner: "/locations/fujairah" },

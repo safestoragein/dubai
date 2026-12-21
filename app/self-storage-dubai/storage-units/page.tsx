@@ -314,7 +314,8 @@ export default function StorageUnitsPage() {
             <p>
               <CalendarClock aria-hidden="true" /> That is the cost of not carrying anything yourself, and
               for most household storage it is a good trade. For a business rotating stock weekly it is
-              not — <Link href="/business-storage-dubai">business storage</Link> covers those setups.
+              not — <Link href="/business-storage-dubai">business storage</Link> covers those setups. Storage
+              units are one part of our <Link href="/self-storage-dubai">self storage Dubai</Link> service.
             </p>
           </div>
         </section>

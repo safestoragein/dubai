@@ -28,7 +28,7 @@ export const ABU_DHABI: EmirateDef = {
     keywords:
       "abu dhabi collection areas, al reem island storage, khalifa city storage, mussafah storage pickup",
     h1: "Our Collection Areas in Abu Dhabi",
-    ownerLink: { href: "/self-storage-abu-dhabi", anchor: "storage in Abu Dhabi", lead: "For sizes, how it works and a quote, see our main page on" },
+    ownerLink: { href: "/self-storage-abu-dhabi", anchor: "self storage in Abu Dhabi", lead: "For sizes, how it works and a quote, see our main page on" },
     blurb:
       "We collect from ten districts across Abu Dhabi — the islands, the mainland suburbs and Mussafah — wrap and load at your address, and store your things indoors. You do not drive anything anywhere.",
     intro: [

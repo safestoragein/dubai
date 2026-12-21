@@ -198,7 +198,11 @@ export default function SharjahPage() {
               <h1>
                 Self Storage in Sharjah — <em>we collect, store and bring it back.</em>
               </h1>
-              <p>No driving to a yard, no van hire, no lifting. We come to your door.</p>
+              <p>
+                No driving to a yard, no van hire, no lifting. We come to your door. See how our{" "}
+                <Link href="/self-storage-sharjah" style={{ textDecoration: "underline" }}>self storage in Sharjah</Link>{" "}
+                works.
+              </p>
               <div className={s.heroCta}>
                 <Link className={`${s.btn} ${s.btnAccent}`} href="/get-quote">
                   Get a Free Quote →
