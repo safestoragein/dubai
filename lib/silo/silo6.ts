@@ -22,8 +22,8 @@ import type { SiloPageContent } from "./types"
  *                        packers in abu dhabi                      110 each
  *
  * SCOPE HONESTY — the constraint that shapes every page here.
- * lib/facilities.ts: SafeStorage operates warehouses in Dubai, Sharjah and
- * Ajman. ABU DHABI IS A COLLECTION SERVICE WITH STORAGE AT THE NEAREST
+ * lib/facilities.ts: SafeStorage has ONE warehouse, in DIP-1, Dubai.
+ * ABU DHABI IS A COLLECTION SERVICE WITH STORAGE AT THE DUBAI
  * FACILITY; there is no Abu Dhabi warehouse, and the live /locations/abu-dhabi
  * page says so in plain words. These pages therefore describe what is
  * published — collection, wrapping, transport, storage, delivery, moves to and
@@ -35,7 +35,7 @@ import type { SiloPageContent } from "./types"
  * FACT PACK: see silo5-movers.ts. Abu Dhabi additions, from the live
  * /locations/abu-dhabi page: ten collection districts; transport is quoted
  * separately and confirmed before anything is booked; storage is at our
- * nearest facility. District descriptions below follow that page.
+ * Dubai warehouse. District descriptions below follow that page.
  *
  * LINKING: a silo-6 body may link to its own pages, to any hub, to /locations/…
  * and to /get-quote. It may NOT link to a silo-5 child (rule 3) — Dubai pages
@@ -59,7 +59,7 @@ export const AD_HUB: SiloPageContent = {
   introH2: "Movers in Abu Dhabi, in brief",
   hero: [
     "Movers and packers in Abu Dhabi who also store solve the usual problem: the new place is rarely ready the day the old one is handed back. We collect from ten districts, wrap and load at your door, and take your things to the next home or into storage — one barcoded inventory throughout. For the Dubai side see [moving and storage in Dubai](/moving-storage-dubai).",
-    "Worth saying first: Abu Dhabi is a collection service for us, and storage is at our nearest facility rather than an Abu Dhabi warehouse.",
+    "Worth saying first: Abu Dhabi is a collection service for us, and storage is at our warehouse in Dubai, not an Abu Dhabi warehouse.",
   ],
   sections: [
     {
@@ -124,7 +124,7 @@ export const AD_HUB: SiloPageContent = {
   faqs: [
     {
       q: "Do you have a storage facility in Abu Dhabi?",
-      a: "No. Abu Dhabi is a collection service for us. Our warehouses are in Dubai, Sharjah and Ajman, and goods collected in Abu Dhabi are stored at the nearest one.",
+      a: "No. Abu Dhabi is a collection service for us. Our one warehouse is in Dubai, and goods collected in Abu Dhabi are stored there.",
     },
     {
       q: "Which Abu Dhabi districts do you collect from?",
@@ -179,7 +179,7 @@ export const SILO6_PAGES: SiloPageContent[] = [
     hero: [
       "Villa movers and packers in Abu Dhabi are judged on one thing above all: whether the quote counted everything. A villa is bigger than its bedroom count, because the garage, the garden and the store room are not in anyone's mental model of the house. This is the villa end of [movers and packers in Abu Dhabi](/moving-storage-abu-dhabi), where we collect, wrap and move from your door.",
       "This page is for households in Khalifa City, Al Mushrif, Al Raha and Al Shamkha, the villa districts where we collect most often. It covers what makes a villa move larger than expected, how gated communities affect the day, and what to do when the next home is not ready.",
-      "As elsewhere in Abu Dhabi, goods go to our nearest facility, in Dubai, if they need holding. We do not run an Abu Dhabi warehouse.",
+      "As elsewhere in Abu Dhabi, goods go to our warehouse in Dubai, if they need holding. We do not run an Abu Dhabi warehouse.",
     ],
     sections: [
       {
@@ -256,7 +256,7 @@ export const SILO6_PAGES: SiloPageContent[] = [
       },
       {
         q: "Where do you store goods collected from an Abu Dhabi villa?",
-        a: "At our nearest facility, which is in Dubai. Abu Dhabi is a collection service, and we do not operate a warehouse there. Goods are held under a barcoded inventory, billed monthly with no lock-in.",
+        a: "At our warehouse in Dubai. Abu Dhabi is a collection service, and we do not operate a warehouse there. Goods are held under a barcoded inventory, billed monthly with no lock-in.",
       },
       {
         q: "Can you move me out of an unfinished villa or into one that is not ready?",
@@ -348,7 +348,7 @@ export const SILO6_PAGES: SiloPageContent[] = [
         kind: "prose",
         h2: "When your dates do not line up",
         paras: [
-          "Handing back one home and getting into the next rarely happens on the same day. Goods go into storage at our nearest facility, in Dubai, under a barcoded inventory, billed monthly on the space used with no lock-in, and come back when your new home is ready.",
+          "Handing back one home and getting into the next rarely happens on the same day. Goods go into storage at our warehouse in Dubai, under a barcoded inventory, billed monthly on the space used with no lock-in, and come back when your new home is ready.",
           "Abu Dhabi is a collection service for us, so we do not run a warehouse here. If you are moving within Abu Dhabi and need no storage, send both addresses and we will say plainly whether it is a job we take.",
         ],
       },
@@ -387,7 +387,7 @@ export const SILO6_PAGES: SiloPageContent[] = [
       },
       {
         q: "What if my new place is not ready?",
-        a: "Goods go into storage at our nearest facility in Dubai under a barcoded inventory, billed monthly on the space used with no lock-in, and are delivered when you are ready.",
+        a: "Goods go into storage at our warehouse in Dubai under a barcoded inventory, billed monthly on the space used with no lock-in, and are delivered when you are ready.",
       },
       {
         q: "Do you move to Dubai?",
@@ -427,7 +427,7 @@ export const SILO6_PAGES: SiloPageContent[] = [
     hero: [
       "Furniture movers in Abu Dhabi are asked to do two quite different things: move a few large pieces from one address to another, or take a whole house of furniture out of a home and hold it until the next one is ready. Both are part of [movers and packers in Abu Dhabi](/moving-storage-abu-dhabi), and both start the same way, with a list of items rather than a count of rooms.",
       "We collect from your address, wrap each piece at the door, take apart what is built to come apart, carry it out and move it onward or into storage, with a barcoded inventory throughout. Furniture wrapping is part of every collection.",
-      "If your furniture is going into storage, it goes to our nearest facility, in Dubai. We do not operate a warehouse in Abu Dhabi, and we will not pretend otherwise.",
+      "If your furniture is going into storage, it goes to our warehouse in Dubai. We do not operate a warehouse in Abu Dhabi, and we will not pretend otherwise.",
     ],
     sections: [
       {
@@ -509,7 +509,7 @@ export const SILO6_PAGES: SiloPageContent[] = [
       },
       {
         q: "Where is furniture stored if it cannot go straight to my new home?",
-        a: "At our nearest facility, in Dubai. Abu Dhabi is a collection service, and we do not operate a warehouse there. Storage is billed monthly on the space used with no lock-in.",
+        a: "At our warehouse in Dubai. Abu Dhabi is a collection service, and we do not operate a warehouse there. Storage is billed monthly on the space used with no lock-in.",
       },
       {
         q: "Do you take furniture apart and rebuild it?",
@@ -553,7 +553,7 @@ export const SILO6_PAGES: SiloPageContent[] = [
     hero: [
       "Office movers in Abu Dhabi are judged by whether people can work on the next working day, and the way to protect that is to move out of hours and to plan for the new space not being ready on time. This is the business end of [movers and packers in Abu Dhabi](/moving-storage-abu-dhabi), and it covers offices, and also the stock, records and equipment that Mussafah businesses hold.",
       "We collect out of hours, label by department or desk, record items in a barcoded inventory, and, where the new floor is not finished, hold everything in storage and return it in stages.",
-      "Abu Dhabi is a collection service for us, with storage at our nearest facility in Dubai. We do not run an Abu Dhabi warehouse.",
+      "Abu Dhabi is a collection service for us, with storage at our warehouse in Dubai. We do not run an Abu Dhabi warehouse.",
     ],
     sections: [
       {
@@ -634,7 +634,7 @@ export const SILO6_PAGES: SiloPageContent[] = [
       },
       {
         q: "What if the new office is not ready?",
-        a: "Goods go into storage at our nearest facility, in Dubai, labelled by department under a barcoded inventory, and come back in stages as areas complete. Storage is billed monthly with no lock-in.",
+        a: "Goods go into storage at our warehouse in Dubai, labelled by department under a barcoded inventory, and come back in stages as areas complete. Storage is billed monthly with no lock-in.",
       },
       {
         q: "Do you move stock and equipment from Mussafah?",
@@ -704,7 +704,7 @@ export const SILO6_PAGES: SiloPageContent[] = [
         kind: "prose",
         h2: "How our Abu Dhabi quote is built",
         paras: [
-          "We collect from your address, which is the transport part of the quote. Transport is quoted separately and confirmed before anything is booked. If goods are held, that is the storage part: billed monthly on the space they occupy, with no lock-in, at our nearest facility in Dubai.",
+          "We collect from your address, which is the transport part of the quote. Transport is quoted separately and confirmed before anything is booked. If goods are held, that is the storage part: billed monthly on the space they occupy, with no lock-in, at our warehouse in Dubai.",
           "Showing the two separately is deliberate. A combined figure hides what you are paying for, and it makes a short storage period look the same as a long one. With separate lines you can see transport once, and storage grow or shrink with your dates.",
         ],
       },
@@ -843,7 +843,7 @@ export const SILO6_PAGES: SiloPageContent[] = [
         h2: "How we answer the same questions",
         paras: [
           "Our quotes are free and itemised, with transport and storage as separate lines. Furniture wrapping is part of every collection. We book the service lift and any permit at your Abu Dhabi building, and we survey larger moves by video or visit first.",
-          "On storage, we are direct: Abu Dhabi is a collection service for us, and goods are held at our nearest facility, which is in Dubai, under one barcoded inventory, billed monthly on the space used with no lock-in. If you want a storage space in Abu Dhabi itself, a local self-storage yard suits you better, and we would rather say so now.",
+          "On storage, we are direct: Abu Dhabi is a collection service for us, and goods are held at our warehouse in Dubai, under one barcoded inventory, billed monthly on the space used with no lock-in. If you want a storage space in Abu Dhabi itself, a local self-storage yard suits you better, and we would rather say so now.",
         ],
       },
       {
@@ -885,7 +885,7 @@ export const SILO6_PAGES: SiloPageContent[] = [
       },
       {
         q: "Where will my goods be stored?",
-        a: "At our nearest facility, which is in Dubai. Abu Dhabi is a collection service for us, and we do not operate a warehouse there. Storage is billed monthly on the space used with no lock-in.",
+        a: "At our warehouse in Dubai. Abu Dhabi is a collection service for us, and we do not operate a warehouse there. Storage is billed monthly on the space used with no lock-in.",
       },
       {
         q: "Should I get a survey?",
@@ -924,7 +924,7 @@ export const SILO6_PAGES: SiloPageContent[] = [
     navBlurb: "Stock, equipment and records collected from Mussafah units.",
     title: "Movers in Mussafah, Abu Dhabi | Stock, Equipment, Records",
     description:
-      "Movers in Mussafah, Abu Dhabi, for business stock, equipment and records. We collect from your unit, record items one by one and hold goods at our nearest facility.",
+      "Movers in Mussafah, Abu Dhabi, for business stock, equipment and records. We collect from your unit, record items one by one and hold goods at our Dubai warehouse.",
     keywords:
       "movers in mussafah, movers and packers in mussafah, mussafah movers, business movers mussafah, equipment movers abu dhabi, stock storage mussafah",
     ogTitle: "Movers in Mussafah, Abu Dhabi",
@@ -932,7 +932,7 @@ export const SILO6_PAGES: SiloPageContent[] = [
     introH2: "Moving from Mussafah, in brief",
     hero: [
       "Movers in Mussafah handle a different kind of job from the rest of Abu Dhabi: this is where the emirate's businesses are, so most of what we collect is stock, equipment and records, not a household. It is the business end of [movers and packers in Abu Dhabi](/moving-storage-abu-dhabi), and it is recorded item by item, because a business needs to know exactly what it has and where.",
-      "We collect from your unit, wrap and load, and record everything in a barcoded inventory. Abu Dhabi is a collection service for us, so goods are held at our nearest facility, which is in Dubai. We do not run a Mussafah warehouse.",
+      "We collect from your unit, wrap and load, and record everything in a barcoded inventory. Abu Dhabi is a collection service for us, so goods are held at our warehouse in Dubai. We do not run a Mussafah warehouse.",
       "This page covers what we collect here, how to prepare a business move, and where a warehouse-leasing agent or a specialist heavy-lift contractor is the better choice than us.",
     ],
     sections: [
@@ -975,7 +975,7 @@ export const SILO6_PAGES: SiloPageContent[] = [
           { h: "Send the details", p: "What is moving, its rough weight, the access at the unit and your dates." },
           { h: "Survey and quote", p: "A video walkthrough or a visit, with a written, itemised quote. Transport is quoted separately and confirmed before anything is booked." },
           { h: "Collect and record", p: "Goods are loaded and recorded item by item in a barcoded inventory." },
-          { h: "Hold", p: "Goods go to our nearest facility, billed monthly on the space used with no lock-in." },
+          { h: "Hold", p: "Goods go to our Dubai warehouse, billed monthly on the space used with no lock-in." },
           { h: "Retrieve", p: "All of it or part of it, in the order you ask, to the address you choose." },
         ],
       },
@@ -995,7 +995,7 @@ export const SILO6_PAGES: SiloPageContent[] = [
       },
       {
         q: "Where are the goods held?",
-        a: "At our nearest facility, which is in Dubai. Abu Dhabi is a collection service for us, and we do not operate a warehouse in Mussafah.",
+        a: "At our warehouse in Dubai. Abu Dhabi is a collection service for us, and we do not operate a warehouse in Mussafah.",
       },
       {
         q: "Can you move heavy machinery?",

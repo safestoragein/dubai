@@ -28,11 +28,9 @@ import type { SiloPageContent } from "./types"
  * searches a month does not justify a page, and a thin page is a doorway page.
  *
  * SCOPE HONESTY — taken from lib/facilities.ts and the live /locations pages:
- *   - Warehouses: Dubai, Sharjah, Ajman. Goods collected there are stored there.
- *   - Abu Dhabi, Al Ain and the Northern Emirates (RAK, Fujairah, UAQ) are
- *     COLLECTION SERVICES with storage at the nearest facility. The RAK and Al Ain
- *     pages say so plainly and do not claim a straight local removal.
- *   - Sharjah/Ajman warehouse addresses are NOT published, so no page states one.
+ *   - There is ONE warehouse: DIP-1, Dubai. None in Sharjah, Ajman or elsewhere.
+ *   - Sharjah, Ajman, Abu Dhabi, Al Ain and the Northern Emirates are COLLECTION
+ *     SERVICES with storage in Dubai. No page claims a straight local removal.
  *
  * Fact pack: see silo5-movers.ts. No prices, ratings, review counts, crew/truck
  * numbers, response times, or "N areas" beyond the counts the live location
@@ -52,7 +50,7 @@ export const UAE_HUB: SiloPageContent = {
   navBlurb: "One moving company that packs, moves and stores, across the UAE.",
   title: "Movers and Packers in the UAE | Moving Companies That Store",
   description:
-    "Movers and packers across the UAE: one moving company that packs, moves and stores, with warehouses in Dubai, Sharjah and Ajman and collection in every emirate.",
+    "Movers and packers across the UAE: one moving company that packs, moves and stores, with a warehouse in Dubai and collection in every emirate.",
   keywords:
     "movers, movers in uae, movers and packers in uae, movers and packers uae, movers and packers, packers movers, packers and movers, movers near me, furniture movers, moving companies, moving companies in uae, best moving companies in uae, moving services uae",
   ogTitle: "Movers and Packers in the UAE",
@@ -60,7 +58,7 @@ export const UAE_HUB: SiloPageContent = {
   introH2: "Moving across the UAE, in brief",
   hero: [
     "Movers and packers in the UAE are usually sold as a local service, but a lot of UAE moves cross an emirate line: Dubai to Sharjah for rent, Sharjah to Abu Dhabi for work, Ajman to Dubai for a commute. We are a moving company that also stores, which matters in exactly those moves, because the two lease dates never match. Each emirate has its own page below, and the Dubai one is [moving and storage in Dubai](/moving-storage-dubai).",
-    "We pack and wrap at your door, take apart what comes apart, collect, move and, when the dates do not line up, store, under one barcoded inventory. Where your goods are held depends on the emirate, and we say so plainly for each.",
+    "We pack and wrap at your door, take apart what comes apart, collect, move and, when the dates do not line up, store, under one barcoded inventory. Goods we store are held in our warehouse in Dubai, wherever we collect them.",
     "This page is the map: how we cover each emirate, what to look for when you compare moving companies, and where to start.",
   ],
   sections: [
@@ -68,18 +66,18 @@ export const UAE_HUB: SiloPageContent = {
       kind: "table",
       h2: "How we cover each emirate",
       intro:
-        "Three emirates have our own warehouse, so goods collected there are stored there. The rest are collection services, with storage at the nearest of the three.",
+        "Our one warehouse is in Dubai. Every other emirate is a collection service, with goods stored in Dubai.",
       columns: ["Emirate", "How we serve it", "Start here"],
       rows: [
         ["Dubai", "Our warehouse is in Dubai, and the crew collects across the districts", "[Movers in Dubai](/moving-storage-dubai)"],
-        ["Sharjah", "A warehouse in Sharjah, so goods collected there stay there", "[Movers in Sharjah](/moving-storage-sharjah)"],
-        ["Ajman", "A warehouse in Ajman, so goods collected there stay there", "[Movers in Ajman](/moving-storage-ajman)"],
-        ["Abu Dhabi", "Collection from the district, with storage at our nearest facility", "[Movers in Abu Dhabi](/moving-storage-abu-dhabi)"],
-        ["Ras Al Khaimah", "Collection from the district, with storage at our nearest facility", "[Movers in Ras Al Khaimah](/moving-storage-ras-al-khaimah)"],
-        ["Al Ain", "Collection from the city, with storage at our nearest facility", "[Movers in Al Ain](/moving-storage-al-ain)"],
-        ["Fujairah", "Collection from the east coast, with storage at our nearest facility", "[Movers in Fujairah](/moving-storage-fujairah)"],
+        ["Sharjah", "Collection from the district, with storage in Dubai", "[Movers in Sharjah](/moving-storage-sharjah)"],
+        ["Ajman", "Collection from the district, with storage in Dubai", "[Movers in Ajman](/moving-storage-ajman)"],
+        ["Abu Dhabi", "Collection from the district, with storage in Dubai", "[Movers in Abu Dhabi](/moving-storage-abu-dhabi)"],
+        ["Ras Al Khaimah", "Collection from the district, with storage in Dubai", "[Movers in Ras Al Khaimah](/moving-storage-ras-al-khaimah)"],
+        ["Al Ain", "Collection from the city, with storage in Dubai", "[Movers in Al Ain](/moving-storage-al-ain)"],
+        ["Fujairah", "Collection from the east coast, with storage in Dubai", "[Movers in Fujairah](/moving-storage-fujairah)"],
       ],
-      note: "Umm Al Quwain is served the same way as Ras Al Khaimah, with Ajman the nearest facility. See our [locations pages](/locations) for each.",
+      note: "Umm Al Quwain is served the same way as Ras Al Khaimah, with storage in Dubai. See our [locations pages](/locations) for each.",
     },
     {
       kind: "prose",
@@ -94,7 +92,7 @@ export const UAE_HUB: SiloPageContent = {
       h2: "Furniture movers across the UAE",
       paras: [
         "Furniture is the most searched part of any move here, and the job is the same everywhere: wrap each piece at the door, take apart what comes apart, carry it out and move it on or into storage. What changes between emirates is the building: a tower with a booked lift, a villa with a gate, an older block with stairs. Each emirate page above says what to plan for.",
-        "If you are looking for movers near you, start with the emirate you are moving from. Sharjah and Ajman goods stay in the emirate, and the crew comes to your door in each. Send the address and the building type, and we will confirm coverage before you commit to anything.",
+        "If you are looking for movers near you, start with the emirate you are moving from. The crew comes to your door in Sharjah and Ajman, and goods we store are held in Dubai. Send the address and the building type, and we will confirm coverage before you commit to anything.",
       ],
     },
     {
@@ -133,7 +131,7 @@ export const UAE_HUB: SiloPageContent = {
       kind: "prose",
       h2: "Storage in the middle of a move",
       paras: [
-        "Storage is billed monthly on the space your goods occupy, with no lock-in, so a handover that slips costs the extra weeks and nothing else. Goods are held in whichever of our warehouses is nearest to where they were collected.",
+        "Storage is billed monthly on the space your goods occupy, with no lock-in, so a handover that slips costs the extra weeks and nothing else. Goods are held in our warehouse in Dubai.",
         "You can read how the storage side works in [self storage in Dubai](/self-storage-dubai), and the services pages for [personal storage](/personal-storage-dubai) and [business storage](/business-storage-dubai) cover what you can store.",
       ],
     },
@@ -141,11 +139,11 @@ export const UAE_HUB: SiloPageContent = {
   faqs: [
     {
       q: "Do you move across all the emirates?",
-      a: "Yes. We have warehouses in Dubai, Sharjah and Ajman, and we collect from Abu Dhabi, Al Ain and the Northern Emirates with storage at the nearest facility. Each emirate page says exactly how.",
+      a: "Yes. We collect from every emirate and store in our warehouse in Dubai. Each emirate page says exactly how.",
     },
     {
       q: "Where are my goods stored?",
-      a: "In Dubai, Sharjah and Ajman, in the warehouse in the emirate where they were collected. From Abu Dhabi, Al Ain and the Northern Emirates they go to the nearest of those three.",
+      a: "In our warehouse in DIP-1, Dubai, wherever they were collected.",
     },
     {
       q: "Can you move me from one emirate to another?",
@@ -175,26 +173,26 @@ export const SHARJAH_HUB: SiloPageContent = {
   path: "/moving-storage-sharjah",
   crumb: "Movers Sharjah",
   navLabel: "Movers in Sharjah",
-  navBlurb: "Packing, moving and local storage in Sharjah.",
-  title: "Movers and Packers in Sharjah | Moving With Local Storage",
+  navBlurb: "Packing, moving and storage for Sharjah.",
+  title: "Movers and Packers in Sharjah | Moving and Storage",
   description:
-    "Movers and packers in Sharjah with a warehouse in the emirate. We pack and move from fifteen districts, and goods collected in Sharjah are stored in Sharjah.",
+    "Movers and packers in Sharjah. We pack and move from fifteen districts, and goods that need storing are kept in our Dubai warehouse.",
   keywords:
     "movers in sharjah, movers and packers in sharjah, moving companies in sharjah, sharjah movers, packers and movers sharjah, moving company sharjah",
   ogTitle: "Movers and Packers in Sharjah",
-  h1: "Movers in Sharjah: Pack, Move and Store Locally",
+  h1: "Movers in Sharjah: Pack, Move and Store",
   introH2: "Moving in Sharjah, in brief",
   hero: [
-    "Movers and packers in Sharjah have one advantage over most moving companies that work across the emirates: we operate a warehouse in Sharjah, so what we collect in the emirate stays in the emirate. We pack, wrap, move and store from fifteen districts, as part of [moving and storage across the UAE](/moving-storage-uae), and for the Dubai side of a move see [moving and storage in Dubai](/moving-storage-dubai).",
+    "Movers and packers in Sharjah who also store can cover the gap when your two lease dates do not meet. We pack, wrap, move and store from fifteen districts, as part of [moving and storage across the UAE](/moving-storage-uae), and for the Dubai side of a move see [moving and storage in Dubai](/moving-storage-dubai).",
     "This page is for anyone moving into, out of or within Sharjah. It covers how the districts differ, why so many Sharjah moves end in Dubai, how to use storage to cover the gap between two leases, and how to compare moving companies in Sharjah on the same footing.",
     "The usual difficulty is not distance, it is the building: older central blocks with narrow access, towers with booked lifts, and villas with gates.",
   ],
   sections: [
     {
       kind: "prose",
-      h2: "Why a Sharjah warehouse matters",
+      h2: "Where stored goods are kept",
       paras: [
-        "When a moving company holds your goods in a warehouse in another emirate, every retrieval is a long drive and every gap in your dates is a longer one. Ours is in Sharjah, so goods collected here are stored here and come back to a Sharjah address without crossing the emirate line twice.",
+        "We do not have a warehouse in Sharjah. Goods that need storing are taken to our warehouse in DIP-1, Dubai, and delivered back to the address you give.",
         "The same crew that wraps your furniture carries it out, and a barcoded inventory travels with it to the warehouse, so what is held and where is a list you can ask for. Storage is billed monthly on the space your goods occupy, with no lock-in.",
       ],
     },
@@ -238,7 +236,7 @@ export const SHARJAH_HUB: SiloPageContent = {
         { h: "Get a written quote", p: "Itemised, with a video walkthrough or a visit for anything larger than a flat." },
         { h: "We book the building", p: "The service lift and any move permit, or the gate registration for a community, inside the window the building allows." },
         { h: "Wrap, load and move", p: "Furniture wrapped at your door, with what comes apart taken apart and labelled, all recorded in a barcoded inventory." },
-        { h: "Deliver or store", p: "To the new address, or into our Sharjah warehouse until it is ready." },
+        { h: "Deliver or store", p: "To the new address, or into our Dubai warehouse until it is ready." },
       ],
     },
     {
@@ -261,7 +259,7 @@ export const SHARJAH_HUB: SiloPageContent = {
   faqs: [
     {
       q: "Do you have a warehouse in Sharjah?",
-      a: "Yes. Goods collected in Sharjah are stored in Sharjah rather than driven to Dubai and back. We run the collection service too, so the crew comes to your address.",
+      a: "No. Our one warehouse is in DIP-1, Dubai. The crew comes to your address in Sharjah, and goods that need storing are kept in Dubai.",
     },
     {
       q: "Which parts of Sharjah do you cover?",
@@ -301,17 +299,17 @@ export const SILO8_PAGES: SiloPageContent[] = [
     path: "/moving-storage-sharjah/furniture-movers",
     crumb: "Furniture Movers",
     navLabel: "Furniture moving",
-    navBlurb: "A few big pieces or a whole home's furniture, wrapped and stored locally.",
-    title: "Furniture Movers in Sharjah | Wrapped, Moved, Stored Locally",
+    navBlurb: "A few big pieces or a whole home's furniture, wrapped, moved and stored.",
+    title: "Furniture Movers in Sharjah | Wrapped, Moved, Stored",
     description:
-      "Furniture movers in Sharjah for a few pieces or a whole home. We wrap, take apart, carry and move, and store furniture in our Sharjah warehouse between addresses.",
+      "Furniture movers in Sharjah for a few pieces or a whole home. We wrap, take apart, carry and move, and store furniture in our Dubai warehouse between addresses.",
     keywords:
       "furniture movers sharjah, furniture movers in sharjah, furniture moving sharjah, move furniture sharjah, furniture removals sharjah",
     ogTitle: "Furniture Movers in Sharjah",
     h1: "Furniture Movers in Sharjah: Wrapped and Moved",
     introH2: "Moving furniture in Sharjah, in brief",
     hero: [
-      "Furniture movers in Sharjah are hired for two quite different jobs: a few large pieces going to another address, or a home's whole furniture going into storage until the next place is ready. This is the furniture end of [movers and packers in Sharjah](/moving-storage-sharjah), and because we have a warehouse in the emirate, furniture put into storage stays in Sharjah.",
+      "Furniture movers in Sharjah are hired for two quite different jobs: a few large pieces going to another address, or a home's whole furniture going into storage until the next place is ready. This is the furniture end of [movers and packers in Sharjah](/moving-storage-sharjah), and furniture put into storage is kept in our warehouse in Dubai.",
       "We wrap every piece at your door, take apart what is built to come apart, carry it out and move it on, with a barcoded inventory throughout. Furniture wrapping is part of every collection.",
       "If you have furniture to move and not a home's worth of boxes, quote the pieces, not the rooms. It is how a furniture job is priced fairly.",
     ],
@@ -360,7 +358,7 @@ export const SILO8_PAGES: SiloPageContent[] = [
         kind: "prose",
         h2: "Furniture in storage between homes",
         paras: [
-          "If furniture is going into storage, it travels with its barcoded inventory to our Sharjah warehouse and is held there, billed monthly on the space used with no lock-in. When the next home is ready, pieces come out in the order you need them, and the inventory shows exactly what is where.",
+          "If furniture is going into storage, it travels with its barcoded inventory to our Dubai warehouse and is held there, billed monthly on the space used with no lock-in. When the next home is ready, pieces come out in the order you need them, and the inventory shows exactly what is where.",
           "Because the same company wraps, carries and stores, there is one list and one number to call. The storage side of Sharjah is described on our [Sharjah locations page](/locations/sharjah).",
         ],
       },
@@ -369,7 +367,7 @@ export const SILO8_PAGES: SiloPageContent[] = [
         h2: "Moving furniture from Sharjah to Dubai",
         paras: [
           "Sharjah to Dubai is the most common route out of the emirate, and the road is the main variable. We plan the start time around the traffic direction, since a mid-morning start is easier than a peak-hour one, and tell you the window in the written quote.",
-          "If the Dubai flat is not ready, furniture goes into our Sharjah warehouse until it is, and is delivered when the date is fixed. If it is ready, goods go straight across, and the inventory is checked off at the other end.",
+          "If the Dubai flat is not ready, furniture goes into our Dubai warehouse until it is, and is delivered when the date is fixed. If it is ready, goods go straight across, and the inventory is checked off at the other end.",
         ],
       },
       {
@@ -395,7 +393,7 @@ export const SILO8_PAGES: SiloPageContent[] = [
       },
       {
         q: "Can furniture be stored in Sharjah?",
-        a: "Yes. We have a warehouse in Sharjah, so furniture collected here is stored here, under a barcoded inventory, billed monthly on the space used with no lock-in.",
+        a: "Not in Sharjah. Our warehouse is in Dubai. Furniture collected in Sharjah is stored there under a barcoded inventory, billed monthly on the space used with no lock-in.",
       },
       {
         q: "Do you take furniture apart and rebuild it?",
@@ -432,7 +430,7 @@ export const SILO8_PAGES: SiloPageContent[] = [
     navBlurb: "Flats, villas and townhouses across Sharjah, planned around the building.",
     title: "House Movers in Sharjah | Flats, Villas, Whole-Home Moves",
     description:
-      "House movers in Sharjah for flats, villas and townhouses. We plan around the building, wrap at your door and store goods in our Sharjah warehouse if dates slip.",
+      "House movers in Sharjah for flats, villas and townhouses. We plan around the building, wrap at your door and store goods in our Dubai warehouse if dates slip.",
     keywords:
       "house movers in sharjah, house movers sharjah, home movers sharjah, house shifting sharjah, house moving sharjah, villa movers sharjah",
     ogTitle: "House Movers in Sharjah",
@@ -440,7 +438,7 @@ export const SILO8_PAGES: SiloPageContent[] = [
     introH2: "Moving a home in Sharjah, in brief",
     hero: [
       "House movers in Sharjah work across a mix of homes: towers on the Corniche, family flats around the lagoon, older buildings in the dense centre, and villas inland. This is the household end of [movers and packers in Sharjah](/moving-storage-sharjah), and it is organised by building, because the building, not the distance, decides the job.",
-      "We wrap and pack at your door, take apart what comes apart, collect and move, and, when your dates do not meet, store in our Sharjah warehouse under a barcoded inventory.",
+      "We wrap and pack at your door, take apart what comes apart, collect and move, and, when your dates do not meet, store in our Dubai warehouse under a barcoded inventory.",
       "If you are moving to Dubai, say so when you ask for a quote. It is the most common move out of Sharjah, and we plan the day around the road.",
     ],
     sections: [
@@ -491,7 +489,7 @@ export const SILO8_PAGES: SiloPageContent[] = [
           { h: "Get a written quote", p: "Itemised, with a video walkthrough or a visit for anything larger than a flat." },
           { h: "We book access", p: "Lift and permit for towers, gate registration for villas, and a carrying plan for older buildings." },
           { h: "Wrap and collect", p: "Furniture wrapped at your door, wrapping being part of every collection." },
-          { h: "Deliver or store", p: "To your next address, or into our Sharjah warehouse until it is ready, billed monthly with no lock-in." },
+          { h: "Deliver or store", p: "To your next address, or into our Dubai warehouse until it is ready, billed monthly with no lock-in." },
         ],
       },
       {
@@ -499,7 +497,7 @@ export const SILO8_PAGES: SiloPageContent[] = [
         h2: "Moving into Sharjah",
         paras: [
           "Not every Sharjah move is a departure. People arrive too, often for a job, a school or a lower rent, and they bring a home's worth of belongings to a district they may not know. Tell us the building you are moving into, its floor and any move procedure, so the lift or gate is arranged before the crew arrives.",
-          "If your furniture is coming from another emirate and the flat is not ready, we can hold everything in our Sharjah warehouse and deliver on the day the keys are handed over.",
+          "If your furniture is coming from another emirate and the flat is not ready, we can hold everything in our Dubai warehouse and deliver on the day the keys are handed over.",
         ],
       },
       {
@@ -514,7 +512,7 @@ export const SILO8_PAGES: SiloPageContent[] = [
         h2: "What a Sharjah house move looks like on the day",
         paras: [
           "A crew arrives at the booked window, with the lift or gate already arranged. Rooms are cleared one at a time, furniture is wrapped at the door, and cartons are carried to the vehicle in an order that keeps the loading stable. Each piece is recorded in the inventory as it goes.",
-          "At the other end, the order reverses: beds first, then the main living areas, then cartons by room, with anything taken apart rebuilt before the crew leaves. If something is going into storage instead, it goes to our Sharjah warehouse under the same list, and is ready to be called back when you are.",
+          "At the other end, the order reverses: beds first, then the main living areas, then cartons by room, with anything taken apart rebuilt before the crew leaves. If something is going into storage instead, it goes to our Dubai warehouse under the same list, and is ready to be called back when you are.",
         ],
       },
     ],
@@ -529,7 +527,7 @@ export const SILO8_PAGES: SiloPageContent[] = [
       },
       {
         q: "What if my new place is not ready?",
-        a: "Goods go into our Sharjah warehouse under a barcoded inventory, billed monthly on the space used with no lock-in, and are delivered when you are ready.",
+        a: "Goods go into our Dubai warehouse under a barcoded inventory, billed monthly on the space used with no lock-in, and are delivered when you are ready.",
       },
       {
         q: "Can you move me from Sharjah to Dubai?",
@@ -571,7 +569,7 @@ export const SILO8_PAGES: SiloPageContent[] = [
     hero: [
       "The best movers in Sharjah and the cheapest movers in Sharjah are often the same company on a good day and different companies on a bad one, and you cannot tell which from the headline price. A quote tells you the cost of a scope, and two quotes with different scopes cannot be compared. This guide, part of [movers and packers in Sharjah](/moving-storage-sharjah), shows how to compare them fairly.",
       "We do not publish a price list, because a number without the facts behind it would mislead you. What we can show is every factor that sets a quote, so each appears as a line you can read.",
-      "Our model is simple: transport and storage are priced as separate lines, and storage in Sharjah stays in Sharjah.",
+      "Our model is simple: transport and storage are priced as separate lines, and stored goods are kept in our Dubai warehouse.",
     ],
     sections: [
       {
@@ -624,7 +622,7 @@ export const SILO8_PAGES: SiloPageContent[] = [
         kind: "prose",
         h2: "How our Sharjah quote is built",
         paras: [
-          "Transport is the collection and delivery, quoted and confirmed before anything is booked. If goods are held, storage is the second line: billed monthly on the space your goods occupy, with no lock-in, in our Sharjah warehouse. Showing the two separately lets you see transport once and storage grow or shrink with your dates.",
+          "Transport is the collection and delivery, quoted and confirmed before anything is booked. If goods are held, storage is the second line: billed monthly on the space your goods occupy, with no lock-in, in our Dubai warehouse. Showing the two separately lets you see transport once and storage grow or shrink with your dates.",
           "If you are comparing us with another company, send us their scope and we will quote the same one, so the two numbers describe the same job.",
         ],
       },
@@ -694,26 +692,26 @@ export const AJMAN_HUB: SiloPageContent = {
   path: "/moving-storage-ajman",
   crumb: "Movers Ajman",
   navLabel: "Movers in Ajman",
-  navBlurb: "Packing, moving and local storage in Ajman.",
-  title: "Movers and Packers in Ajman | Moving With Local Storage",
+  navBlurb: "Packing, moving and storage for Ajman.",
+  title: "Movers and Packers in Ajman | Moving and Storage",
   description:
-    "Movers and packers in Ajman with a warehouse in the emirate. We pack and move from twelve districts, and goods collected in Ajman are stored in Ajman.",
+    "Movers and packers in Ajman. We pack and move from twelve districts, and goods that need storing are kept in our Dubai warehouse.",
   keywords:
     "movers in ajman, movers and packers in ajman, best movers in ajman, furniture movers ajman, furniture movers in ajman, packers and movers ajman, ajman movers",
   ogTitle: "Movers and Packers in Ajman",
-  h1: "Movers in Ajman: Packed, Moved and Stored Locally",
+  h1: "Movers in Ajman: Packed, Moved and Stored",
   introH2: "Moving in Ajman, in brief",
   hero: [
-    "Movers and packers in Ajman serve a city where many people live and work somewhere else, so a lot of moves are into or out of the emirate for a job in Dubai or Sharjah. We operate a warehouse in Ajman, so what we collect here is stored here. It is part of [moving and storage across the UAE](/moving-storage-uae), and for Dubai see [moving and storage in Dubai](/moving-storage-dubai).",
+    "Movers and packers in Ajman serve a city where many people live and work somewhere else, so a lot of moves are into or out of the emirate for a job in Dubai or Sharjah. We do not have a warehouse in Ajman, so goods that need storing are kept in our warehouse in Dubai. It is part of [moving and storage across the UAE](/moving-storage-uae), and for Dubai see [moving and storage in Dubai](/moving-storage-dubai).",
     "We pack, wrap, move and store from twelve Ajman districts. This page explains how the districts differ, what to plan for in a tower, a villa compound or an industrial unit, how to choose a mover, and what to do when two lease dates do not meet.",
     "The usual surprise is not distance. It is the building: dense towers with booked lifts, older blocks with tight streets, and compounds with a gate procedure.",
   ],
   sections: [
     {
       kind: "prose",
-      h2: "A warehouse in Ajman",
+      h2: "Where stored goods are kept",
       paras: [
-        "When a moving company stores your goods in another emirate, every retrieval is a long drive. Ours is in Ajman, so goods collected here are held here and come back to an Ajman address without a round trip across the emirate line.",
+        "We do not have a warehouse in Ajman. Goods that need storing are taken to our warehouse in DIP-1, Dubai, and delivered back to the address you give.",
         "The same crew that wraps your furniture carries it out, and a barcoded inventory goes with it to the warehouse. Storage is billed monthly on the space your goods occupy, with no lock-in, so a handover that slips costs the extra weeks only.",
       ],
     },
@@ -760,7 +758,7 @@ export const AJMAN_HUB: SiloPageContent = {
         { h: "Get a written quote", p: "Itemised, with a video walkthrough or a visit for anything larger than a flat." },
         { h: "We book access", p: "The service lift and any permit, or gate registration for a compound." },
         { h: "Wrap, load and move", p: "Furniture wrapped at your door, with what comes apart taken apart and labelled." },
-        { h: "Deliver or store", p: "To the new address, or into our Ajman warehouse until it is ready." },
+        { h: "Deliver or store", p: "To the new address, or into our Dubai warehouse until it is ready." },
       ],
     },
     {
@@ -768,7 +766,7 @@ export const AJMAN_HUB: SiloPageContent = {
       h2: "Moving into Ajman from Dubai or Sharjah",
       paras: [
         "Many Ajman moves are arrivals, from households leaving Dubai or Sharjah for lower rent and keeping a commute. Tell us the building you are moving into, its floor and any move procedure, so the lift, permit or gate is arranged before the crew arrives.",
-        "If your lease in Dubai or Sharjah ends before your Ajman home is ready, everything goes into storage on the day and comes out when it is. Our Ajman warehouse holds goods that are being delivered here, as well as goods collected here.",
+        "If your lease in Dubai or Sharjah ends before your Ajman home is ready, everything goes into storage on the day and comes out when it is. Our Dubai warehouse holds goods that are being delivered to Ajman, as well as goods collected there.",
       ],
     },
     {
@@ -782,7 +780,7 @@ export const AJMAN_HUB: SiloPageContent = {
   faqs: [
     {
       q: "Do you have a warehouse in Ajman?",
-      a: "Yes. Goods collected in Ajman are stored in Ajman rather than driven to Dubai and back. We run the collection service as well, so the crew comes to your address.",
+      a: "No. Our one warehouse is in DIP-1, Dubai. The crew comes to your address in Ajman, and goods that need storing are kept in Dubai.",
     },
     {
       q: "Which parts of Ajman do you cover?",
@@ -816,17 +814,17 @@ export const RAK_HUB: SiloPageContent = {
   path: "/moving-storage-ras-al-khaimah",
   crumb: "Movers Ras Al Khaimah",
   navLabel: "Movers in Ras Al Khaimah",
-  navBlurb: "Collection and moving from Ras Al Khaimah, with storage at our nearest facility.",
+  navBlurb: "Collection and moving from Ras Al Khaimah, with storage at our Dubai warehouse.",
   title: "Movers in Ras Al Khaimah | Packing and Collection Service",
   description:
-    "Movers in Ras Al Khaimah, and movers and packers: we collect from your RAK address, wrap and load, and store at our nearest facility. Pay for the space used.",
+    "Movers in Ras Al Khaimah, and movers and packers: we collect from your RAK address, wrap and load, and store at our Dubai warehouse. Pay for the space used.",
   keywords:
     "movers in ras al khaimah, movers and packers in ras al khaimah, movers and packers ras al khaimah, moving companies in ras al khaimah, rak movers",
   ogTitle: "Movers and Packers in Ras Al Khaimah",
   h1: "Movers in Ras Al Khaimah: We Come to You",
   introH2: "Moving from Ras Al Khaimah, in brief",
   hero: [
-    "Movers and packers in Ras Al Khaimah are not all alike, and one fact decides what you can expect from us: we collect from your RAK address, but we do not have a warehouse in the emirate, so goods are stored at our nearest facility, in Dubai, Sharjah or Ajman. It is the Ras Al Khaimah end of [moving and storage across the UAE](/moving-storage-uae), and we would rather say that now than after you have booked.",
+    "Movers and packers in Ras Al Khaimah are not all alike, and one fact decides what you can expect from us: we collect from your RAK address, but we do not have a warehouse in the emirate, so goods are stored at our warehouse in Dubai. It is the Ras Al Khaimah end of [moving and storage across the UAE](/moving-storage-uae), and we would rather say that now than after you have booked.",
     "What it means in practice is a collection service. The crew comes to your address across RAK, wraps and loads, and takes your goods onward, to your next home in another emirate or into storage until it is ready, with one barcoded inventory throughout.",
     "This page covers what we do from RAK, where we are not the right fit, how the districts differ, and what to expect on timing.",
   ],
@@ -835,7 +833,7 @@ export const RAK_HUB: SiloPageContent = {
       kind: "prose",
       h2: "What we do in Ras Al Khaimah, and where a specialist fits better",
       paras: [
-        "We collect, wrap, take apart what comes apart, carry out and transport. From there your goods go to a new address in another emirate, or into storage at our nearest warehouse until your dates line up. Furniture wrapping is part of every collection.",
+        "We collect, wrap, take apart what comes apart, carry out and transport. From there your goods go to a new address in another emirate, or into storage at our Dubai warehouse until your dates line up. Furniture wrapping is part of every collection.",
         "We do not run a Ras Al Khaimah warehouse, and we do not publish a straight removal between two RAK addresses with no storage or other emirate involved. If that is what you need, send both addresses and say so. We will tell you plainly whether it is a job we take, rather than let you find out after you have booked.",
         "Where we fit well is the household or business that needs things out of a RAK property on a fixed date, held safely, and delivered when a new place exists.",
       ],
@@ -856,7 +854,7 @@ export const RAK_HUB: SiloPageContent = {
       kind: "prose",
       h2: "Timing from Ras Al Khaimah",
       paras: [
-        "Ras Al Khaimah is a longer drive from our warehouses than any district in Dubai, Sharjah or Ajman, so retrieval takes longer than the quick turnaround we quote inside Dubai. Tell us at booking if you expect to need things back regularly, and we will be realistic about timings rather than optimistic.",
+        "Ras Al Khaimah is a longer drive from our warehouse than any district in Dubai, so retrieval takes longer than the quick turnaround we quote inside Dubai. Tell us at booking if you expect to need things back regularly, and we will be realistic about timings rather than optimistic.",
         "For a one-way move, the drive is simply part of the day. We plan the start time around the road, and give you the schedule in the written quote.",
       ],
     },
@@ -880,7 +878,7 @@ export const RAK_HUB: SiloPageContent = {
         { h: "Get a written quote", p: "A video walkthrough or a visit for anything larger than a flat. Transport is quoted separately and confirmed before anything is booked." },
         { h: "We book access", p: "The lift and any permit, or community access, inside the window allowed." },
         { h: "Wrap and collect", p: "Furniture wrapped at your door, with a barcoded inventory." },
-        { h: "Deliver or store", p: "To your next address in another emirate, or into storage at our nearest facility, billed monthly with no lock-in." },
+        { h: "Deliver or store", p: "To your next address in another emirate, or into storage at our Dubai warehouse, billed monthly with no lock-in." },
       ],
     },
     {
@@ -903,7 +901,7 @@ export const RAK_HUB: SiloPageContent = {
   faqs: [
     {
       q: "Do you have a warehouse in Ras Al Khaimah?",
-      a: "No. Ras Al Khaimah is a collection service for us. We operate warehouses in Dubai, Sharjah and Ajman, and goods collected in RAK go to the nearest.",
+      a: "No. Ras Al Khaimah is a collection service for us. Our one warehouse is in Dubai, and goods collected in RAK are stored there.",
     },
     {
       q: "Can you move me out of Ras Al Khaimah?",
@@ -937,18 +935,18 @@ export const ALAIN_HUB: SiloPageContent = {
   path: "/moving-storage-al-ain",
   crumb: "Movers Al Ain",
   navLabel: "Movers in Al Ain",
-  navBlurb: "Villa moves and collection from Al Ain, with storage at our nearest facility.",
+  navBlurb: "Villa moves and collection from Al Ain, with storage at our Dubai warehouse.",
   title: "Movers in Al Ain | Villa Moves, Packing and Storage",
   description:
-    "Movers in Al Ain, and movers and packers for villas, garages and outbuildings. We collect from your address, wrap and load, and store at our nearest facility.",
+    "Movers in Al Ain, and movers and packers for villas, garages and outbuildings. We collect from your address, wrap and load, and store at our Dubai warehouse.",
   keywords:
     "movers in al ain, movers and packers in al ain, al ain movers, villa movers al ain, moving company al ain, packers and movers al ain",
   ogTitle: "Movers and Packers in Al Ain",
   h1: "Movers in Al Ain: Villas, Garages, Storage",
   introH2: "Moving from Al Ain, in brief",
   hero: [
-    "Movers and packers in Al Ain handle a city of villas rather than towers, which changes the job: collections are large, driveway-access moves with the garage and outbuildings carrying much of the volume. We collect from your Al Ain address and store at our nearest facility. It is the Al Ain end of [moving and storage across the UAE](/moving-storage-uae).",
-    "One thing is worth saying first, because it affects what we can promise: we do not have a warehouse in Al Ain, so goods collected here are stored in Dubai, Sharjah or Ajman. We collect, wrap, load and move; we do not run an Al Ain yard.",
+    "Movers and packers in Al Ain handle a city of villas rather than towers, which changes the job: collections are large, driveway-access moves with the garage and outbuildings carrying much of the volume. We collect from your Al Ain address and store at our Dubai warehouse. It is the Al Ain end of [moving and storage across the UAE](/moving-storage-uae).",
+    "One thing is worth saying first, because it affects what we can promise: we do not have a warehouse in Al Ain, so goods collected here are stored in Dubai. We collect, wrap, load and move; we do not run an Al Ain yard.",
     "This page covers what we do from Al Ain, how a villa move differs, the university calendar that shapes demand, and where a specialist fits better.",
   ],
   sections: [
@@ -1008,7 +1006,7 @@ export const ALAIN_HUB: SiloPageContent = {
         { h: "Survey", p: "A video walkthrough or a visit, with the garage and outbuildings counted." },
         { h: "Quote", p: "Written and itemised. Transport is quoted separately and confirmed before anything is booked." },
         { h: "Wrap and collect", p: "Furniture wrapped at your door, with a barcoded inventory." },
-        { h: "Deliver or store", p: "To your next address in another emirate, or into storage at our nearest facility, billed monthly with no lock-in." },
+        { h: "Deliver or store", p: "To your next address in another emirate, or into storage at our Dubai warehouse, billed monthly with no lock-in." },
       ],
     },
     {
@@ -1031,7 +1029,7 @@ export const ALAIN_HUB: SiloPageContent = {
   faqs: [
     {
       q: "Do you have a warehouse in Al Ain?",
-      a: "No. Al Ain is a collection service for us. We operate warehouses in Dubai, Sharjah and Ajman, and goods collected in Al Ain go to the nearest.",
+      a: "No. Al Ain is a collection service for us. Our one warehouse is in Dubai, and goods collected in Al Ain are stored there.",
     },
     {
       q: "Can you move a whole villa from Al Ain?",
@@ -1068,14 +1066,14 @@ export const FUJAIRAH_HUB: SiloPageContent = {
   navBlurb: "Collection and moving from Fujairah and the east coast.",
   title: "Movers in Fujairah | East Coast Collection and Storage",
   description:
-    "Movers in Fujairah, and movers and packers for the east coast: we collect from Fujairah City and Dibba, wrap and load, and store at our nearest facility.",
+    "Movers in Fujairah, and movers and packers for the east coast: we collect from Fujairah City and Dibba, wrap and load, and store at our Dubai warehouse.",
   keywords:
     "movers in fujairah, movers and packers in fujairah, fujairah movers, moving company fujairah, best movers fujairah, east coast movers uae",
   ogTitle: "Movers in Fujairah",
   h1: "Movers in Fujairah: Packed and Collected",
   introH2: "Moving from Fujairah, in brief",
   hero: [
-    "Movers in Fujairah work on the other side of the Hajar mountains from the rest of the country, and that one fact shapes everything about a move from here. We collect from Fujairah City, Dibba and the east coast, but we do not have a warehouse in Fujairah, so goods are stored at our nearest facility, in Dubai, Sharjah or Ajman. It is the Fujairah end of [moving and storage across the UAE](/moving-storage-uae), and we say that now rather than after you have booked.",
+    "Movers in Fujairah work on the other side of the Hajar mountains from the rest of the country, and that one fact shapes everything about a move from here. We collect from Fujairah City, Dibba and the east coast, but we do not have a warehouse in Fujairah, so goods are stored at our warehouse in Dubai. It is the Fujairah end of [moving and storage across the UAE](/moving-storage-uae), and we say that now rather than after you have booked.",
     "In practice this is a collection service. The crew comes to your address, wraps and loads, and takes your goods onward, to a new home in another emirate or into storage until it is ready, with one barcoded inventory throughout.",
     "This page covers what we do from Fujairah, how the mountain drive changes the planning, where we are not the right fit, and how to prepare.",
   ],
@@ -1084,7 +1082,7 @@ export const FUJAIRAH_HUB: SiloPageContent = {
       kind: "prose",
       h2: "What we do in Fujairah, and where a specialist fits better",
       paras: [
-        "We collect, wrap, take apart what comes apart, carry out and transport. From there your goods go to a new address in another emirate, or into storage at our nearest warehouse until your dates line up. Furniture wrapping is part of every collection.",
+        "We collect, wrap, take apart what comes apart, carry out and transport. From there your goods go to a new address in another emirate, or into storage at our Dubai warehouse until your dates line up. Furniture wrapping is part of every collection.",
         "We do not run a Fujairah warehouse, and we do not publish a straight removal between two Fujairah addresses with no storage or other emirate involved. If that is your move, send both addresses and say so, and we will tell you plainly whether it is a job we take.",
         "Where we fit well is the household that needs its things out of a Fujairah or east-coast property on a fixed date, held safely, and delivered when a new place exists.",
       ],
@@ -1128,14 +1126,14 @@ export const FUJAIRAH_HUB: SiloPageContent = {
         { h: "Get a written quote", p: "A video walkthrough or a visit for anything larger than a flat. Transport is quoted separately and confirmed before anything is booked." },
         { h: "We plan the round trip", p: "The collection is scheduled as a full day with the road in mind, and the plan is in the written quote." },
         { h: "Wrap and collect", p: "Furniture wrapped at your door, with a barcoded inventory." },
-        { h: "Deliver or store", p: "To your next address in another emirate, or into storage at our nearest facility, billed monthly with no lock-in." },
+        { h: "Deliver or store", p: "To your next address in another emirate, or into storage at our Dubai warehouse, billed monthly with no lock-in." },
       ],
     },
   ],
   faqs: [
     {
       q: "Do you have a warehouse in Fujairah?",
-      a: "No. Fujairah is a collection service for us. We operate warehouses in Dubai, Sharjah and Ajman, and goods collected on the east coast go to the nearest.",
+      a: "No. Fujairah is a collection service for us. Our one warehouse is in Dubai, and goods collected on the east coast are stored there.",
     },
     {
       q: "How much notice do you need for a Fujairah collection?",

@@ -67,10 +67,10 @@ function generateImprovedContent(title, category) {
 <p>We offer a diverse range of storage solutions tailored to different business requirements:</p>
 
 <h3>Document Storage and Management</h3>
-<p>Secure, climate-controlled storage for important business documents, contracts, and archives. Our facilities ensure compliance with legal retention requirements while providing easy retrieval when needed.</p>
+<p>Secure, climate-controlled storage for important business documents, contracts, and archives. Our warehouse ensures compliance with legal retention requirements while providing easy retrieval when needed.</p>
 
 <h3>Inventory Storage</h3>
-<p>Flexible warehouse space for excess inventory, seasonal stock, or e-commerce fulfillment. Our facilities support businesses of all sizes with scalable storage options.</p>
+<p>Flexible warehouse space for excess inventory, seasonal stock, or e-commerce fulfillment. Our warehouse supports businesses of all sizes with scalable storage options.</p>
 
 <h3>Equipment and Machinery Storage</h3>
 <p>Specialized storage for business equipment, tools, and machinery with proper ventilation and security measures to protect your valuable assets.</p>
@@ -103,7 +103,7 @@ function generateImprovedContent(title, category) {
   <li><strong>Consultation:</strong> Free assessment of your business storage needs</li>
   <li><strong>Customization:</strong> Tailored storage plan based on your requirements</li>
   <li><strong>Transportation:</strong> Professional pickup and delivery services</li>
-  <li><strong>Storage:</strong> Secure, climate-controlled storage in our facilities</li>
+  <li><strong>Storage:</strong> Secure, climate-controlled storage in our warehouse</li>
   <li><strong>Management:</strong> Online inventory tracking and easy retrieval system</li>
 </ol>
 
@@ -240,7 +240,7 @@ function generateImprovedContent(title, category) {
   <li><strong>Contact Us:</strong> Call +971505773388 for a free consultation</li>
   <li><strong>Choose Your Unit:</strong> Select from various sizes based on your needs</li>
   <li><strong>Door-to-door Pickup:</strong> We collect your items from your door</li>
-  <li><strong>Secure Storage:</strong> Your belongings are stored safely in our facilities</li>
+  <li><strong>Secure Storage:</strong> Your belongings are stored safely in our warehouse</li>
   <li><strong>Easy Access:</strong> Retrieve items whenever you need them</li>
 </ol>
 

@@ -9,7 +9,7 @@ import type { SiloPageContent } from "./types"
  * five silo-6 siblings. See silo5-head.ts for the sister page.
  *
  * SCOPE HONESTY (silo6.ts header): Abu Dhabi is a COLLECTION service. There is no
- * Abu Dhabi warehouse; goods are stored at our nearest facility, in Dubai, and we
+ * Abu Dhabi warehouse; goods are stored at our warehouse in Dubai, and we
  * do not publish a straight removal between two Abu Dhabi addresses. The brief
  * this was written from said otherwise in three places ("across Khalifa City, from
  * the island to Yas", "store your belongings in Abu Dhabi", a 16-district list);
@@ -37,7 +37,7 @@ export const SILO6_HEAD_PAGES: SiloPageContent[] = [
     introH2: "One team from packing to storage",
     hero: [
       "Whether you're leaving Abu Dhabi for Dubai or another emirate, or your new place isn't ready yet, SafeStorage handles the full job: packing, dismantling, transport, reassembly and storage. One team, one quote and one point of contact from start to finish. It is the Abu Dhabi side of our [movers and packers in Abu Dhabi](/moving-storage-abu-dhabi) service.",
-      "Worth saying first: Abu Dhabi is a collection service for us. We collect and pack at your address, and anything that needs holding is stored at our nearest facility, in Dubai.",
+      "Worth saying first: Abu Dhabi is a collection service for us. We collect and pack at your address, and anything that needs holding is stored at our warehouse in Dubai.",
     ],
     sections: [
       {
@@ -145,7 +145,7 @@ export const SILO6_HEAD_PAGES: SiloPageContent[] = [
       },
       {
         q: "Can you store my belongings from Abu Dhabi?",
-        a: "Yes. We collect from your address and store part or all of your items at our nearest facility, in Dubai, then deliver them when you're ready. We don't run an Abu Dhabi warehouse.",
+        a: "Yes. We collect from your address and store part or all of your items at our warehouse in Dubai, then deliver them when you're ready. We don't run an Abu Dhabi warehouse.",
       },
       {
         q: "How early should I book?",

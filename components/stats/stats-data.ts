@@ -21,11 +21,6 @@ export const companyStats = {
       label: "Corporate Clients",
       icon: "building",
     },
-    {
-      value: "35+",
-      label: "Secured Warehouses",
-      icon: "warehouse",
-    },
   ],
   corporateClients: "500+",
   googleReviews: "5000+",

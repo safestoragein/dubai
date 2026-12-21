@@ -1,4 +1,4 @@
-import { FACILITY_BY_KEY } from "@/lib/facilities"
+import { SCHEMA_FACILITY } from "@/lib/facilities"
 
 /**
  * Arabic emirate + area registry for /ar.
@@ -11,9 +11,9 @@ import { FACILITY_BY_KEY } from "@/lib/facilities"
  *
  * FACILITY CLAIMS
  * ---------------
- * `hasFacility` is read from lib/facilities.ts, never hard-coded here. Dubai,
- * Sharjah and Ajman have warehouses; Abu Dhabi is a COLLECTION-ONLY service area
- * and its pages must not imply otherwise.
+ * We have ONE warehouse, in Dubai (DIP-1). Sharjah, Ajman, Abu Dhabi and every
+ * other emirate are COLLECTION-ONLY service areas and their pages must not imply
+ * otherwise.
  *
  * LANGUAGE
  * --------
@@ -40,7 +40,7 @@ export type ArEmirate = {
   name: string
   nameEn: string
   /** Facility key in lib/facilities.ts, or null when collection-only. */
-  facilityKey: "dubai" | "sharjah" | "ajman" | null
+  facilityKey: "dubai" | null
   title: string
   description: string
   keywords: string
@@ -88,14 +88,8 @@ export const AR = {
   ],
 } as const
 
-/** Sentence stating where goods are kept, driven by lib/facilities.ts. */
+/** Sentence stating where goods are kept: always the one warehouse, in Dubai. */
 export function arStorageLocation(key: ArEmirate["facilityKey"], emirateAr: string): string {
-  if (!key) {
-    return `تُنقل أغراضك إلى أقرب مستودع لدينا وتُخزَّن فيه. خدمتنا في ${emirateAr} هي الاستلام والتوصيل من باب منزلك.`
-  }
-  const f = FACILITY_BY_KEY[key]
-  if (f?.address) {
-    return `تُخزَّن أغراضك في مستودعنا في ${emirateAr}، ${f.address}.`
-  }
-  return `تُخزَّن أغراضك في مستودعنا في ${emirateAr}.`
+  if (key === "dubai") return `تُخزَّن أغراضك في مستودعنا في دبي، ${SCHEMA_FACILITY.address}.`
+  return `تُنقل أغراضك إلى مستودعنا في دبي وتُخزَّن فيه. خدمتنا في ${emirateAr} هي الاستلام والتوصيل من باب منزلك.`
 }

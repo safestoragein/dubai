@@ -2,8 +2,8 @@ import type { SiloPageContent } from "./types"
 
 /**
  * Silo s14 — Storage Sharjah. Hub + three children.
- * Facts used: warehouse in Sharjah (goods collected in Sharjah are stored there),
- * no street address published, no public pricing on AE pages, retrieval normally
+ * Facts used: there is NO warehouse in Sharjah. Goods collected in Sharjah are
+ * stored in our one warehouse, DIP-1, Dubai (owner, 21 Dec 2026); no public pricing on AE pages, retrieval normally
  * 24–48 hours, archived documents need about a week's notice, we do not lease
  * warehouse units by the square metre.
  */
@@ -13,19 +13,19 @@ export const SHARJAH_STORAGE_HUB: SiloPageContent = {
   path: "/self-storage-sharjah",
   crumb: "Storage Sharjah",
   navLabel: "Self storage in Sharjah",
-  navBlurb: "Collection, storage and delivery from our Sharjah warehouse.",
+  navBlurb: "Collection, storage and delivery from your door in Sharjah.",
   title: "Self Storage in Sharjah | We Collect, Store, Deliver",
   description:
-    "Self storage in Sharjah with collection from your door. Wrapped, barcoded and held in our Sharjah warehouse, billed monthly on space used, no lock-in.",
+    "Self storage in Sharjah with collection from your door. Wrapped, barcoded and held in our Dubai warehouse, billed monthly on space used, no lock-in.",
   keywords:
     "self storage sharjah, storage in sharjah, storage units sharjah, storage sharjah, home storage sharjah, warehouse storage sharjah",
   ogTitle: "Self Storage in Sharjah",
   h1: "Self Storage in Sharjah: We Collect, Store and Deliver Back",
   introH2: "Storage in Sharjah, in brief",
   hero: [
-    "Self storage in Sharjah usually means renting a unit, driving there with a loaded car and carrying everything in yourself. Ours works the other way round: we come to your door, wrap and barcode your things, and keep them in our Sharjah warehouse until you want them back. It sits alongside our [moving and storage service in Sharjah](/moving-storage-sharjah), and the same crews do both.",
+    "Self storage in Sharjah usually means renting a unit, driving there with a loaded car and carrying everything in yourself. Ours works the other way round: we come to your door, wrap and barcode your things, and keep them in our Dubai warehouse until you want them back. It sits alongside our [moving and storage service in Sharjah](/moving-storage-sharjah), and the same crews do both.",
     "This page explains how that works for people and companies in the emirate: what we collect, how the space is billed, how retrieval happens, and which of the three kinds of storage below fits you.",
-    "Because the warehouse is in Sharjah, goods collected here stay here. Nothing is driven to Dubai and back to be stored, so a retrieval is a short trip to a Sharjah address.",
+    "We do not have a warehouse in Sharjah. Sharjah is a collection area: goods are taken to and stored in our warehouse in DIP-1, Dubai, and delivered back when you ask.",
   ],
   sections: [
     {
@@ -37,7 +37,7 @@ export const SHARJAH_STORAGE_HUB: SiloPageContent = {
         { h: "Get a free itemised quote", p: "Written, line by line, before anything is booked. We do not publish rates online, so the quote is where you see the numbers." },
         { h: "We collect and wrap at the door", p: "The crew wraps furniture where it stands, takes apart what is built to come apart and carries it out." },
         { h: "Everything is barcoded", p: "Each item is tagged and recorded in an inventory, so what is held is a list you can ask for rather than a promise." },
-        { h: "Stored, then delivered back", p: "Held in the Sharjah warehouse and brought to any address you choose, in Sharjah or beyond, when you call." },
+        { h: "Stored, then delivered back", p: "Held in our Dubai warehouse and brought to any address you choose, in Sharjah or beyond, when you call." },
       ],
     },
     {
@@ -82,7 +82,7 @@ export const SHARJAH_STORAGE_HUB: SiloPageContent = {
       h2: "Why storage in Sharjah behaves the way it does",
       paras: [
         "The emirate has a large renting population living in towers in [Al Nahda](/locations/sharjah/al-nahda) and [Al Taawun](/locations/sharjah/al-taawun), many of whom work in Dubai and change flats when a lease or a commute changes. It has a student population around [University City](/locations/sharjah/university-city) that empties twice a year, and a working economy in the [industrial areas](/locations/sharjah/industrial-areas) that needs room for stock and files.",
-        "Those three groups need the same thing for different reasons: somewhere safe and nearby to put things for a few weeks or a few years, without signing up for a space they will not fill. You can see every district we collect from on our [Sharjah locations page](/locations/sharjah).",
+        "Those three groups need the same thing for different reasons: somewhere safe to put things for a few weeks or a few years, without signing up for a space they will not fill. You can see every district we collect from on our [Sharjah locations page](/locations/sharjah).",
       ],
     },
     {
@@ -93,14 +93,14 @@ export const SHARJAH_STORAGE_HUB: SiloPageContent = {
         "Is each item barcoded and listed, so you can see what is held?",
         "Is billing monthly on space used, with no minimum term?",
         "Can you take back part of it without paying for a full release?",
-        "Is the warehouse in the same emirate as your goods?",
+        "Do you know where the warehouse holding your goods is?",
       ],
     },
   ],
   faqs: [
     {
       q: "Do you have a storage facility in Sharjah?",
-      a: "Yes. We operate a warehouse in Sharjah, and goods collected in Sharjah are stored there. We do not publish a street address, because customers do not turn up to it: the crew comes to you.",
+      a: "No. Our one warehouse is in DIP-1, Dubai. We collect from your address in Sharjah, store your goods in Dubai and deliver them back.",
     },
     {
       q: "Do I have to carry things to the facility myself?",
@@ -146,7 +146,7 @@ export const SHARJAH_STORAGE_PAGES: SiloPageContent[] = [
     navBlurb: "Furniture and flat contents held between leases, terms and countries.",
     title: "Personal Storage in Sharjah | Furniture and Home Items",
     description:
-      "Personal storage in Sharjah for furniture and household contents. We collect, wrap and barcode, store locally, and deliver back. Monthly, no lock-in.",
+      "Personal storage in Sharjah for furniture and household contents. We collect, wrap and barcode, store in Dubai, and deliver back. Monthly, no lock-in.",
     keywords:
       "personal storage sharjah, household storage sharjah, furniture storage sharjah, home storage sharjah, student storage sharjah, storage between leases sharjah",
     ogTitle: "Personal Storage in Sharjah",
@@ -154,7 +154,7 @@ export const SHARJAH_STORAGE_PAGES: SiloPageContent[] = [
     introH2: "Personal storage, in brief",
     hero: [
       "Personal storage in Sharjah is for the moment your belongings have nowhere to be: a lease that ended first, a flat too small for what you own, a posting abroad. It is part of our wider [self storage in Sharjah](/self-storage-sharjah) service, and it is the version built for households rather than companies.",
-      "You do not hire a unit and fill it yourself. We come to the flat or villa, wrap and tag everything, and keep it in our Sharjah warehouse until you ask for it back.",
+      "You do not hire a unit and fill it yourself. We come to the flat or villa, wrap and tag everything, and keep it in our Dubai warehouse until you ask for it back.",
       "This page covers who uses it, what goes in, how long things usually stay and how to get a quote.",
     ],
     sections: [
@@ -184,7 +184,7 @@ export const SHARJAH_STORAGE_PAGES: SiloPageContent[] = [
           { h: "Receive the written quote", p: "Itemised and free, covering collection, storage and the later delivery." },
           { h: "We wrap on the day", p: "Furniture is wrapped where it stands. Beds and wardrobes that come apart are taken apart and the fittings bagged and labelled." },
           { h: "Barcode and record", p: "Each piece and each box gets a tag, and you receive the list." },
-          { h: "Store, then deliver", p: "The load stays in Sharjah until you give a date and an address." },
+          { h: "Store, then deliver", p: "The load stays in our Dubai warehouse until you give a date and an address." },
         ],
       },
       {
@@ -231,7 +231,7 @@ export const SHARJAH_STORAGE_PAGES: SiloPageContent[] = [
       },
       {
         q: "Can the delivery go to Dubai instead of Sharjah?",
-        a: "Yes. Delivery goes to any address you choose. Many people store in Sharjah and take delivery in Dubai when the new tenancy starts.",
+        a: "Yes. Delivery goes to any address you choose. Many people have things collected in Sharjah and take delivery in Dubai when the new tenancy starts.",
       },
       {
         q: "How do I find out the cost?",
@@ -267,7 +267,7 @@ export const SHARJAH_STORAGE_PAGES: SiloPageContent[] = [
     h1: "Business Storage in Sharjah for Stock, Equipment and Pallets",
     introH2: "Business storage, in brief",
     hero: [
-      "Business storage in Sharjah is for the company whose goods have outgrown its premises, or never had any. It is the commercial side of our [self storage in Sharjah](/self-storage-sharjah), and works on the same principle: we take custody of what you give us and hold it in our own Sharjah warehouse.",
+      "Business storage in Sharjah is for the company whose goods have outgrown its premises, or never had any. It is the commercial side of our [self storage in Sharjah](/self-storage-sharjah), and works on the same principle: we take custody of what you give us and hold it in our own warehouse in Dubai.",
       "That is different from renting a warehouse. You are not signing a lease on a unit or paying for the empty part of it. You pay monthly on the floor space your goods actually occupy.",
       "Below is how it suits trading firms, contractors and free-zone companies, what we do and do not do, and how part-load releases work.",
     ],
@@ -296,7 +296,7 @@ export const SHARJAH_STORAGE_PAGES: SiloPageContent[] = [
         columns: ["Location", "Typical need", "What we do"],
         rows: [
           ["[Industrial areas and Sajaa](/locations/sharjah/industrial-areas)", "Stock and equipment overflow, outside floor space that costs rent", "Collect from the unit or yard and hold pallets or cartons"],
-          ["Free-zone companies", "Goods held for a licence that has no warehouse of its own", "Store in Sharjah and release against your instruction"],
+          ["Free-zone companies", "Goods held for a licence that has no warehouse of its own", "Store in Dubai and release against your instruction"],
           ["[Al Qasimia](/locations/sharjah/al-qasimia) and central commercial streets", "Shops and offices short of back-room space", "Take the overflow and bring it back in small drops"],
           ["[Al Nahda](/locations/sharjah/al-nahda) and [Al Taawun](/locations/sharjah/al-taawun) offices", "Small teams keeping materials and samples", "Hold boxed stock and furniture"],
         ],
@@ -308,7 +308,7 @@ export const SHARJAH_STORAGE_PAGES: SiloPageContent[] = [
           { h: "Describe the load", p: "What it is, how it is packed (pallets, cartons, loose), the approximate volume and how often you will need it back." },
           { h: "Free itemised quote", p: "Written, covering collection, storage and the deliveries you expect. No rates are published online." },
           { h: "Collection and tagging", p: "Goods are collected, wrapped where needed and barcoded against your own list or ours." },
-          { h: "Held in Sharjah", p: "Stored in our Sharjah warehouse, billed monthly on the space used, with no lock-in." },
+          { h: "Held in Dubai", p: "Stored in our Dubai warehouse, billed monthly on the space used, with no lock-in." },
           { h: "Part releases", p: "Ask for a pallet or a few cartons and we deliver exactly that. The rest stays put." },
         ],
       },
@@ -359,7 +359,7 @@ export const SHARJAH_STORAGE_PAGES: SiloPageContent[] = [
       },
       {
         q: "I am a free-zone company with no premises. Can you help?",
-        a: "Often, yes. We can hold your goods in Sharjah and deliver them to customers or sites on your instruction. Tell us what you hold and how it moves.",
+        a: "Often, yes. We can hold your goods in our Dubai warehouse and deliver them to customers or sites on your instruction. Tell us what you hold and how it moves.",
       },
       {
         q: "Is there a minimum quantity?",
@@ -392,7 +392,7 @@ export const SHARJAH_STORAGE_PAGES: SiloPageContent[] = [
     introH2: "Document storage, in brief",
     hero: [
       "Document storage in Sharjah is for the paperwork a company must keep but does not want on its desks: old contracts, invoices, staff files, project drawings. It is one of the three services within our [self storage in Sharjah](/self-storage-sharjah), and is the one built around boxes and notice, not pallets and pick-ups.",
-      "We collect your archive boxes, record what is in each, and hold them in our Sharjah warehouse. When you need one back, you tell us and it comes to your office.",
+      "We collect your archive boxes, record what is in each, and hold them in our Dubai warehouse. When you need one back, you tell us and it comes to your office.",
       "Below is what we store, how the catalogue works, how much notice retrieval needs, and what to prepare.",
     ],
     sections: [
@@ -400,7 +400,7 @@ export const SHARJAH_STORAGE_PAGES: SiloPageContent[] = [
         kind: "prose",
         h2: "Records you keep, not records you use",
         paras: [
-          "Documents in offsite storage have a different life from goods in storage. Nobody opens last year's invoices daily; they are held because a retention period, an audit or a dispute might one day require them. That is why archive retrieval works on notice rather than on the same-day basis of other storage.",
+          "Documents in offsite storage have a different life from goods in storage. Nobody opens last year's invoices daily; they are held because a retention period, an audit or a dispute might one day require them. That is why archive retrieval works on notice rather than as quickly as other storage.",
           "Archived documents need about a week's notice, because they are stored to be kept rather than accessed daily. Plan for that when you decide what stays at the office and what goes.",
         ],
       },
@@ -421,7 +421,7 @@ export const SHARJAH_STORAGE_PAGES: SiloPageContent[] = [
           { h: "Box and label", p: "Pack files into sturdy boxes and write a department, a year range and a short description on the outside." },
           { h: "Send us the list", p: "Even a simple spreadsheet of boxes and contents is enough. It becomes your retrieval index." },
           { h: "We collect and barcode", p: "Each box receives its own barcode, tied to your list, so a request names a box, not a guess." },
-          { h: "Held in Sharjah", p: "Boxes are stored together in the warehouse, billed monthly on the space used, with no lock-in." },
+          { h: "Held in Dubai", p: "Boxes are stored together in our Dubai warehouse, billed monthly on the space used, with no lock-in." },
           { h: "Retrieve on notice", p: "Tell us which box you need; with about a week's notice it is delivered to your office." },
         ],
       },

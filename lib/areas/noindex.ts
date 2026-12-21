@@ -15,7 +15,7 @@
  * re-listed.
  */
 export const NOINDEX_AREA_PATHS: ReadonlySet<string> = new Set([
-  // Sharjah (facility in Sharjah; hub = /locations/sharjah)
+  // Sharjah (collection area; hub = /locations/sharjah)
   "/locations/sharjah/al-layyah",
   "/locations/sharjah/al-qasimia",
   "/locations/sharjah/al-khan",

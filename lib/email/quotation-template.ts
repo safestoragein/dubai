@@ -219,7 +219,7 @@ export function renderQuotationEmail(d: QuotationEmailData): string {
     </div>
   </td></tr>
 
-  <tr><td class="px" style="padding:24px 40px 4px;font-family:${F};">${label("State-of-the-art facilities")}</td></tr>
+  <tr><td class="px" style="padding:24px 40px 4px;font-family:${F};">${label("State-of-the-art facility")}</td></tr>
   <tr><td class="px" style="padding:10px 40px 0;font-family:${F};">
     <div style="font-size:13px;line-height:1.7;color:${BODY};">
       &bull; TV and laptops stored in dedicated racking systems<br>
@@ -355,7 +355,7 @@ HOW IT WORKS
   7. If you arrange your own transport, handing-over charges apply based on volume and item list.
   8. KYC is mandatory and must be uploaded at the time of ${d.dropOff ? "drop-off" : "pickup"}.
 
-STATE-OF-THE-ART FACILITIES
+STATE-OF-THE-ART FACILITY
   - TV and laptops stored in dedicated racking systems
   - Barcode tracking for every item stored
   - Periodical pest control services

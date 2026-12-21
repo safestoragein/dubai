@@ -13,27 +13,27 @@ import { SHARJAH_AREAS } from "@/lib/sharjah-areas"
 export const SHARJAH: EmirateDef = {
   slug: "sharjah",
   name: "Sharjah",
-  facilityKey: "sharjah",
+  facilityKey: null,
   sampleDistricts: ["Al Nahda", "Al Majaz"],
   university: "Sharjah University City",
   areas: SHARJAH_AREAS,
   hub: {
-    title: "Self Storage Sharjah | Collected From Your Door, Stored In Sharjah",
+    title: "Self Storage Sharjah | Collection From Your Door",
     description:
-      "Self storage in Sharjah, charged only on the space your items use. We operate a warehouse in the emirate, collect from fifteen districts, and store locally.",
+      "Self storage in Sharjah, charged only on the space your items use. We collect from fifteen districts and store at our warehouse in Dubai.",
     keywords:
       "self storage sharjah, storage sharjah, storage units sharjah, furniture storage sharjah, تخزين الشارقة",
     h1: "Self Storage in Sharjah",
     blurb:
-      "We operate a warehouse in Sharjah, so what we collect in the emirate stays in the emirate. The crew comes to your address, wraps and loads, and brings it back whenever you ask.",
+      "We collect in Sharjah and store in our warehouse in Dubai. The crew comes to your address, wraps and loads, and brings it back whenever you ask.",
     intro: [
       "Sharjah has plenty of storage units. What it has less of is anyone who will come and take your things there. Most advertised rates assume you will arrive with a truck, carry everything yourself, and repeat the trip whenever you need something back.",
-      "We work the other way round. Tell us roughly what you have, we come to your Sharjah address, wrap and load, and store at our facility in the emirate. Storage is calculated on the space your things actually occupy, with no hidden fees.",
+      "We work the other way round. Tell us roughly what you have, we come to your Sharjah address, wrap and load, and store at our warehouse in Dubai. Storage is calculated on the space your things actually occupy, with no hidden fees.",
     ],
     faqs: [
       {
         q: "Do you have a warehouse in Sharjah?",
-        a: "Yes. Goods collected in Sharjah are stored in Sharjah rather than driven to Dubai and back. On top of that we run the collection service — the crew comes to your address, wraps and loads, and takes everything to the facility.",
+        a: "No. Our one warehouse is in DIP-1, Dubai. We run a collection service in Sharjah: the crew comes to your address, wraps and loads, and takes everything to our Dubai warehouse.",
       },
       {
         q: "Which areas of Sharjah do you collect from?",

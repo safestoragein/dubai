@@ -954,8 +954,8 @@ export const SILO3_PAGES: SiloPageContent[] = [
         a: "No. Storage is not a licensed premises and cannot be registered as one, in any free zone or on the mainland. If your licence requires premises, storage does not satisfy that requirement.",
       },
       {
-        q: "Are your facilities inside a free zone?",
-        a: "They are mainland facilities. For most companies selling domestically that is the simpler and preferable arrangement; for a business operating under a customs suspension or re-exporting, a bonded free-zone facility is the right answer instead.",
+        q: "Is your warehouse inside a free zone?",
+        a: "It is a mainland warehouse. For most companies selling domestically that is the simpler and preferable arrangement; for a business operating under a customs suspension or re-exporting, a bonded free-zone facility is the right answer instead.",
       },
       {
         q: "Can you receive shipments on my company's behalf?",

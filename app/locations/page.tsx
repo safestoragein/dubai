@@ -7,7 +7,6 @@ import SchemaScript from "@/components/schema-script"
 import SiloBreadcrumb from "@/components/silo-breadcrumb"
 import { EMIRATES } from "@/lib/areas/registry"
 import { SILOS, HUB_ORDER, MONEY_PAGE } from "@/lib/silo/silos"
-import { facilityListSentence, FACILITY_EMIRATES } from "@/lib/facilities"
 import { PHONE, PHONE_DISPLAY, HOURS_DISPLAY, RETRIEVAL_WINDOW } from "@/lib/company-facts"
 
 import { manrope, sora } from "@/components/landing/fonts"
@@ -127,13 +126,13 @@ export default function LocationsPage() {
 
         <LandingTrust />
 
-        {/* where the warehouses are */}
+        {/* where the warehouse is */}
         <section className={`${s.section} ${s.wrap}`} style={{ paddingTop: 8 }}>
           <div className={s.movingTip} style={{ marginTop: 0 }}>
             <p>
-              We operate warehouses in <strong>{facilityListSentence(FACILITY_EMIRATES)}</strong>. The rest
-              is served as a collection service with storage at the nearest facility, and each emirate page
-              says plainly which applies. You pay only for the space your items use.
+              Our warehouse is in <strong>DIP-1, Dubai</strong>. Every other emirate is a collection
+              service: we pick up from your address and store in Dubai.{" "}
+              You pay only for the space your items use.
             </p>
           </div>
         </section>

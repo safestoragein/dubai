@@ -36,7 +36,7 @@ const dubaiLocations = [
   {
     id: 5,
     name: "JLT",
-    description: "Modern facilities in Jumeirah Lake Towers",
+    description: "Collection from Jumeirah Lake Towers",
     coordinates: { lat: 25.0693, lng: 55.1407 },
   },
 ]

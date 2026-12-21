@@ -119,7 +119,7 @@ const blogContents = [
 
 <h2>SafeStorage Dubai: Your Trusted Storage Partner</h2>
 
-<p>At SafeStorage Dubai, we understand the unique storage needs of Dubai residents. Our state-of-the-art facilities offer comprehensive solutions designed specifically for household storage. With multiple locations across Dubai, we provide convenient access to secure, climate-controlled storage units in various sizes.</p>
+<p>At SafeStorage Dubai, we understand the unique storage needs of Dubai residents. Our state-of-the-art facility offers comprehensive solutions designed specifically for household storage. From our warehouse in Dubai Investment Park, we provide secure, climate-controlled storage units in various sizes.</p>
 
 <h3>Our Unique Advantages</h3>
 
@@ -532,7 +532,7 @@ const blogContents = [
 
 <h3>Industry-Leading Climate Technology</h3>
 
-<p>At SafeStorage Dubai, we've invested heavily in state-of-the-art climate control technology designed specifically for Dubai's extreme conditions. Our facilities maintain precise temperature control at 21°C (±2°C) and relative humidity at 45% (±5%), optimal for most stored items. Our triple-redundant HVAC systems ensure uninterrupted climate control, while our advanced filtration removes 99.97% of airborne particles.</p>
+<p>At SafeStorage Dubai, we've invested heavily in state-of-the-art climate control technology designed specifically for Dubai's extreme conditions. Our warehouse maintains precise temperature control at 21°C (±2°C) and relative humidity at 45% (±5%), optimal for most stored items. Our triple-redundant HVAC systems ensure uninterrupted climate control, while our advanced filtration removes 99.97% of airborne particles.</p>
 
 <h3>Comprehensive Protection Features</h3>
 
@@ -612,7 +612,7 @@ const blogContents = [
 <p>"After losing valuable furniture to heat damage in standard storage, we switched to SafeStorage Dubai's climate-controlled units. The difference is remarkable—our belongings look exactly as they did when stored two years ago. The extra cost is negligible compared to the protection provided." - James Patterson, JBR Resident</p>
 </blockquote>
 
-<p>Don't risk your valuable possessions to Dubai's extreme climate. Contact SafeStorage Dubai at +971505773388 to learn how our climate-controlled storage solutions can protect your belongings. Visit www.safestorage.ae for a virtual tour of our facilities and to reserve your climate-controlled unit today.</p>
+<p>Don't risk your valuable possessions to Dubai's extreme climate. Contact SafeStorage Dubai at +971505773388 to learn how our climate-controlled storage solutions can protect your belongings. Visit www.safestorage.ae for a virtual tour of our warehouse and to reserve your climate-controlled unit today.</p>
 
 <p>Invest in protection, not replacement. Choose climate-controlled storage and ensure your valuables survive and thrive despite Dubai's challenging climate.</p>
 `

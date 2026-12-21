@@ -400,7 +400,7 @@ const feats = (uae: boolean) => [
   { icon: "⚡", tag: "Book by 12 PM", title: "Same-Day Pickup Available", body: "Confirm before 12 PM and we collect the same day across Dubai." },
   { icon: "📅", tag: "No Lock-In", title: "Flexible Monthly Plans", body: "Store for a month or two years. Change plans with 48 hours' notice." },
   { icon: "📹", tag: "Round the Clock", title: "24/7 CCTV Monitoring", body: "Cameras watch every entry, corridor and storage zone, day and night." },
-  { icon: "📍", tag: "All Areas", title: uae ? "UAE-Wide Pickup" : "Multiple Dubai Locations", body: uae ? "We collect from Dubai, Abu Dhabi, Sharjah, Ajman, Al Ain, Ras Al Khaimah and Fujairah and store at our Dubai facility." : "Facilities across the UAE, with pickup and delivery in every Dubai area." },
+  { icon: "📍", tag: "All Areas", title: uae ? "UAE-Wide Pickup" : "Dubai-Wide Pickup", body: uae ? "We collect from Dubai, Abu Dhabi, Sharjah, Ajman, Al Ain, Ras Al Khaimah and Fujairah and store at our Dubai facility." : "Pickup and delivery in every Dubai area." },
   { icon: "✨", tag: "Certified Clean", title: "Pest-Free, Clean Environment", body: "Regular pest control and sealed units keep out dust and moisture." },
   { icon: "📋", tag: "Full Visibility", title: "Inventory Management", body: "Every item photographed at pickup. Check your list anytime on WhatsApp." },
 ]

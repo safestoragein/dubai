@@ -35,9 +35,8 @@ import AreaLanding, { AREA_HERO } from "./area-landing"
  * The "where your things go" disclosure is repeated on every district page on
  * purpose: a district page is likelier than the city page to be someone's first
  * landing, so it cannot rely on the emirate hub having said it already. Its
- * wording comes from lib/facilities.ts and changes on its own when an emirate's
- * address is filled in there — or stays honest when that emirate has no
- * facility at all.
+ * wording comes from lib/facilities.ts: goods are always stored at the one
+ * warehouse in Dubai.
  */
 export default function AreaPage({ area, emirate }: { area: Area; emirate: EmirateDef }) {
   // Districts the owner has supplied a photo for are drawn in the homepage

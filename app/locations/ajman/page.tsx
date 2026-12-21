@@ -45,11 +45,8 @@ import p from "@/components/locations/location-landing.module.css"
  * is a managed service and not a yard with keys. That paragraph earns its place
  * and stays.
  *
- * SafeStorage operates a warehouse in Ajman, so goods collected here stay in
- * the emirate. That address is NOT published yet — lib/facilities.ts owns which
- * facilities exist and which addresses may be shown, and every claim on this
- * page reads from it. Fill in the Ajman address there and this page updates
- * itself. Never invent or approximate one.
+ * There is NO warehouse in Ajman. Goods collected here are stored in our one
+ * warehouse, DIP-1, Dubai (see lib/facilities.ts).
  */
 
 const URL = "https://safestorage.ae/locations/ajman"
@@ -77,7 +74,7 @@ const AJMAN_AREAS = [
  */
 const FAQS = emirateFaqs({
   emirate: "Ajman",
-  facilityKey: "ajman",
+  facilityKey: null,
   sampleDistricts: ["Al Nuaimiya", "Al Rashidiya"],
   university: "Ajman University",
 }).slice(0, 5)
@@ -113,7 +110,7 @@ const schemas = [
     "@type": "Service",
     name: "Self Storage in Ajman with Door-to-Door Collection",
     description:
-      "Household and business storage for Ajman residents. Items are collected from your Ajman address and stored at the SafeStorage facility in Ajman.",
+      "Household and business storage for Ajman residents. Items are collected from your Ajman address and stored at the SafeStorage warehouse in Dubai.",
     provider: { "@id": "https://safestorage.ae/#organization" },
     url: URL,
     serviceType: "Self Storage",
@@ -212,7 +209,7 @@ export default function AjmanPage() {
               <h1>
                 Storage for Ajman — <em>we collect, store and bring it back.</em>
               </h1>
-              <p>We pick up from your door and store it in our own Ajman facility.</p>
+              <p>We pick up from your door in Ajman and store it in our warehouse in Dubai.</p>
               <div className={s.heroCta}>
                 <Link className={`${s.btn} ${s.btnAccent}`} href="/get-quote">
                   Get a Free Quote →
@@ -348,7 +345,7 @@ export default function AjmanPage() {
           <div className={s.movingTip}>
             <span aria-hidden="true">📍</span>
             <p>
-              <strong>Where your things actually go.</strong> {storageLocationSentence("ajman")} We
+              <strong>Where your things actually go.</strong> {storageLocationSentence(null)} We
               collect from your address in Ajman, so you do not need to drive anything anywhere.
               Transport is quoted separately and confirmed before anything is booked.
             </p>

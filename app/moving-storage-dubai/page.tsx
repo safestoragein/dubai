@@ -145,8 +145,8 @@ const explore = [
   { Icon: Plane, t: "International relocation", b: "Leaving Dubai: options and timelines.", href: "/moving-storage-dubai/international-relocation" },
   { Icon: MapPinned, t: "Moving to Dubai guide", b: "Visa, housing and shipping in order.", href: "/guides/moving-to-dubai" },
   { Icon: Truck, t: "Movers in Abu Dhabi", b: "Collection and moving from Abu Dhabi.", href: "/moving-storage-abu-dhabi" },
-  { Icon: Truck, t: "Movers in Sharjah", b: "Packing, moving and local storage.", href: "/moving-storage-sharjah" },
-  { Icon: Truck, t: "Movers in Ajman", b: "Packing, moving and local storage.", href: "/moving-storage-ajman" },
+  { Icon: Truck, t: "Movers in Sharjah", b: "Packing, moving and storage.", href: "/moving-storage-sharjah" },
+  { Icon: Truck, t: "Movers in Ajman", b: "Packing, moving and storage.", href: "/moving-storage-ajman" },
   { Icon: MapPinned, t: "Movers across the UAE", b: "One company, every emirate.", href: "/moving-storage-uae" },
 ]
 

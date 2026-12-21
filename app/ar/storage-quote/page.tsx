@@ -43,7 +43,7 @@ const FACTS = [
 // "Why SafeStorage" cards — same eight as safestorage.in/storage-quote, same order, with the
 // illustration for each from components/landing/why-art.ts (index-matched).
 const WHY = [
-  { Icon: Video, t: "مراقبة بالكاميرات", d: "على مدار الساعة في مستودعاتنا" },
+  { Icon: Video, t: "مراقبة بالكاميرات", d: "على مدار الساعة في مستودعنا" },
   { Icon: Bug, t: "مكافحة الحشرات", d: "معالجة دورية واحترافية" },
   { Icon: Droplet, t: "مخازن نظيفة وجافة", d: "مساحات خالية من الرطوبة" },
   { Icon: Lock, t: "دخول آمن", d: "للأشخاص المصرح لهم فقط" },
@@ -260,7 +260,7 @@ export default function ArabicStorageQuotePage() {
 
       <section className={`${q.wide} ${q.sec}`}>
         <div className={q.secHead}>
-          <span className={s.howEyebrow}>مستودعاتنا</span>
+          <span className={s.howEyebrow}>مستودعنا</span>
           <h2>أماكن تخزين الأثاث من الداخل</h2>
           <p>نظرة على المكان الذي نستقبل ونحفظ فيه أغراضك.</p>
         </div>
@@ -282,7 +282,7 @@ export default function ArabicStorageQuotePage() {
               poster="/landing/facility-ad-poster.webp"
               label="مستودع سيف ستوريج في دبي بحماية على مدار الساعة"
             />
-            <figcaption>مخازننا في دبي</figcaption>
+            <figcaption>مستودعنا في دبي</figcaption>
           </figure>
           {SHOTS.map((x) => (
             <figure className={q.tileImg} key={x.src}>

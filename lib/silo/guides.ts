@@ -411,7 +411,7 @@ export const GUIDE_PAGES: SiloPageContent[] = [
         kind: "prose",
         h2: "Where SafeStorage fits, and where it does not",
         paras: [
-          "We run a valet model. Our team collects from your home or office, wraps your goods as part of every collection, and stores them in our [Dubai storage](/self-storage-dubai) facility in the Dubai Investment Park area, with further facilities in Sharjah and Ajman. You are billed monthly on the space your goods use, there is no lock-in, and the quote is free and itemised.",
+          "We run a valet model. Our team collects from your home or office, wraps your goods as part of every collection, and stores them in our [Dubai storage](/self-storage-dubai) facility in the Dubai Investment Park area. You are billed monthly on the space your goods use, there is no lock-in, and the quote is free and itemised.",
           "We are the wrong choice if you want to drive to a unit and move things in and out yourself several times a week. A self-storage unit suits that better. We are a good fit when you would rather not hire a van, do the lifting or work out unit sizes.",
           "For a move that needs both, see our [moving and storage service](/moving-storage-dubai). For storage outside Dubai, we collect across the UAE; see [moving and storage across the UAE](/moving-storage-uae).",
         ],
@@ -502,8 +502,8 @@ export const GUIDE_PAGES: SiloPageContent[] = [
         h2: "How SafeStorage covers the UAE",
         intro: "Stated plainly, because where the goods end up matters.",
         items: [
-          { icon: "🏭", h: "Dubai, Sharjah and Ajman", p: "We operate storage facilities in these three emirates." },
-          { icon: "🚚", h: "Abu Dhabi, Al Ain, Ras Al Khaimah, Fujairah and Umm Al Quwain", p: "We collect from your door and store the goods at our nearest facility. We do not have a warehouse in these emirates." },
+          { icon: "🏭", h: "Dubai", p: "Our one warehouse is here, in Dubai Investment Park." },
+          { icon: "🚚", h: "Sharjah, Ajman, Abu Dhabi, Al Ain, Ras Al Khaimah, Fujairah and Umm Al Quwain", p: "We collect from your door and store the goods in Dubai. We do not have a warehouse in these places." },
           { icon: "🧣", h: "Wrapping on every collection", p: "Wrapping is part of every collection in every emirate, not an optional extra." },
           { icon: "📅", h: "Monthly billing, no lock-in", p: "You are billed monthly on the space your goods use. A free, itemised quote comes before you commit." },
         ],
@@ -536,11 +536,11 @@ export const GUIDE_PAGES: SiloPageContent[] = [
       },
       {
         q: "Does SafeStorage have a warehouse in Abu Dhabi?",
-        a: "No. We have facilities in Dubai, Sharjah and Ajman. For Abu Dhabi we collect from your door and store at our nearest facility.",
+        a: "No. Our one warehouse is in Dubai. For Abu Dhabi we collect from your door and store in Dubai.",
       },
       {
         q: "Can I store goods in Abu Dhabi, Al Ain or Ras Al Khaimah?",
-        a: "Yes, through collection. We collect from your address in those emirates, wrap the goods and store them at our nearest facility, then deliver them back when you ask.",
+        a: "Yes, through collection. We collect from your address in those emirates, wrap the goods and store them at our Dubai warehouse, then deliver them back when you ask.",
       },
       {
         q: "How do I compare storage quotes across the UAE?",

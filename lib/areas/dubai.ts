@@ -40,7 +40,7 @@ export const DUBAI: EmirateDef = {
       },
       {
         q: "Where in Dubai is your facility?",
-        a: "Our Dubai warehouse is in DIP-1 — Building 23, Warehouse 5. In practice the location does not affect you, because the crew does the driving in both directions. We also operate warehouses in Sharjah and Ajman.",
+        a: "Our Dubai warehouse is in DIP-1 — Building 23, Warehouse 5. In practice the location does not affect you, because the crew does the driving in both directions.",
       },
       {
         q: "Does the price change depending on my area?",

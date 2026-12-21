@@ -50,11 +50,9 @@ import p from "@/components/locations/location-landing.module.css"
  * self storage sharjah · storage in sharjah · storage space in sharjah ·
  * storage units sharjah · cheap storage sharjah · furniture storage sharjah.
  *
- * FACILITY CLAIMS: SafeStorage operates a warehouse in Sharjah. Its address is
- * not published yet, so this page states the facility exists without naming a
- * street — lib/facilities.ts owns that, and filling the address in there updates
- * this page automatically. Never invent or approximate an address (GBP
- * suspension risk). Every figure below is imported; nothing is retyped.
+ * FACILITY CLAIMS: there is NO warehouse in Sharjah. Goods collected here are
+ * stored in our one warehouse, DIP-1, Dubai (see lib/facilities.ts). Every
+ * figure below is imported; nothing is retyped.
  *
  * REDESIGN NOTE. This hub is written by hand rather than drawn by EmirateHub,
  * and it keeps its own copy: the space guide, the honest comparison against a
@@ -74,7 +72,7 @@ const URL = "https://safestorage.ae/locations/sharjah"
  */
 const FAQS = emirateFaqs({
   emirate: "Sharjah",
-  facilityKey: "sharjah",
+  facilityKey: null,
   sampleDistricts: ["Al Nahda", "Al Majaz"],
   university: "University of Sharjah",
 }).slice(0, 5)
@@ -345,7 +343,7 @@ export default function SharjahPage() {
           <div className={s.movingTip}>
             <span aria-hidden="true">📍</span>
             <p>
-              <strong>Where your things actually go.</strong> {storageLocationSentence("sharjah")} We
+              <strong>Where your things actually go.</strong> {storageLocationSentence(null)} We
               collect from your address in Sharjah, so you do not need to drive anything anywhere.
               Transport is quoted separately and confirmed before anything is booked.
             </p>

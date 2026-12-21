@@ -3,7 +3,8 @@ import type { SiloPageContent } from "./types"
 /**
  * AJMAN self-storage silo (s15): one hub plus three children.
  * No public pricing anywhere on AE pages (owner rule) - the quote is free and itemised.
- * No street address is published; pages say the Ajman warehouse exists and stop.
+ * There is NO warehouse in Ajman. Goods collected in Ajman are stored in our one
+ * warehouse, DIP-1, Dubai (owner, 21 Dec 2026).
  */
 
 const HUB = "/self-storage-ajman"
@@ -16,18 +17,18 @@ export const AJMAN_STORAGE_HUB: SiloPageContent = {
   path: HUB,
   crumb: "Self Storage Ajman",
   navLabel: "Self storage in Ajman",
-  navBlurb: "Collection, barcoded storage and delivery back, all inside Ajman.",
+  navBlurb: "Collection in Ajman, barcoded storage in Dubai and delivery back.",
   title: "Ajman Storage Services | Home, Business and Documents",
   description:
-    "Self storage in Ajman where we collect from your door, barcode every item, store it in our Ajman warehouse and bring it back when asked. No lock-in.",
+    "Self storage in Ajman where we collect from your door, barcode every item, store it in our Dubai warehouse and bring it back when asked. No lock-in.",
   keywords:
     "self storage ajman, storage ajman, storage units ajman, furniture storage ajman, short term storage ajman, business storage ajman, تخزين عجمان",
   ogTitle: "Storage Services in Ajman",
   h1: "Storage in Ajman: We Collect, Store and Deliver",
   introH2: "What self storage means here",
   hero: [
-    "Self storage in Ajman usually means renting a box and doing the carrying yourself. Ours works the other way round: a crew comes to your address, wraps what you are keeping, and takes it to our Ajman warehouse. You pay for the space your belongings use, month to month, and nothing ties you in. Dubai and Sharjah have their own pages at [self storage in Dubai](/self-storage-dubai) and [moving and storage in the UAE](/moving-storage-uae).",
-    "The service suits the way Ajman actually lives. Plenty of residents work across the border, flats are compact, and leases end on dates that rarely match the next home. A warehouse inside the emirate means goods collected here are kept here, and a retrieval is a short local delivery rather than a cross-emirate haul.",
+    "Self storage in Ajman usually means renting a box and doing the carrying yourself. Ours works the other way round: a crew comes to your address, wraps what you are keeping, and takes it to our warehouse in Dubai. You pay for the space your belongings use, month to month, and nothing ties you in. Dubai and Sharjah have their own pages at [self storage in Dubai](/self-storage-dubai) and [moving and storage in the UAE](/moving-storage-uae).",
+    "The service suits the way Ajman actually lives. Plenty of residents work across the border, flats are compact, and leases end on dates that rarely match the next home. We do not have a warehouse in Ajman. Goods collected here are taken to and stored in our warehouse in DIP-1, Dubai, and delivered back when you ask.",
     "This page explains how the process runs, what fits, how retrieval works and who tends to use it. For household goods, company stock or office records, follow the pages below.",
   ],
   sections: [
@@ -40,7 +41,7 @@ export const AJMAN_STORAGE_HUB: SiloPageContent = {
         { h: "Receive a free itemised quote", p: "It is written down line by line, so you can see what is included before anyone arrives. Request it on the [quote page](/get-quote)." },
         { h: "Wrapping at the door", p: "The crew wraps furniture and packs loose items at your address, so nothing is handled bare on the way down." },
         { h: "Barcoding and inventory", p: "Each item or carton is labelled and listed. That list is how we find and return exactly what you ask for." },
-        { h: "Storage and delivery back", p: "Goods sit in the Ajman warehouse. When you want some or all of it back, we deliver to the address you give us." },
+        { h: "Storage and delivery back", p: "Goods sit in our Dubai warehouse. When you want some or all of it back, we deliver to the address you give us." },
       ],
     },
     {
@@ -75,7 +76,7 @@ export const AJMAN_STORAGE_HUB: SiloPageContent = {
       h2: "Retrieval in Ajman",
       paras: [
         "Getting things back is half of what storage is for, so it is built into the service. Tell us what you want, and where and when, and we bring it. A single sofa for a guest room is a legitimate request, as is the whole lot when you move in.",
-        "Because the warehouse and your address are both in Ajman, deliveries do not depend on a long drive across the border. Buildings with tower lifts or a gate procedure are arranged in advance, the same way they were at collection, so the day runs without waiting.",
+        "Your goods come back to you from our warehouse in Dubai. Buildings with tower lifts or a gate procedure are arranged in advance, the same way they were at collection, so the day runs without waiting.",
         "Keep a note of the building and floor you will be delivering to, and tell us if it differs from where we collected. We would rather adjust the plan a day early than discover a narrow door on the day.",
       ],
     },
@@ -84,7 +85,7 @@ export const AJMAN_STORAGE_HUB: SiloPageContent = {
       h2: "Where in Ajman we collect",
       paras: [
         "We collect across the emirate: the towers of [Al Nuaimiya](/locations/ajman/al-nuaimiya), central [Al Rashidiya](/locations/ajman/al-rashidiya), the waterfront at the [Corniche](/locations/ajman/corniche), villas around [Al Mowaihat](/locations/ajman/al-mowaihat) and [Garden City](/locations/ajman/garden-city), newer homes in [Emirates City](/locations/ajman/emirates-city), and business premises in [Al Jurf](/locations/ajman/al-jurf) and the [Free Zone](/locations/ajman/free-zone). The full list is on our [Ajman coverage page](/locations/ajman). If your district is not named, send the address.",
-        "The same Ajman team also moves furniture and households between addresses. If you need that rather than storage alone, see [movers in Ajman](/moving-storage-ajman).",
+        "We also move furniture and households between addresses. If you need that rather than storage alone, see [movers in Ajman](/moving-storage-ajman).",
       ],
     },
     {
@@ -103,7 +104,7 @@ export const AJMAN_STORAGE_HUB: SiloPageContent = {
   faqs: [
     {
       q: "Do you have a warehouse in Ajman?",
-      a: "Yes. Goods collected in Ajman are stored in our Ajman warehouse and are not taken to another emirate and back.",
+      a: "No. Our one warehouse is in DIP-1, Dubai. We collect from your address in Ajman, store your goods in Dubai and deliver them back.",
     },
     {
       q: "How am I charged?",
@@ -145,7 +146,7 @@ export const AJMAN_STORAGE_PAGES: SiloPageContent[] = [
     navBlurb: "Furniture and household goods held while your plans catch up.",
     title: "Personal Storage Ajman | Furniture and Home Items",
     description:
-      "Personal storage in Ajman for furniture, flat and villa contents. We collect, wrap and barcode, store locally and deliver back. Billed monthly, no lock-in.",
+      "Personal storage in Ajman for furniture, flat and villa contents. We collect, wrap and barcode, store in Dubai and deliver back. Billed monthly, no lock-in.",
     keywords:
       "personal storage ajman, furniture storage ajman, household storage ajman, home storage ajman, storage between leases ajman, expat storage ajman",
     h1: "Personal Storage in Ajman for Furniture and Household Goods",
@@ -153,7 +154,7 @@ export const AJMAN_STORAGE_PAGES: SiloPageContent[] = [
     hero: [
       "Personal storage is for the moment your belongings and your address stop matching. It is part of our wider [self storage in Ajman](/self-storage-ajman) service, aimed at furniture, flat or villa contents, boxes and seasonal items that need a safe place for a few weeks or a few years.",
       "Ajman's housing makes that moment common. Many people rent compact flats in towers and commute to Dubai or Sharjah, so a change of job, a rent rise or a lease that ends before the next one starts can leave a household with a sofa and nowhere to put it.",
-      "We collect from your home, wrap each piece at the door, barcode a written inventory and store it in Ajman. You pay monthly for the space used and can stop whenever you like.",
+      "We collect from your home, wrap each piece at the door, barcode a written inventory and store it in our Dubai warehouse. You pay monthly for the space used and can stop whenever you like.",
     ],
     sections: [
       {
@@ -265,13 +266,13 @@ export const AJMAN_STORAGE_PAGES: SiloPageContent[] = [
     navBlurb: "Stock, equipment and pallets for Ajman companies.",
     title: "Business Storage Ajman | Stock and Equipment",
     description:
-      "Business storage in Ajman for stock, equipment, pallets and records. Collected from Free Zone, Al Jurf or office, stored locally and billed monthly.",
+      "Business storage in Ajman for stock, equipment, pallets and records. Collected from Free Zone, Al Jurf or office, stored in Dubai, billed monthly.",
     keywords:
       "business storage ajman, commercial storage ajman, warehouse storage ajman, free zone storage ajman, al jurf storage, pallet storage ajman, stock storage ajman",
     h1: "Business Storage in Ajman for Stock, Equipment and Pallets",
     introH2: "Storage that follows the size of your business",
     hero: [
-      "Business storage is the commercial side of our [self storage in Ajman](/self-storage-ajman) service. We take stock, equipment, fixtures and pallets from your premises, hold them in the Ajman warehouse, and deliver them to a customer, a site or back to you.",
+      "Business storage is the commercial side of our [self storage in Ajman](/self-storage-ajman) service. We take stock, equipment, fixtures and pallets from your premises, hold them in our Dubai warehouse, and deliver them to a customer, a site or back to you.",
       "Companies in the emirate come in two kinds. Some operate from industrial units in [Al Jurf](/locations/ajman/al-jurf) with more activity than space. Others hold a licence in the [Free Zone](/locations/ajman/free-zone) and run lean, with stock that needs to be somewhere but not in the office.",
       "Space is billed monthly on what you use, with no long contract to outgrow. A seasonal peak can be held through the busy months and cleared afterwards.",
     ],
@@ -344,7 +345,7 @@ export const AJMAN_STORAGE_PAGES: SiloPageContent[] = [
     faqs: [
       {
         q: "Can a Free Zone company use your storage?",
-        a: "Yes. You give us the collection address and the goods, and we store them in our Ajman warehouse. Tell us about any licence or customs paperwork that applies to your stock.",
+        a: "Yes. You give us the collection address and the goods, and we store them in our warehouse in Dubai. Tell us about any licence or customs paperwork that applies to your stock.",
       },
       {
         q: "Do you collect from Al Jurf?",
@@ -385,13 +386,13 @@ export const AJMAN_STORAGE_PAGES: SiloPageContent[] = [
     navBlurb: "Business records and archives held offsite, back on notice.",
     title: "Document Storage Ajman | Business Records Offsite",
     description:
-      "Offsite document and archive storage in Ajman for businesses. Sealed, numbered boxes held in our Ajman warehouse and retrieved on notice. No lock-in.",
+      "Offsite document and archive storage in Ajman for businesses. Sealed, numbered boxes held in our Dubai warehouse and retrieved on notice. No lock-in.",
     keywords:
       "document storage ajman, archive storage ajman, records storage ajman, file storage ajman, offsite document storage ajman, office archive storage",
     h1: "Document Storage in Ajman: Business Records Held Offsite",
     introH2: "Keep the records, free up the office",
     hero: [
-      "Document storage moves the paper your business must keep out of the office and into our Ajman warehouse, as part of our [self storage in Ajman](/self-storage-ajman) service. Records stay in sealed, numbered cartons, and come back to you when you ask.",
+      "Document storage moves the paper your business must keep out of the office and into our warehouse in Dubai, as part of our [self storage in Ajman](/self-storage-ajman) service. Records stay in sealed, numbered cartons, and come back to you when you ask.",
       "Most firms collect archives without meaning to: old contracts, invoices, personnel files, licence paperwork and project folders. Few need these every week, yet many are retained for years. Filing cabinets in small Ajman offices and Free Zone desks take up room that costs money.",
       "We collect, number and list the boxes, hold them, and deliver a box or a folder's worth on notice. Billing is monthly on the space used with no lock-in.",
     ],
@@ -437,7 +438,7 @@ export const AJMAN_STORAGE_PAGES: SiloPageContent[] = [
           ["Return", "Collected again and re-shelved", "Ask for the pick-up when you finish"],
           ["Permanent removal", "The carton leaves storage", "Tell us if the box should not return"],
         ],
-        note: "Request a box a day or two before you need it so there is time to find and deliver it.",
+        note: "Request a box about a week before you need it so there is time to find and deliver it.",
       },
       {
         kind: "checklist",

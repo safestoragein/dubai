@@ -17,8 +17,8 @@ import { storageLocationSentence } from "@/lib/facilities"
  * question the page does not actually show.
  *
  * `district` localises Q1/Q2/Q3 so the district pages are not fifteen copies of
- * one block. Facility wording comes from lib/facilities.ts, so if a warehouse
- * opens or an address is published these answers follow automatically.
+ * one block. Facility wording comes from lib/facilities.ts. There is one
+ * warehouse, in Dubai.
  *
  * ⚠ Q8 (insurance) deliberately does NOT state a cover level or a policy.
  * Nothing in company-facts.ts records one, and an invented liability figure is a
@@ -29,10 +29,10 @@ import { storageLocationSentence } from "@/lib/facilities"
 export type Faq = { q: string; a: string }
 
 type Opts = {
-  /** "Sharjah" | "Ajman" */
+  /** e.g. "Sharjah" */
   emirate: string
-  /** lib/facilities.ts key, or null for a collection-only emirate. */
-  facilityKey: "dubai" | "sharjah" | "ajman" | null
+  /** "dubai", or null for a collection-only emirate. */
+  facilityKey: "dubai" | null
   /** Two well-known districts, e.g. ["Al Nahda", "Al Majaz"]. */
   sampleDistricts: [string, string]
   /** The university this emirate's students come from. */
@@ -50,14 +50,14 @@ export function emirateFaqs({
 }: Opts): Faq[] {
   const here = district ? `${district}` : emirate
   const storage = storageLocationSentence(facilityKey)
-  const hasLocalFacility = facilityKey !== null
+  const hasLocalFacility = facilityKey === "dubai"
 
   return [
     {
       q: `Do you have a storage facility in ${emirate}, or is my stuff stored in Dubai?`,
       a: hasLocalFacility
-        ? `We operate a warehouse in ${emirate}, so what we collect in the emirate is stored in the emirate rather than driven to Dubai and back. ${storage} What we run on top of that is the collection service: our crew comes to your address, wraps and loads, and takes everything to the facility.`
-        : `Your things do not stay in ${emirate}. We operate the collection and delivery service here and store at our nearest facility. ${storage} If you specifically want a unit in ${emirate} you can drive to, a local self-storage yard suits you better and we would rather say so now.`,
+        ? `Yes, our warehouse is in Dubai. ${storage} What we run on top of that is the collection service: our crew comes to your address, wraps and loads, and takes everything to the facility.`
+        : `No. Your things do not stay in ${emirate}. We operate the collection and delivery service here and store at our warehouse in Dubai. ${storage} If you specifically want a unit in ${emirate} you can drive to, a local self-storage yard suits you better and we would rather say so now.`,
     },
     {
       q: `How much does pickup from ${emirate} cost?`,

@@ -43,7 +43,7 @@ const FACTS = [
 // "Why SafeStorage" cards — same eight as safestorage.in/storage-quote, same order, with the
 // illustration for each from components/landing/why-art.ts (index-matched).
 const WHY = [
-  { Icon: Video, t: "CCTV monitoring", d: "24×7 surveillance at our facilities" },
+  { Icon: Video, t: "CCTV monitoring", d: "24×7 surveillance at our warehouse" },
   { Icon: Bug, t: "Pest control", d: "Regular and professional treatment" },
   { Icon: Droplet, t: "Clean, dry units", d: "Moisture-free and well-maintained spaces" },
   { Icon: Lock, t: "Secure access", d: "Controlled and authorised entry only" },
@@ -241,7 +241,7 @@ export default function StorageQuotePage() {
 
       <section className={`${q.wide} ${q.sec}`}>
         <div className={q.secHead}>
-          <span className={s.howEyebrow}>Our facilities</span>
+          <span className={s.howEyebrow}>Our warehouse</span>
           <h2>Take a look inside</h2>
           <p>A closer look at where your belongings are handled and stored.</p>
         </div>

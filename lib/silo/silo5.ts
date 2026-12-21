@@ -425,7 +425,7 @@ export const SILO5_PAGES: SiloPageContent[] = [
     introH2: "Moving between emirates, in brief",
     hero: [
       "Inter-emirate moves are the quiet majority of UAE relocations — Dubai to Abu Dhabi for a job, Dubai to Sharjah or Ajman for rent, Sharjah to Dubai for a commute. All handled as part of [moving and storage in Dubai](/moving-storage-dubai).",
-      "We operate warehouses in **Dubai, Sharjah and Ajman**, and collect from Abu Dhabi, Al Ain and the Northern Emirates with storage at the nearest facility. The problem is almost never the distance — it is that the two tenancies run on different calendars and rarely meet.",
+      "Our one warehouse is in **Dubai**. We collect from every emirate and store there. The problem is almost never the distance — it is that the two tenancies run on different calendars and rarely meet.",
     ],
     sections: [
       {
@@ -441,13 +441,13 @@ export const SILO5_PAGES: SiloPageContent[] = [
         h2: "Moving between emirates",
         columns: ["Route", "Typically", "Where goods are stored if needed"],
         rows: [
-          ["Dubai ↔ Sharjah", "Same day", "Facility in the relevant emirate"],
-          ["Dubai ↔ Ajman", "Same day", "Facility in the relevant emirate"],
-          ["Dubai ↔ Abu Dhabi", "Same day, mid-morning start", "Nearest facility — Abu Dhabi is collection-only"],
-          ["Dubai ↔ Al Ain", "Same day, early planning", "Nearest facility"],
-          ["Dubai ↔ RAK / Fujairah / UAQ", "Same day", "Nearest facility"],
+          ["Dubai ↔ Sharjah", "Same day", "Our Dubai warehouse"],
+          ["Dubai ↔ Ajman", "Same day", "Our Dubai warehouse"],
+          ["Dubai ↔ Abu Dhabi", "Same day, mid-morning start", "Our Dubai warehouse"],
+          ["Dubai ↔ Al Ain", "Same day, early planning", "Our Dubai warehouse"],
+          ["Dubai ↔ RAK / Fujairah / UAQ", "Same day", "Our Dubai warehouse"],
         ],
-        note: "Collection coverage by district is on the [locations pages](/locations), each of which states plainly whether that emirate has a facility or is served as a collection area.",
+        note: "Collection coverage by district is on the [locations pages](/locations), each of which states plainly how that emirate is served.",
       },
       {
         kind: "checklist",
@@ -464,7 +464,7 @@ export const SILO5_PAGES: SiloPageContent[] = [
     faqs: [
       {
         q: "Do you move between all seven emirates?",
-        a: "Yes. We operate warehouses in Dubai, Sharjah and Ajman, and collect from Abu Dhabi, Al Ain and the Northern Emirates with storage at the nearest facility. Each location page states plainly which applies.",
+        a: "Yes. We collect from every emirate and store in our warehouse in Dubai.",
       },
       {
         q: "How long does a Dubai to Abu Dhabi move take?",
@@ -476,7 +476,7 @@ export const SILO5_PAGES: SiloPageContent[] = [
       },
       {
         q: "Are my goods stored in the emirate I am moving to?",
-        a: "In Dubai, Sharjah and Ajman, yes — we have warehouses in each. Abu Dhabi and the Northern Emirates are served as collection areas with storage at the nearest facility, and the location pages say so rather than implying a local warehouse.",
+        a: "Only if you are moving to Dubai. Our one warehouse is in Dubai, so anything that needs storing is kept there, and every other emirate is a collection area.",
       },
     ],
 

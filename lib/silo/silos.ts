@@ -78,14 +78,14 @@ export const SILOS: Record<SiloKey, SiloDef> = {
     name: "Moving & Storage Sharjah",
     hub: "/moving-storage-sharjah",
     anchor: "movers in Sharjah",
-    blurb: "Packing, moving and local storage in Sharjah.",
+    blurb: "Packing, moving and storage for Sharjah.",
   },
   s9: {
     key: "s9",
     name: "Moving & Storage Ajman",
     hub: "/moving-storage-ajman",
     anchor: "movers in Ajman",
-    blurb: "Packing, moving and local storage in Ajman.",
+    blurb: "Packing, moving and storage for Ajman.",
   },
   s10: {
     key: "s10",

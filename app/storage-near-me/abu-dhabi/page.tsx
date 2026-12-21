@@ -15,7 +15,7 @@ const c: NearMeCity = {
   kicker: "Storage near you in Abu Dhabi",
   lede: "No warehouse trip needed. We pick up from your Abu Dhabi address, store your belongings securely at our facility and deliver them back when you need them.",
   explainHead: "Storage near me, without the trip",
-  explainIntro: "Abu Dhabi is a pickup service: we collect from your address and store at our nearest facility, so you never drive to a warehouse.",
+  explainIntro: "Abu Dhabi is a pickup service: we collect from your address and store at our warehouse in Dubai, so you never drive to a warehouse.",
   explain: [
     { h: "We come to you", p: "A crew wraps, carries and loads at your building in Abu Dhabi." },
     { h: "Stored at our facility", p: "Your items are taken to our CCTV-monitored, access-controlled facility." },
@@ -36,7 +36,7 @@ const c: NearMeCity = {
     { name: "Khalifa City", href: "/locations/abu-dhabi/khalifa-city" },
   ],
   faqs: [
-    { q: "Do you have a storage facility in Abu Dhabi?", a: "Abu Dhabi is a pickup service: we collect from your address and store your items at our nearest facility, so you never drive to a warehouse." },
+    { q: "Do you have a storage facility in Abu Dhabi?", a: "Abu Dhabi is a pickup service: we collect from your address and store your items at our warehouse in Dubai, so you never drive to a warehouse." },
     { q: "Is this a private storage unit?", a: "No. Your items are stored in secure shared warehouse space, itemised and barcoded, rather than in a locker or private unit of your own." },
     { q: "Is there a long-term contract?", a: "No. Storage is month to month, so you can extend, add items or collect everything back when it suits you." },
     { q: "How does pricing work?", a: "You pay only for the space your items use. Share what you are storing and we send a written, itemised quote after your call. There is no obligation to go ahead." },

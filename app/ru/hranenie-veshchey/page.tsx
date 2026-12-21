@@ -44,7 +44,7 @@ const FACTS = [
 // "Why SafeStorage" cards — same eight as safestorage.in/storage-quote, same order, with the
 // illustration for each from components/landing/why-art.ts (index-matched).
 const WHY = [
-  { Icon: Video, t: "Видеонаблюдение", d: "Круглосуточно на наших складах" },
+  { Icon: Video, t: "Видеонаблюдение", d: "Круглосуточно на нашем складе" },
   { Icon: Bug, t: "Защита от вредителей", d: "Регулярная профессиональная обработка" },
   { Icon: Droplet, t: "Чисто и сухо", d: "Помещения без сырости, за которыми следят" },
   { Icon: Lock, t: "Контроль доступа", d: "Вход только для уполномоченных" },

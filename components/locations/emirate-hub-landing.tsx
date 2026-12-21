@@ -29,8 +29,8 @@ import p from "@/components/locations/location-landing.module.css"
  * renderer untouched, so converting one hub never silently restyles five
  * others. Add a photo to HUB_HERO in emirate-hub.tsx and that hub moves over.
  *
- * WHAT THIS PAGE HAS TO GET RIGHT. The facility claim. Half of these emirates
- * have a warehouse and half do not, and the difference is read from
+ * WHAT THIS PAGE HAS TO GET RIGHT. The facility claim. There is one warehouse, in
+ * Dubai; every other emirate is a collection area. The wording is read from
  * lib/facilities.ts rather than written into copy. That sentence is reproduced
  * here verbatim and must not be softened: claiming warehouses we do not operate
  * is a Google Business Profile suspension risk as well as being untrue.

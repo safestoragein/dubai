@@ -42,7 +42,7 @@ const c: NearMeCity = {
     { name: "Silicon Oasis", href: "/locations/dubai/dubai-silicon-oasis" },
   ],
   faqs: [
-    { q: "Do you have a storage facility near me?", a: "We run warehouses in Dubai, Sharjah and Ajman and pick up from your address, so you do not need to drive to the facility. Tell us your area in the form and we confirm pickup when we call." },
+    { q: "Do you have a storage facility near me?", a: "Our warehouse is in DIP-1, Dubai, and we pick up from your address, so you do not need to drive to the facility. Tell us your area in the form and we confirm pickup when we call." },
     { q: "Is this a private storage unit?", a: "No. Your items are stored in secure shared warehouse space, itemised and barcoded, rather than in a locker or private unit of your own." },
     { q: "Is there a long-term contract?", a: "No. Storage is month to month, so you can extend, add items or collect everything back when it suits you." },
     { q: "How does pricing work?", a: "You pay only for the space your items use. Share what you are storing and we send a written, itemised quote after your call. There is no obligation to go ahead." },

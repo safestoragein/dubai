@@ -62,7 +62,7 @@ export type EmirateDef = {
    * facility we do not operate is a Google Business Profile suspension risk,
    * and it is also just untrue.
    */
-  facilityKey: "dubai" | "sharjah" | "ajman" | null
+  facilityKey: "dubai" | null
   /** Two well-known districts, for the canonical FAQ set. */
   sampleDistricts: [string, string]
   /** The university this emirate's students come from. */

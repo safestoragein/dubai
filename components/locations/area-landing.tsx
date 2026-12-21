@@ -256,7 +256,7 @@ export const AREA_HERO: Record<string, { src: string; alt: string }> = {
   },
   "abu-dhabi/khalifa-city": {
     src: "/landing/khalifa-city-hero.webp",
-    alt: "A SafeStorage crew wheeling a wrapped sofa into the warehouse in Khalifa City, Abu Dhabi, with the racking inside and the mosque minarets behind",
+    alt: "A SafeStorage crew wheeling a wrapped sofa in Khalifa City, Abu Dhabi, with racking and mosque minarets behind",
   },
   "abu-dhabi/al-shamkha": {
     src: "/landing/al-shamkha-hero.webp",

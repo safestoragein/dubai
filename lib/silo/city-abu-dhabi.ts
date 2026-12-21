@@ -3,9 +3,9 @@ import type { SiloPageContent } from "./types"
 /**
  * SILO 13 · /self-storage-abu-dhabi — storage collected from Abu Dhabi.
  *
- * SCOPE HONESTY: SafeStorage has warehouses in Dubai, Sharjah and Ajman only.
+ * SCOPE HONESTY: SafeStorage has ONE warehouse, in DIP-1, Dubai.
  * Abu Dhabi is a door-to-door collection service; goods are stored at our
- * nearest facility. No page here claims an Abu Dhabi facility, and per the
+ * Dubai warehouse. No page here claims an Abu Dhabi facility, and per the
  * owner rule for AE pages there are no prices anywhere — EXCEPT the one
  * "from 12 AED/sq ft per month" starting figure on PRICES (owner request 2026-12-05, same figure as
  * /self-storage-dubai/prices). No other page here states a number.
@@ -26,7 +26,7 @@ export const AD_STORAGE_HUB: SiloPageContent = {
   path: HUB,
   crumb: "Storage Abu Dhabi",
   navLabel: "Self storage in Abu Dhabi",
-  navBlurb: "Collection from your door, storage at our nearest facility, delivery back on request.",
+  navBlurb: "Collection from your door, storage in Dubai, delivery back on request.",
   title: "Self Storage in Abu Dhabi | Collected From Your Door",
   description:
     "Self storage in Abu Dhabi without the drive: we wrap, barcode and collect from your address, store monthly with no lock-in, and deliver back when you ask.",
@@ -36,8 +36,8 @@ export const AD_STORAGE_HUB: SiloPageContent = {
   h1: "Self Storage in Abu Dhabi, Collected From Your Door",
   introH2: "How storage works for Abu Dhabi addresses",
   hero: [
-    "Most people looking for [self storage in Abu Dhabi](/self-storage-abu-dhabi) expect to rent a unit, load their own car and drive it over. Ours works the other way round. A crew comes to your flat, villa or office, wraps and barcodes your belongings, collects them, and stores them at our nearest facility. You never carry a box to a unit.",
-    "To be plain about where the goods go: SafeStorage runs warehouses in Dubai, Sharjah and Ajman, not in Abu Dhabi. Abu Dhabi is a collection and delivery service. If what you need is a unit you can walk into in Mussafah, a local yard will suit you better, and we would rather say so than oversell.",
+    "Most people looking for [self storage in Abu Dhabi](/self-storage-abu-dhabi) expect to rent a unit, load their own car and drive it over. Ours works the other way round. A crew comes to your flat, villa or office, wraps and barcodes your belongings, collects them, and stores them at our Dubai warehouse. You never carry a box to a unit.",
+    "To be plain about where the goods go: SafeStorage has one warehouse, in Dubai, and none in Abu Dhabi. Abu Dhabi is a collection and delivery service. If what you need is a unit you can walk into in Mussafah, a local yard will suit you better, and we would rather say so than oversell.",
     "What you get in exchange is no vehicle hire, no multiple trips over the bridge, and no lock-in. Storage is billed monthly on the space your goods occupy, and anything can come back to an Abu Dhabi address when you ask.",
   ],
   sections: [
@@ -49,7 +49,7 @@ export const AD_STORAGE_HUB: SiloPageContent = {
         { h: "Tell us the address and what is going", p: "The district, building, floor, lift situation and a rough list or a few photos. A free itemised quote follows, with transport shown on its own line." },
         { h: "We book the access", p: "Tower service lifts, villa gate registrations and any move permit are arranged before the crew turns up, so nobody waits in a lobby." },
         { h: "Wrapped and barcoded at the door", p: "Furniture is wrapped where it stands, boxes are labelled, and every item is scanned onto an inventory that follows it into storage." },
-        { h: "Collected and stored", p: "Goods travel to our nearest facility and are racked there under 24/7 CCTV. Billing runs month to month on the space used." },
+        { h: "Collected and stored", p: "Goods travel to our Dubai warehouse and are racked there under 24/7 CCTV. Billing runs month to month on the space used." },
         { h: "Delivered back on request", p: "Ask for all of it or a single carton and it is returned to your Abu Dhabi address, normally within 24 to 48 hours." },
       ],
     },
@@ -108,7 +108,7 @@ export const AD_STORAGE_HUB: SiloPageContent = {
   faqs: [
     {
       q: "Do you have a storage facility in Abu Dhabi?",
-      a: "No. Our warehouses are in Dubai, Sharjah and Ajman. In Abu Dhabi we run the collection and delivery service and store your goods at our nearest facility.",
+      a: "No. Our one warehouse is in Dubai. In Abu Dhabi we run the collection and delivery service and store your goods there.",
     },
     {
       q: "Do I need to bring my things to you?",
@@ -158,7 +158,7 @@ export const AD_STORAGE_PAGES: SiloPageContent[] = [
     introH2: "Storing your home, without a unit to visit",
     hero: [
       "If you are looking for [self storage in Abu Dhabi](/self-storage-abu-dhabi) for the contents of a home, the practical question is usually not size but timing. A lease ends before the next begins, a posting abroad is confirmed at short notice, or a villa is being renovated around you. Personal storage covers that gap.",
-      "We collect from your address in Abu Dhabi, wrap each piece, barcode it and store it at our nearest facility. We do not have a warehouse in Abu Dhabi itself, so this is a collection and delivery service rather than a unit you drive to.",
+      "We collect from your address in Abu Dhabi, wrap each piece, barcode it and store it at our Dubai warehouse. We do not have a warehouse in Abu Dhabi itself, so this is a collection and delivery service rather than a unit you drive to.",
       "That suits people who would rather not hire a van, carry a sofa down a tower, or spend weekends shuttling boxes across the bridge.",
     ],
     sections: [
@@ -222,7 +222,7 @@ export const AD_STORAGE_PAGES: SiloPageContent[] = [
         kind: "prose",
         h2: "Heat, humidity and what we do about them",
         paras: [
-          "Abu Dhabi summers are hard on furniture left in a hot garage or an unventilated store. Wood dries and splits, leather sticks to itself, and cardboard softens when humidity swings. Our facilities are climate-aware and monitored by 24/7 CCTV, and goods are wrapped at your address before they ever sit in a vehicle.",
+          "Abu Dhabi summers are hard on furniture left in a hot garage or an unventilated store. Wood dries and splits, leather sticks to itself, and cardboard softens when humidity swings. Our warehouse is climate-aware and monitored by 24/7 CCTV, and goods are wrapped at your address before they ever sit in a vehicle.",
           "If you are moving as well as storing, the packing and transport side is described on our [Abu Dhabi movers page](/moving-storage-abu-dhabi), and everything is held under one inventory either way.",
         ],
       },
@@ -242,7 +242,7 @@ export const AD_STORAGE_PAGES: SiloPageContent[] = [
       },
       {
         q: "Is my furniture stored in Abu Dhabi?",
-        a: "No. Our warehouses are in Dubai, Sharjah and Ajman. Goods are collected in Abu Dhabi and stored at our nearest facility.",
+        a: "No. Our one warehouse is in Dubai. Goods are collected in Abu Dhabi and stored there.",
       },
       {
         q: "Can you store a whole villa?",
@@ -279,7 +279,7 @@ export const AD_STORAGE_PAGES: SiloPageContent[] = [
     introH2: "Offsite storage for Abu Dhabi companies",
     hero: [
       "Companies that look for [self storage in Abu Dhabi](/self-storage-abu-dhabi) are rarely short of ambition and often short of floor. A seasonal product line, a finished fit-out, a spare set of exhibition stands or a distributor's slow-moving stock all take up space the business is paying a lease on.",
-      "We collect from your office, shop or unit anywhere we serve in Abu Dhabi, count and barcode what we take, and store it at our nearest facility. We do not operate a warehouse in Abu Dhabi, so this works best for goods you need access to on notice rather than by the hour.",
+      "We collect from your office, shop or unit anywhere we serve in Abu Dhabi, count and barcode what we take, and store it at our Dubai warehouse. We do not operate a warehouse in Abu Dhabi, so this works best for goods you need access to on notice rather than by the hour.",
       "Billing is monthly on the space used, there is no lock-in, and stock can come back to your door in part or in full.",
     ],
     sections: [
@@ -348,7 +348,7 @@ export const AD_STORAGE_PAGES: SiloPageContent[] = [
     faqs: [
       {
         q: "Do you have a warehouse in Mussafah?",
-        a: "No. Our facilities are in Dubai, Sharjah and Ajman. We collect from Mussafah and elsewhere in Abu Dhabi and store at our nearest facility.",
+        a: "No. Our one warehouse is in Dubai. We collect from Mussafah and elsewhere in Abu Dhabi and store there.",
       },
       {
         q: "Can you store pallets?",
@@ -397,7 +397,7 @@ export const AD_STORAGE_PAGES: SiloPageContent[] = [
     introH2: "Archives that leave the office but not your control",
     hero: [
       "A growing archive is one of the quietest costs of running a company. If you have been searching for [self storage in Abu Dhabi](/self-storage-abu-dhabi) because filing cabinets are crowding out desks, boxed records collected and held offsite are the cleaner answer.",
-      "We collect the boxes from your office, label and index each one, and store them at our nearest facility. We have no warehouse in Abu Dhabi itself, so retrieval is a booked delivery, not a walk-in visit.",
+      "We collect the boxes from your office, label and index each one, and store them at our Dubai warehouse. We have no warehouse in Abu Dhabi itself, so retrieval is a booked delivery, not a walk-in visit.",
       "When you need a file back, you ask for the box by reference and it comes to your office. Billing is monthly on the space used, with no lock-in.",
     ],
     sections: [
@@ -465,7 +465,7 @@ export const AD_STORAGE_PAGES: SiloPageContent[] = [
     faqs: [
       {
         q: "Is the archive stored in Abu Dhabi?",
-        a: "No. Our warehouses are in Dubai, Sharjah and Ajman. We collect from your Abu Dhabi office and deliver retrieved boxes back to it.",
+        a: "No. Our one warehouse is in Dubai. We collect from your Abu Dhabi office and deliver retrieved boxes back to it.",
       },
       {
         q: "How fast can I get a box back?",
@@ -513,7 +513,7 @@ export const AD_STORAGE_PAGES: SiloPageContent[] = [
     introH2: "Storage for the break, without a campus unit",
     hero: [
       "If you need [self storage in Abu Dhabi](/self-storage-abu-dhabi) for a room's worth of belongings over the summer or a semester break, the awkward part is rarely the volume. It is that you are leaving in days, the residence closes, and nothing you own fits in a suitcase.",
-      "We collect from your residence or flat in Abu Dhabi, barcode each box and item, and store them at our nearest SafeStorage facility. We do not have a warehouse in Abu Dhabi, and we are not located on or run by any university: this is a collection and delivery service, so the things you leave behind are held in one of our facilities outside the city until you ask for them.",
+      "We collect from your residence or flat in Abu Dhabi, barcode each box and item, and store them at our SafeStorage warehouse in Dubai. We do not have a warehouse in Abu Dhabi, and we are not located on or run by any university: this is a collection and delivery service, so the things you leave behind are held in our Dubai warehouse until you ask for them.",
       "When term starts we deliver everything back to the same address, or to a new one if you have moved.",
     ],
     sections: [
@@ -546,7 +546,7 @@ export const AD_STORAGE_PAGES: SiloPageContent[] = [
           { h: "Tell us what you have", p: "Send the area, the rough number of boxes and any larger pieces, with your leave date. The quote is free and itemised." },
           { h: "We arrange access", p: "Residences and towers have their own gate, lift and visitor rules. We confirm a collection time that works with them." },
           { h: "Wrapped and barcoded at your door", p: "Each box and item is scanned, so the inventory shows exactly what was collected." },
-          { h: "Stored at our nearest facility", p: "Your things are held at one of our facilities outside Abu Dhabi, month to month, with no lock-in." },
+          { h: "Stored in Dubai", p: "Your things are held at our warehouse in Dubai, month to month, with no lock-in." },
           { h: "Delivered back when term starts", p: "Tell us the date and the address. A single box or the whole lot can come back, normally within 24 to 48 hours of asking." },
         ],
       },
@@ -584,7 +584,7 @@ export const AD_STORAGE_PAGES: SiloPageContent[] = [
     faqs: [
       {
         q: "Do you have a student storage facility in Abu Dhabi?",
-        a: "No. Our warehouses are in Dubai, Sharjah and Ajman. We collect from your residence in Abu Dhabi and store your things at our nearest facility. We are not located on a campus.",
+        a: "No. Our one warehouse is in Dubai. We collect from your residence in Abu Dhabi and store your things there. We are not located on a campus.",
       },
       {
         q: "Can you store my things over the summer?",
@@ -636,7 +636,7 @@ export const AD_STORAGE_PAGES: SiloPageContent[] = [
     introH2: "What storage in Abu Dhabi costs",
     hero: [
       "Storage prices in Abu Dhabi start from 12 AED/sq ft per month. That is the starting rate for [self storage in Abu Dhabi](/self-storage-abu-dhabi), and it is charged on the space your things take up, not on a fixed unit size.",
-      "We collect from your address in Abu Dhabi and store your goods at our nearest SafeStorage facility. We do not have a warehouse in Abu Dhabi itself, so the collection and delivery is a separate line on your quote.",
+      "We collect from your address in Abu Dhabi and store your goods at our SafeStorage warehouse in Dubai. We do not have a warehouse in Abu Dhabi itself, so the collection and delivery is a separate line on your quote.",
       "There is no lock-in. Billing is monthly and stops when your things are delivered back, so a short stay is billed as a short stay.",
     ],
     sections: [
@@ -646,7 +646,7 @@ export const AD_STORAGE_PAGES: SiloPageContent[] = [
         intro: "Every quote shows each line separately, so you can see what you are paying for.",
         columns: ["Line", "What it covers", "How it is worked out"],
         rows: [
-          ["Storage", "Space for your goods at our nearest facility", "From 12 AED/sq ft per month, on the space used"],
+          ["Storage", "Space for your goods at our Dubai warehouse", "From 12 AED/sq ft per month, on the space used"],
           ["Collection and delivery", "Crew and vehicle from your Abu Dhabi address, and back again", "Quoted separately, by district, floor and access"],
           ["Packing materials", "Wrap, boxes and protection, if you want us to pack", "Only if you ask for them"],
           ["Retrieval", "Bringing one item or everything back to you", "Quoted when you ask, normally 24 to 48 hours"],
@@ -673,7 +673,7 @@ export const AD_STORAGE_PAGES: SiloPageContent[] = [
           { h: "Send the details", p: "Fill in the form on this page with your area, the floor and roughly what you are storing." },
           { h: "We call you back", p: "A member of our team confirms access at your address and asks about anything unusual." },
           { h: "You get an itemised quote", p: "Storage, collection and any extras are shown line by line, with no hidden fees." },
-          { h: "We collect and store", p: "Your goods are wrapped, barcoded and stored at our nearest facility, month to month." },
+          { h: "We collect and store", p: "Your goods are wrapped, barcoded and stored at our Dubai warehouse, month to month." },
           { h: "Delivered back on request", p: "Tell us the date and address. Billing stops once your things are delivered." },
         ],
       },
@@ -712,7 +712,7 @@ export const AD_STORAGE_PAGES: SiloPageContent[] = [
       },
       {
         q: "Do you have a storage facility in Abu Dhabi?",
-        a: "No. Our warehouses are in Dubai, Sharjah and Ajman. We collect from your address in Abu Dhabi and store your goods at our nearest facility.",
+        a: "No. Our one warehouse is in Dubai. We collect from your address in Abu Dhabi and store your goods there.",
       },
       {
         q: "Are there hidden fees?",

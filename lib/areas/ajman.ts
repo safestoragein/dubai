@@ -8,35 +8,32 @@ import type { EmirateDef } from "./types"
  * children at all, so the Arabic and English trees did not mirror and the
  * hreflang pairs could not resolve.
  *
- * Ajman HAS a warehouse (facilityKey "ajman", matching lib/facilities.ts), so
- * goods collected here are stored here. The address is not published yet —
- * pages say the facility exists and stop, which is what storageLocationSentence
- * does automatically. Fill in the address in lib/facilities.ts and every page
- * updates itself.
+ * There is NO warehouse in Ajman (facilityKey null). Goods collected here are
+ * stored in our one warehouse, DIP-1, Dubai. See lib/facilities.ts.
  */
 export const AJMAN: EmirateDef = {
   slug: "ajman",
   name: "Ajman",
-  facilityKey: "ajman",
+  facilityKey: null,
   sampleDistricts: ["Al Nuaimiya", "Al Rashidiya"],
   university: "Ajman University",
   hub: {
-    title: "Self Storage Ajman | Collected From Your Door, Stored In Ajman",
+    title: "Self Storage Ajman | Collection From Your Door",
     description:
-      "Self storage in Ajman, charged only on the space your items use. We operate a warehouse in the emirate, collect from your address across twelve districts, and store locally.",
+      "Self storage in Ajman, charged only on the space your items use. We collect from your address across twelve districts and store at our warehouse in Dubai.",
     keywords:
       "self storage ajman, storage ajman, storage units ajman, furniture storage ajman, تخزين عجمان",
     h1: "Self Storage in Ajman",
     blurb:
-      "We operate a warehouse in Ajman, so what we collect in the emirate stays in the emirate. The crew comes to your address, wraps and loads, and brings it back whenever you ask.",
+      "We collect in Ajman and store in our warehouse in Dubai. The crew comes to your address, wraps and loads, and brings it back whenever you ask.",
     intro: [
       "Ajman is where a great many people who work in Dubai and Sharjah actually live, and the flats reflect that: affordable, compact, and short of anywhere to put things. What is scarcer here than storage space is anyone who will come and collect — most published rates assume you will arrive with a truck and do the carrying yourself.",
-      "We run it the other way round. Tell us roughly what you have, we come to your Ajman address, wrap and load, and store it at our facility in the emirate. Storage is charged on the floor space your things actually occupy — and when you want any of it back, we bring it to you.",
+      "We run it the other way round. Tell us roughly what you have, we come to your Ajman address, wrap and load, and store it at our warehouse in Dubai. Storage is charged on the floor space your things actually occupy — and when you want any of it back, we bring it to you.",
     ],
     faqs: [
       {
         q: "Do you have a warehouse in Ajman?",
-        a: "Yes. We operate a facility in Ajman, so goods collected in the emirate are stored in the emirate rather than driven to Dubai and back. On top of that we run the collection service — the crew comes to your address, wraps and loads, and takes everything to the facility.",
+        a: "No. Our one warehouse is in DIP-1, Dubai. We run a collection service in Ajman: the crew comes to your address, wraps and loads, and takes everything to our Dubai warehouse.",
       },
       {
         q: "Which areas of Ajman do you collect from?",
@@ -71,7 +68,7 @@ export const AJMAN: EmirateDef = {
         },
         {
           q: "I am moving from Ajman to Sharjah. Do you cover both ends?",
-          a: "Yes, and it is a route we run constantly — we have warehouses in both emirates. We empty the Ajman flat on your key-return date and deliver to the Sharjah address when it is ready, however far apart those dates are.",
+          a: "Yes, and it is a route we run constantly. We empty the Ajman flat on your key-return date and deliver to the Sharjah address when it is ready, however far apart those dates are.",
         },
       ],
       nearby: ["al-rashidiya", "al-rumailah", "al-bustan", "al-hamidiya"],
@@ -228,14 +225,14 @@ export const AJMAN: EmirateDef = {
         "The housing mix means the bookings vary more than elsewhere: villa clearances of 200 to 300 square feet alongside flat bookings of 40 to 100. A meaningful share of residents work in Dubai and chose Al Hamidiya specifically for the highway access, so lease-gap bookings tied to a Dubai job change are common. Access is generally straightforward with parking available, though a few of the apartment buildings have no service lift and the floor number decides the crew. The highway proximity also means noise and traffic are not a scheduling constraint the way central Ajman's souk streets are — a morning or an afternoon collection works equally well here.",
       ],
       uses: [
-        { icon: "🚗", title: "Short-notice collections", desc: "The quickest part of Ajman to reach. Same or next day is realistic." },
+        { icon: "🚗", title: "Short-notice collections", desc: "The quickest part of Ajman to reach, so short notice is easier here." },
         { icon: "🔑", title: "Dubai job changes", desc: "A commute-driven area, so lease gaps follow employment rather than the calendar." },
         { icon: "🏡", title: "Mixed villa and flat work", desc: "200 to 300 square feet for a villa, 40 to 100 for a flat." },
       ],
       faqs: [
         {
           q: "How quickly can you collect from Al Hamidiya?",
-          a: "It is the quickest part of Ajman for us to reach, so same-day for a small flat and next-day for most things is realistic. Villa collections still want a day or two of notice so the right crew is allocated.",
+          a: "It is the quickest part of Ajman for us to reach, so short notice is easier here than elsewhere. Tell us your date when you ask. Villa collections need more notice so the right crew is allocated.",
         },
         {
           q: "Does it matter what time of day you come?",
@@ -267,7 +264,7 @@ export const AJMAN: EmirateDef = {
         },
         {
           q: "Can you collect at short notice?",
-          a: "Usually yes — the Emirates Road access makes this a quick area to reach. The variable is the building's own procedure, which is why we ask which tower before confirming a same-day slot.",
+          a: "Usually yes — the Emirates Road access makes this a quick area to reach. The variable is the building's own procedure, which is why we ask which tower before confirming a short-notice slot.",
         },
       ],
       nearby: ["al-jurf", "al-zahra", "al-mowaihat", "free-zone"],
@@ -281,7 +278,7 @@ export const AJMAN: EmirateDef = {
         "Ajman Free Zone licences frequently come with a flexi-desk and nowhere to put anything. This is where the stock goes.",
       character: [
         "Ajman Free Zone sits by the port on the western side of the emirate, and it licenses a very large number of small trading, e-commerce and service companies — many of them on flexi-desk packages with no physical premises attached at all.",
-        "That is precisely the gap this serves. A licensed company with no warehouse still receives stock, still accumulates records, and still needs somewhere for samples and equipment that is not a director's spare room. We receive inbound shipments with notice, hold goods against your own references, and release quantities on request — normally within 24 to 48 hours. Two things are worth stating plainly. First, storage is not a licensed premises and cannot be registered as one; if your licence requires physical space, storage does not satisfy that. Second, our facilities are ordinary commercial warehouses rather than bonded free-zone space, so if your model involves re-export under a customs suspension, take advice specific to your licence before storing anywhere. For a company selling domestically, none of that applies and the arrangement is straightforward.",
+        "That is precisely the gap this serves. A licensed company with no warehouse still receives stock, still accumulates records, and still needs somewhere for samples and equipment that is not a director's spare room. We receive inbound shipments with notice, hold goods against your own references, and release quantities on request — normally within 24 to 48 hours. Two things are worth stating plainly. First, storage is not a licensed premises and cannot be registered as one; if your licence requires physical space, storage does not satisfy that. Second, our warehouse in Dubai is an ordinary commercial warehouse rather than bonded free-zone space, so if your model involves re-export under a customs suspension, take advice specific to your licence before storing anywhere. For a company selling domestically, none of that applies and the arrangement is straightforward.",
       ],
       uses: [
         { icon: "📦", title: "Stock for flexi-desk companies", desc: "Received with notice, held against your references, released on request." },
@@ -295,7 +292,7 @@ export const AJMAN: EmirateDef = {
         },
         {
           q: "Are you inside the free zone for customs purposes?",
-          a: "No — these are ordinary commercial warehouses, not bonded free-zone space. For a company selling domestically that is the simpler arrangement. If your model involves re-export or duty suspension, take advice specific to your licence and goods before storing anywhere.",
+          a: "No. Our warehouse is in Dubai and is an ordinary commercial warehouse, not bonded free-zone space. For a company selling domestically that is the simpler arrangement. If your model involves re-export or duty suspension, take advice specific to your licence and goods before storing anywhere.",
         },
       ],
       nearby: ["al-jurf", "emirates-city", "al-bustan", "al-mowaihat"],

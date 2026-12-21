@@ -12,11 +12,9 @@
  *
  * FACILITY CLAIMS
  * ---------------
- * SafeStorage operates warehouses in Dubai, Sharjah AND Ajman. Which emirates
- * have a facility, and which addresses may be published, is owned by
- * lib/facilities.ts — never hard-code either into copy here. The Sharjah and
- * Ajman addresses are not published yet; pages say the facility exists without
- * naming a street. Never invent or approximate one (GBP suspension risk).
+ * SafeStorage has ONE warehouse, DIP-1, Dubai. There is none in Sharjah or Ajman (see
+ * lib/facilities.ts). Never state or imply otherwise in copy here (GBP
+ * suspension risk).
  */
 
 export type SharjahArea = {
@@ -448,7 +446,7 @@ export const SHARJAH_AREAS: SharjahArea[] = [
     faqs: [
       {
         q: "Do you rent warehouse space in the Sharjah industrial areas?",
-        a: "No, and we would rather be clear about it than waste your time. We do not lease units by the square metre — we take custody of your goods and store them at our own Sharjah warehouse, charged on the floor space they occupy. If you need a warehouse to hold yourself in Sajaa or Industrial Area 10 to 18, you want a commercial property agent, not us.",
+        a: "No, and we would rather be clear about it than waste your time. We do not lease units by the square metre — we take custody of your goods and store them at our own warehouse in Dubai, charged on the floor space they occupy. If you need a warehouse to hold yourself in Sajaa or Industrial Area 10 to 18, you want a commercial property agent, not us.",
       },
       {
         q: "How quickly can we get stock back when we need it?",

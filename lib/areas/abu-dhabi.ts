@@ -9,9 +9,9 @@ import type { EmirateDef } from "./types"
  * dhabi` another 1,000, and the site had no English page for either.
  *
  * ⚠ ABU DHABI IS COLLECTION-ONLY. `facilityKey` is null, matching
- * lib/facilities.ts, which lists warehouses in Dubai, Sharjah and Ajman only.
+ * lib/facilities.ts: the one warehouse is in DIP-1, Dubai.
  * Every page here therefore states plainly that goods are collected in the
- * emirate and stored at the nearest facility. Do NOT soften that into implying
+ * emirate and stored at the Dubai warehouse. Do NOT soften that into implying
  * a local warehouse — it is untrue, and claiming facilities you do not operate
  * is a Google Business Profile suspension risk.
  */
@@ -24,7 +24,7 @@ export const ABU_DHABI: EmirateDef = {
   hub: {
     title: "Abu Dhabi Areas We Collect From | Ten Districts",
     description:
-      "The ten Abu Dhabi districts we collect from, with lift, parking and access notes for each. We wrap and load at your address and store at our nearest facility.",
+      "The ten Abu Dhabi districts we collect from, with lift, parking and access notes for each. We wrap and load at your address and store at our Dubai warehouse.",
     keywords:
       "abu dhabi collection areas, al reem island storage, khalifa city storage, mussafah storage pickup",
     h1: "Our Collection Areas in Abu Dhabi",
@@ -33,12 +33,12 @@ export const ABU_DHABI: EmirateDef = {
       "We collect from ten districts across Abu Dhabi — the islands, the mainland suburbs and Mussafah — wrap and load at your address, and store your things indoors. You do not drive anything anywhere.",
     intro: [
       "Abu Dhabi's storage market is smaller and further out than Dubai's, which means the yards are mostly in Mussafah and ICAD and the drive from Al Reem or Saadiyat is not a small errand. What we run instead is the collection: the crew comes to your address, wraps the furniture, carries it down and takes it away.",
-      "Being straight about where it goes: we operate warehouses in Dubai, Sharjah and Ajman, and Abu Dhabi is a collection service with storage at our nearest facility. If what you want is a unit in Abu Dhabi that you hold a key to and can visit unannounced, a local self-storage yard suits you better and we would rather say so now than after you have booked. If what you want is your things out of the flat and safely somewhere, retrievable on request, this works well and it is what most people actually need.",
+      "Being straight about where it goes: our one warehouse is in Dubai, and Abu Dhabi is a collection service with storage there. If what you want is a unit in Abu Dhabi that you hold a key to and can visit unannounced, a local self-storage yard suits you better and we would rather say so now than after you have booked. If what you want is your things out of the flat and safely somewhere, retrievable on request, this works well and it is what most people actually need.",
     ],
     faqs: [
       {
         q: "Do you have a storage facility in Abu Dhabi?",
-        a: "No — we operate the collection and delivery service in Abu Dhabi and store at our nearest facility. Our warehouses are in Dubai, Sharjah and Ajman. If you specifically want a unit in Abu Dhabi you can drive to, a local yard is the better fit and we would rather tell you that plainly.",
+        a: "No — we operate the collection and delivery service in Abu Dhabi and store at our warehouse in Dubai. If you specifically want a unit in Abu Dhabi you can drive to, a local yard is the better fit and we would rather tell you that plainly.",
       },
       {
         q: "How much does storage cost in Abu Dhabi?",
@@ -73,7 +73,7 @@ export const ABU_DHABI: EmirateDef = {
         },
         {
           q: "Where do my things actually go?",
-          a: "We collect on Al Reem and store at our nearest facility — our warehouses are in Dubai, Sharjah and Ajman rather than Abu Dhabi. Retrieval back to an Abu Dhabi address is normally arranged within 24 to 48 hours.",
+          a: "We collect on Al Reem and store at our warehouse in Dubai, not in Abu Dhabi. Retrieval back to an Abu Dhabi address is normally arranged within 24 to 48 hours.",
         },
       ],
       nearby: ["al-khalidiyah", "al-bateen", "saadiyat-island", "al-mushrif"],

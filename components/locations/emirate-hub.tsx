@@ -26,9 +26,9 @@ import {
  *
  * WHAT THIS PAGE HAS TO GET RIGHT
  * -------------------------------
- * The facility claim. Half of these emirates have a warehouse and half do not,
- * and the difference is read from lib/facilities.ts through the EmirateDef
- * rather than written into copy. An emirate with no facility says so plainly —
+ * The facility claim. There is one warehouse, in Dubai; every other
+ * emirate is a collection area. The wording is read from lib/facilities.ts
+ * rather than written into copy. Each page says so plainly —
  * claiming warehouses you do not operate is a Google Business Profile
  * suspension risk as well as being untrue.
  *
@@ -143,7 +143,7 @@ export default function EmirateHub({ emirate }: { emirate: EmirateDef }) {
             )}
               {/* The facility claim, from lib/facilities.ts. Repeated on every
                   hub and every area page because either can be someone's first
-                  landing, and it changes on its own if a warehouse opens. */}
+                  landing, so it cannot drift between pages. */}
               <div className="mt-8 rounded-lg border-l-4 border-dubai-gold bg-gray-50 p-5">
                 <strong className="text-dubai-navy">Where your things actually go.</strong>{" "}
                 <span className="text-gray-700">

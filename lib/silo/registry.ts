@@ -215,7 +215,7 @@ export const HAND_WRITTEN: Record<string, { silo: SiloKey; label: string; blurb:
   "/moving-storage-sharjah": {
     silo: "s8",
     label: "All Sharjah movers",
-    blurb: "Packing, moving and local storage across Sharjah.",
+    blurb: "Packing, moving and storage across Sharjah.",
   },
 
   // ---- City storage hubs (hub mode; hand-written route files) -----------------

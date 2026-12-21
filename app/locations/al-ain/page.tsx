@@ -30,8 +30,8 @@ import p from "@/components/locations/location-landing.module.css"
  * Al Ain has NO area pages, so there is no area marquee and nothing links down
  * — the districts are named as plain chips, not links to pages that do not
  * exist. And it has NO warehouse: the facility line comes from
- * lib/facilities.ts and says plainly that things are stored at our nearest
- * facility, which is what the shared hub said too.
+ * lib/facilities.ts and says plainly that things are stored at our Dubai
+ * warehouse, which is what the shared hub said too.
  *
  * The copy still lives in lib/areas/, so the facility claim and the FAQ set
  * cannot drift from the other seven hubs; this page only lays it out.
