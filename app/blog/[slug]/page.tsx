@@ -1,5 +1,6 @@
 import BlogPostDetail from "@/components/blog/blog-post-detail"
 import SchemaScript from "@/components/schema-script"
+import { blogFaqSchema } from "@/lib/blog-faq"
 import type { Metadata } from "next"
 import { cache } from "react"
 import { notFound, permanentRedirect } from "next/navigation"
@@ -291,6 +292,8 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     },
   }
 
+  const faqSchema = blogFaqSchema(bodyCleaned.description)
+
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -303,7 +306,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
   return (
     <>
-      <SchemaScript schema={[blogPostingSchema, breadcrumbSchema]} />
+      <SchemaScript schema={[blogPostingSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : [])]} />
       {/* The post row is already in hand, so the article renders on the server.
           It used to be handed to the client as a bare slug, which meant the HTML
           served to crawlers was a spinner reading "Loading article…" with a
