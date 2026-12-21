@@ -24,7 +24,7 @@ import Reveal from "./Reveal"
 const URL = "https://safestorage.ae/how-it-works"
 
 export const metadata: Metadata = {
-  title: { absolute: "How Self Storage Works in the UAE | Step by Step" },
+  title: { absolute: "How SafeStorage Works | Four Simple Steps" },
   description:
     "Learn how Safe Storage works across the UAE – easy booking, pickup, secure storage, and fast delivery for homes & businesses.",
   keywords:

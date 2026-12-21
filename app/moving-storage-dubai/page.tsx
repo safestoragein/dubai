@@ -28,11 +28,11 @@ import { HAND_WRITTEN, navFor, pagesInSilo } from "@/lib/silo/registry"
  */
 
 export const metadata: Metadata = {
-  title: { absolute: "Movers and Packers in Dubai | Moving and Storage Dubai" },
+  title: { absolute: "Moving and Storage Dubai | Move, Store and Deliver" },
   description:
-    "Movers and packers in Dubai who also store your things. We pack, move and hold goods monthly when dates slip, with one barcoded inventory. Free quote.",
+    "Moving and storage in Dubai with one team. We pack, move and hold goods monthly when dates slip, with one barcoded inventory. Free quote.",
   keywords:
-    "movers and packers in dubai, moving and storage dubai, movers in dubai, packers and movers dubai, moving companies in dubai, moving company dubai, moving and storage services uae, house shifting dubai",
+    "moving and storage dubai, moving and storage services uae, movers with storage dubai, house shifting with storage dubai",
   openGraph: {
     title: "Moving and Storage in Dubai — One Crew, One Job Number",
     description:
@@ -193,7 +193,7 @@ export default function MovingStorageDubaiPage() {
       <div className={`${s.page} ${sora.variable} ${manrope.variable}`}>
         <SplitHero
           eyebrow="Movers, packers & storage Dubai"
-          title="Movers and Packers in Dubai –"
+          title="Moving and Storage in Dubai –"
           titleAccent="One Crew, One Job Number"
           blurb="We pack, move and store — with monthly storage when your dates don't line up. No lock-in."
           image="/landing/svc-moving-hero.webp"

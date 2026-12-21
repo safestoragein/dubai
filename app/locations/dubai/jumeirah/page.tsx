@@ -11,7 +11,7 @@ import LocationLanding from "@/components/locations/location-landing"
    exactly as they saved it. FAQs cut to the owner's limit of five. */
 
 export const metadata: Metadata = {
-  title: { absolute: "Safe Storage Units Jumeirah | Secure Storage Dubai" },
+  title: { absolute: "Storage Units in Jumeirah | Collected From Your Door" },
   // "free villa pickup" in the spec: transport is charged (df0df39 / 166d65a).
   description:
     "Secure storage in Jumeirah with door-to-door villa pickup. Self Storage units for furniture, luxury items, and renovations.",
@@ -87,7 +87,7 @@ const jumeirahSchemas = [
     "@context": "https://schema.org",
     "@type": "WebPage",
     "@id": "https://safestorage.ae/locations/dubai/jumeirah#webpage",
-    name: "Safe Storage Units Jumeirah | Secure Storage Dubai",
+    name: "Storage Units in Jumeirah | Collected From Your Door",
     description:
       "Secure storage in Jumeirah with door-to-door villa pickup. Self Storage units for furniture, luxury items, and renovations.",
     url: "https://safestorage.ae/locations/dubai/jumeirah",

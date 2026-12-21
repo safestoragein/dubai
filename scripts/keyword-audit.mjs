@@ -58,7 +58,6 @@ const REGISTER = [
   { kw: "moving and storage dubai",        owner: "/moving-storage-dubai" },
   { kw: "warehouse storage dubai",         owner: "/business-storage-dubai/warehouse-storage" },
   { kw: "furniture storage dubai",         owner: "/personal-storage-dubai/furniture-storage" },
-  { kw: "car storage dubai",               owner: "/personal-storage-dubai/car-storage" },
   { kw: "document storage dubai",          owner: "/business-storage-dubai/document-storage" },
   { kw: "student storage dubai",           owner: "/personal-storage-dubai/student-storage" },
   // Terms these pages legitimately own. Without them the longest match on each
@@ -95,6 +94,9 @@ const REGISTER = [
   { kw: "storage during renovation",        owner: "/personal-storage-dubai/renovation-storage" },
   { kw: "sports equipment storage",         owner: "/personal-storage-dubai/sports-equipment-storage" },
   { kw: "clothes storage dubai",            owner: "/personal-storage-dubai/wardrobe-storage" },
+  { kw: "wardrobe storage dubai",           owner: "/personal-storage-dubai/wardrobe-storage" },
+  { kw: "retail stock storage dubai",       owner: "/business-storage-dubai/retail-stock-storage" },
+  { kw: "moving and storage abu dhabi",     owner: "/moving-storage-abu-dhabi" },
 
   // ---- Silo 3 -----------------------------------------------------------
   { kw: "archive storage dubai",            owner: "/business-storage-dubai/archive-storage" },
@@ -131,11 +133,11 @@ const REGISTER = [
   { kw: "leaving uae checklist",            owner: "/moving-storage-dubai/leaving-uae-checklist" },
   // Movers-and-packers expansion (Oct 2026). One owner per phrase; `allow` lists
   // pages whose own owned keyword contains the phrase as a substring.
-  { kw: "movers and packers in dubai",      owner: "/moving-storage-dubai",
+  { kw: "movers and packers in dubai",      owner: "/movers-dubai",
     allow: ["/moving-storage-dubai/villa-movers", "/moving-storage-dubai/dubai-marina-movers",
             "/moving-storage-dubai/silicon-oasis-movers", "/moving-storage-dubai/furniture-movers",
             "/moving-storage-dubai/house-movers"] },
-  { kw: "movers in dubai",                  owner: "/moving-storage-dubai", allow: ["/moving-storage-dubai/"] },
+  { kw: "movers in dubai",                  owner: "/movers-dubai", allow: ["/moving-storage-dubai/"] },
   { kw: "furniture movers",                 owner: "/moving-storage-dubai/furniture-movers" },
   { kw: "packers and movers near me",       owner: "/moving-storage-dubai/movers-near-me" },
   { kw: "cheap movers",                     owner: "/moving-storage-dubai/moving-cost" },
@@ -144,8 +146,8 @@ const REGISTER = [
   { kw: "movers and packers in business bay", owner: "/moving-storage-dubai/business-bay-movers" },
   { kw: "movers and packers in palm jumeirah", owner: "/moving-storage-dubai/palm-jumeirah-movers" },
   { kw: "movers and packers in dubai silicon oasis", owner: "/moving-storage-dubai/silicon-oasis-movers" },
-  { kw: "movers and packers in abu dhabi",  owner: "/moving-storage-abu-dhabi", allow: ["/moving-storage-abu-dhabi/"] },
-  { kw: "movers in abu dhabi",              owner: "/moving-storage-abu-dhabi", allow: ["/moving-storage-abu-dhabi/"] },
+  { kw: "movers and packers in abu dhabi",  owner: "/movers-abu-dhabi", allow: ["/moving-storage-abu-dhabi/"] },
+  { kw: "movers in abu dhabi",              owner: "/movers-abu-dhabi", allow: ["/moving-storage-abu-dhabi/"] },
   { kw: "villa movers in abu dhabi",        owner: "/moving-storage-abu-dhabi/villa-movers" },
   { kw: "furniture movers in abu dhabi",    owner: "/moving-storage-abu-dhabi/furniture-movers" },
   { kw: "house movers in abu dhabi",        owner: "/moving-storage-abu-dhabi/house-movers" },

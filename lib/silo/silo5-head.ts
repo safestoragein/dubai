@@ -23,12 +23,12 @@ export const SILO5_HEAD_PAGES: SiloPageContent[] = [
     crumb: "Movers in Dubai",
     navLabel: "Movers in Dubai",
     navBlurb: "Packing, moving and storage from one team, in one booking.",
-    title: "Movers in Dubai – Packing, Moving & Storage | SafeStorage",
+    title: "Movers in Dubai – Packers and Movers | SafeStorage",
     description:
       "Trusted movers in Dubai for apartments, villas and offices. Packing, dismantling, transport and storage in one booking. Get a free quote today.",
     keywords:
       "movers dubai, movers in dubai, moving company dubai, movers and packers dubai, packers and movers dubai, dubai movers, home movers dubai",
-    ogTitle: "Movers in Dubai – Packing, Moving & Storage",
+    ogTitle: "Movers in Dubai – Packers and Movers",
     h1: "Movers in Dubai Who Pack, Move and Store – in One Booking",
     introH2: "One team instead of three companies",
     hero: [

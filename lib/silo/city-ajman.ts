@@ -17,13 +17,13 @@ export const AJMAN_STORAGE_HUB: SiloPageContent = {
   crumb: "Self Storage Ajman",
   navLabel: "Self storage in Ajman",
   navBlurb: "Collection, barcoded storage and delivery back, all inside Ajman.",
-  title: "Self Storage Ajman | Collected, Stored Locally",
+  title: "Ajman Storage Services | Home, Business and Documents",
   description:
     "Self storage in Ajman where we collect from your door, barcode every item, store it in our Ajman warehouse and bring it back when asked. No lock-in.",
   keywords:
     "self storage ajman, storage ajman, storage units ajman, furniture storage ajman, short term storage ajman, business storage ajman, تخزين عجمان",
-  ogTitle: "Self Storage in Ajman",
-  h1: "Self Storage in Ajman: We Collect, Store and Deliver Back",
+  ogTitle: "Storage Services in Ajman",
+  h1: "Storage in Ajman: We Collect, Store and Deliver",
   introH2: "What self storage means here",
   hero: [
     "Self storage in Ajman usually means renting a box and doing the carrying yourself. Ours works the other way round: a crew comes to your address, wraps what you are keeping, and takes it to our Ajman warehouse. You pay for the space your belongings use, month to month, and nothing ties you in. Dubai and Sharjah have their own pages at [self storage in Dubai](/self-storage-dubai) and [moving and storage in the UAE](/moving-storage-uae).",

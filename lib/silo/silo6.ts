@@ -49,13 +49,13 @@ export const AD_HUB: SiloPageContent = {
   crumb: "Movers Abu Dhabi",
   navLabel: "Movers in Abu Dhabi",
   navBlurb: "Packing, collection and moving from Abu Dhabi, with storage if dates slip.",
-  title: "Movers in Abu Dhabi | Movers and Packers That Also Store",
+  title: "Moving and Storage Abu Dhabi | Pack, Store, Deliver",
   description:
     "Movers and packers in Abu Dhabi that also store: we pack at your address, move or hold goods monthly while dates line up. A moving company with one inventory.",
   keywords:
     "movers in abu dhabi, movers and packers in abu dhabi, movers packers abu dhabi, moving companies in abu dhabi, abu dhabi movers, professional movers in abu dhabi, moving company abu dhabi",
-  ogTitle: "Movers in Abu Dhabi",
-  h1: "Movers in Abu Dhabi: Packed, Collected, Stored",
+  ogTitle: "Moving and Storage in Abu Dhabi",
+  h1: "Moving and Storage in Abu Dhabi: One Team",
   introH2: "Movers in Abu Dhabi, in brief",
   hero: [
     "Movers and packers in Abu Dhabi who also store solve the usual problem: the new place is rarely ready the day the old one is handed back. We collect from ten districts, wrap and load at your door, and take your things to the next home or into storage — one barcoded inventory throughout. For the Dubai side see [moving and storage in Dubai](/moving-storage-dubai).",
