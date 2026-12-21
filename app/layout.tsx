@@ -16,6 +16,7 @@ import AdAttributionCapture from "@/components/ad-attribution-capture"
 import TapTracker from "@/components/tap-tracker"
 import LeoWidgetLoader from "@/components/leo-widget-loader"
 import DeferredTags from "@/components/deferred-tags"
+import RelatedLinks from "@/components/related-links"
 import { allSchemas } from "@/lib/structured-data"
 
 // Optimize font loading
@@ -181,6 +182,7 @@ export default function RootLayout({
               <SiteChrome><Header /></SiteChrome>
               <main className="flex-1">{children}</main>
               <SiteChrome>
+                <RelatedLinks />
                 <Footer />
                 <FloatingContactButtons />
                 <SocialProofToast />
