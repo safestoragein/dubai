@@ -43,7 +43,7 @@ const baseMetadata: Metadata = {
   },
 }
 
-// The six questions that matter most before booking.
+// Eight questions on this page (owner, 21 Dec 2026); other pages stay at five.
 const allFaqs = [
   { q: "What is self storage and how does it work in Dubai?", a: "Self storage is a service where individuals or businesses rent secure storage space to keep their belongings. In Dubai, the most convenient model is door-to-door storage, offered by SafeStorage Dubai, where a team collects your items from your location, stores them in a secure facility, and delivers them back when needed. You pay a monthly fee based on the unit size you use. There are no long-term contracts, no lorry hire, and no heavy lifting required." },
   { q: "Is self storage in Dubai expensive?", a: "Not with SafeStorage. You pay only for the space your items actually occupy, so a typical one-bedroom apartment's contents cost far less than renting a larger home to keep them in. There is no truck rental, no deposit for equipment and no hidden handling fee. Transport for pickup and delivery is quoted separately, on your address and access. Longer prepaid plans reduce the effective monthly rate further. Get a free, itemised quote in minutes." },
@@ -58,7 +58,7 @@ const allFaqs = [
 const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  mainEntity: allFaqs.slice(0, 5).map(item => ({
+  mainEntity: allFaqs.map(item => ({
     "@type": "Question",
     name: item.q,
     acceptedAnswer: {
@@ -530,7 +530,7 @@ export default async function SelfStorageDubaiPage() {
               Have more questions? <Link href="/faq" style={{ color: "var(--accent)", fontWeight: 600 }}>View all FAQs →</Link>
             </p>
           </div>
-          <FaqAccordion items={o?.faqs ?? allFaqs} />
+          <FaqAccordion items={o?.faqs ?? allFaqs} max={8} />
         </section>
 
         <CtaBand
