@@ -229,6 +229,21 @@ export default function CarStoragePage() {
           </HomeReveal>
         </section>
 
+        {/* indoor bays */}
+        <section className={`${s.section} ${s.wrap}`} style={{ paddingTop: 0, paddingBottom: 26 }}>
+          <figure style={{ margin: "0 auto", maxWidth: 640 }}>
+            <Image
+              src="/landing/car-storage-hero-m.webp"
+              alt="Illustration of cars parked in covered indoor bays, one under a car cover, with a SafeStorage crew member guiding a car in"
+              width={1400}
+              height={733}
+              sizes="(max-width: 900px) 94vw, 1100px"
+              style={{ width: "100%", height: "auto", aspectRatio: "8 / 7", objectFit: "cover", objectPosition: "right", borderRadius: 18 }}
+            />
+            <figcaption style={{ fontSize: 13, opacity: 0.65, marginTop: 8 }}>Illustration of covered indoor vehicle bays.</figcaption>
+          </figure>
+        </section>
+
         {/* what is included */}
         <section className={`${s.section} ${s.wrap}`} style={{ paddingTop: 0, paddingBottom: 26 }}>
           <div className={s.howHead}>

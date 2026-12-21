@@ -290,6 +290,7 @@ export default async function PersonalStoragePage() {
               { t: "Box storage", b: "Packed boxes of books, clothing, seasonal items and personal belongings." },
               { t: "Appliances", b: "Suitable household appliances. Ask us about preparation before collection." },
               { t: "Seasonal items", b: "Sports equipment and things you do not need all year." },
+              { t: "Cars and vehicles", b: "Covered indoor car storage while you travel or between homes.", href: "/personal-storage-dubai/car-storage" },
             ].map(({ t: title, b, href }) =>
               href ? (
                 <Link className={`${s.miniCard} ${s.miniLink}`} href={href} key={title}>

@@ -355,7 +355,7 @@ export const SILO2_PAGES: SiloPageContent[] = [
     ogTitle: "Motorbike and Bike Storage in Dubai",
     h1: "Motorbike and Bicycle Storage in Dubai",
     hero: [
-      "Two-wheelers store easily — they take a fraction of the space a car does — but they suffer more from standing still, because everything on them is smaller and more sensitive. Part of [personal storage in Dubai](/personal-storage-dubai).",
+      "Two-wheelers store easily — they take a fraction of the space a car does — but they suffer more from standing still, because everything on them is smaller and more sensitive. For four wheels, see [car storage in Dubai](/personal-storage-dubai/car-storage). Part of [personal storage in Dubai](/personal-storage-dubai).",
       "Everything is stored indoors and covered. **Lithium batteries are handled separately** and must be discussed before booking — that is a fire safety question, not an administrative one.",
     ],
     sections: [
