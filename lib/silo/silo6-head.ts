@@ -186,7 +186,7 @@ export const SILO6_HEAD_PAGES: SiloPageContent[] = [
         h2: "When to book, and what can change the date",
         paras: [
           "Month-ends, weekends and the weeks around the school year are the busiest time for moving in Abu Dhabi, because many leases end together. Book one to two weeks ahead if you can, and earlier for a villa or an office. Start by confirming the date you must hand back the keys and the date you can enter the new place, then check the lift and permit windows at both buildings.",
-          "If those dates do not meet, say so when you ask for the quote. Storing part or all of the load is easier to plan in advance than to arrange on the day. In summer, ask for an early start so the loading is done before the hottest hours, and keep candles, electronics and medicines with you.",
+          "If those dates do not meet, say so when you ask for the quote. Storing part or all of the load is easier to plan in advance than to arrange on the day. In summer, ask for an early start so the loading is done before the hottest hours, and keep candles, electronics and medicines with you. Keep a phone number handy for both building managers, so a lift booking or gate pass can be sorted quickly if the timing slips.",
         ],
       },
     ],

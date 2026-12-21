@@ -129,7 +129,7 @@ export const AD_STORAGE_HUB: SiloPageContent = {
         ["Three-bedroom apartment or small villa", "240–270 sq ft", "A double garage"],
         ["Larger villa, office or retail stock", "270+ sq ft", "Sized to the load"],
       ],
-      note: "To estimate your own load, see the [storage unit size guide](/self-storage-dubai/unit-sizes).",
+      note: "To estimate your own load, see the [self storage in Dubai](/self-storage-dubai) page, or send us a list of items.",
     },
   ],
   faqs: [

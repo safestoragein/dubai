@@ -288,7 +288,7 @@ export const SHARJAH_HUB: SiloPageContent = {
       h2: "What to compare before you choose a mover",
       paras: [
         "Ask each company the same questions so the answers can be set side by side. Is furniture wrapping included, or charged separately? Who takes apart and puts back beds and wardrobes? How many people will come, and is there a team lead on site? Where exactly are stored goods kept, and can you see an inventory? Is storage billed separately from transport, and is there a minimum term?",
-        "Then check what happens if something changes. A new home that is not ready, a lift that is only free for two hours or a date that moves by a week are all ordinary, and it helps to know in advance how each would be handled.",
+        "Then check what happens if something changes. A new home that is not ready, a lift that is only free for two hours or a date that moves by a week are all ordinary, and it helps to know in advance how each would be handled. Our page on [comparing Sharjah mover quotes](/moving-storage-sharjah/moving-cost) explains each line.",
       ],
     },
   ],
