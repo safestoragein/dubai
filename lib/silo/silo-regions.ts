@@ -193,7 +193,7 @@ export const SHARJAH_HUB: SiloPageContent = {
       h2: "Where stored goods are kept",
       paras: [
         "We do not have a warehouse in Sharjah. Goods that need storing are taken to our warehouse in DIP-1, Dubai, and delivered back to the address you give.",
-        "The same crew that wraps your furniture carries it out, and a barcoded inventory travels with it to the warehouse, so what is held and where is a list you can ask for. Storage is billed monthly on the space your goods occupy, with no lock-in.",
+        "The same crew that wraps your furniture carries it out, and a barcoded inventory travels with it to the warehouse, so what is held and where is a list you can ask for. Storage is billed monthly on the space your goods occupy, with no lock-in. If you need storage without a house move, see [self storage in Sharjah](/self-storage-sharjah).",
       ],
     },
     {
