@@ -104,11 +104,38 @@ export const AD_STORAGE_HUB: SiloPageContent = {
         "Because there is no lock-in, a short stay costs only the weeks it lasts. If your plans change and you want to keep storing, nothing needs renegotiating. If you need the full packing and transport side of a move too, our [Abu Dhabi movers page](/moving-storage-abu-dhabi) covers it, and the wider picture is at [moving and storage across the UAE](/moving-storage-uae).",
       ],
     },
+    {
+      kind: "checklist",
+      h2: "Abu Dhabi pickup areas",
+      intro: "We collect from these districts. Each has its own page with notes on access.",
+      items: [
+        "[Al Reem Island](/locations/abu-dhabi/al-reem-island), [Al Raha](/locations/abu-dhabi/al-raha): towers and waterfront buildings, where the lift and loading bay need booking.",
+        "[Al Khalidiyah](/locations/abu-dhabi/al-khalidiyah), [Al Bateen](/locations/abu-dhabi/al-bateen), [Al Mushrif](/locations/abu-dhabi/al-mushrif): central and older residential streets.",
+        "[Khalifa City](/locations/abu-dhabi/khalifa-city), [Al Shamkha](/locations/abu-dhabi/al-shamkha): villas, with garages and outdoor items.",
+        "[Yas Island](/locations/abu-dhabi/yas-island), [Saadiyat Island](/locations/abu-dhabi/saadiyat-island): managed communities that may ask for a permit or gate pass.",
+        "[Mussafah](/locations/abu-dhabi/mussafah): homes, workshops and business units.",
+      ],
+      note: "Your district is not listed? See all [Abu Dhabi locations](/locations/abu-dhabi) or send us the address.",
+    },
+    {
+      kind: "table",
+      h2: "How much space Abu Dhabi homes usually need",
+      intro: "A guide for planning only. We measure what you store, so you do not have to pick a size.",
+      columns: ["Home", "Typical space", "About the size of"],
+      rows: [
+        ["Studio or single room", "30 sq ft", "A small bathroom"],
+        ["One-bedroom apartment", "60–90 sq ft", "A large walk-in wardrobe"],
+        ["Two-bedroom apartment", "120–150 sq ft", "A single-car garage"],
+        ["Three-bedroom apartment or small villa", "240–270 sq ft", "A double garage"],
+        ["Larger villa, office or retail stock", "270+ sq ft", "Sized to the load"],
+      ],
+      note: "To estimate your own load, see the [storage unit size guide](/self-storage-dubai/unit-sizes).",
+    },
   ],
   faqs: [
     {
       q: "Do you have a storage facility in Abu Dhabi?",
-      a: "No. Our one warehouse is in Dubai. In Abu Dhabi we run the collection and delivery service and store your goods there.",
+      a: "No. Our one warehouse is in Dubai. In Abu Dhabi we run the collection and delivery service, and your goods are stored in Dubai.",
     },
     {
       q: "Do I need to bring my things to you?",

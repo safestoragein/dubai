@@ -83,7 +83,7 @@ const THEIRS = [
 ]
 
 const INCLUDED = [
-  { Icon: Truck, title: "Door-to-door transport", body: "We collect from your premises anywhere in Dubai and deliver back on request — no lorry to hire." },
+  { Icon: Truck, title: "Door-to-door transport", body: "We can collect from your premises anywhere in Dubai and deliver back on request. Transport is quoted separately." },
   { Icon: ShieldCheck, title: "Security and compliance", body: "Multi-angle CCTV, logged access control, fire detection and suppression, signed inventory at intake." },
   { Icon: Package, title: "Racking and handling", body: "Pallet racking, raised platforms and trained staff. Nothing for you to buy or install." },
   { Icon: Clock, title: "24–48 hour retrieval", body: "Request full or partial retrieval and we deliver within 24–48 hours." },
@@ -126,7 +126,7 @@ const FAQS = [
   },
   {
     q: "Can I access my stock or send items out?",
-    a: "Yes. Tell us what you need and we retrieve and deliver it, typically within 24 to 48 hours, anywhere in Dubai. You can also arrange a visit during business hours, Monday to Sunday 8am to 8pm, to check or pick stock yourself.",
+    a: "Yes. Tell us what you need and we retrieve and deliver it, typically within 24 to 48 hours, anywhere in Dubai. You can also visit during business hours, Monday to Sunday 8am to 8pm, to check or pick stock yourself.",
   },
   {
     q: "Do I need a trade licence to store business goods?",
@@ -306,7 +306,7 @@ export default function WarehouseStorageDubaiPage() {
               </h2>
             </div>
           </div>
-          <div className={s.prose}>
+          <div className={s.prose} style={{ margin: 0, maxWidth: 860 }}>
             <p>
               If you searched for a small warehouse for rent, be clear about what this is. It is <strong>shared
               storage space inside our warehouse in DIP-1, Dubai</strong>, not a leased warehouse. You do not get
@@ -333,15 +333,14 @@ export default function WarehouseStorageDubaiPage() {
               </h2>
             </div>
           </div>
-          <div className={s.prose}>
+          <div className={s.prose} style={{ margin: 0, maxWidth: 860 }}>
             <p>
               The warehouse has CCTV, logged access control and fire detection and suppression. Every item is listed on
               a signed inventory when it comes in, so you have a written record of what is held.
             </p>
             <p>
               You can ask for all of it or part of it back, and we normally deliver within 24 to 48 hours in Dubai.
-              Because the space is shared, visits are arranged with us first, during business hours, Monday to Sunday
-              8am to 8pm. Hazardous, flammable, perishable and unlicensed goods are not accepted.
+              You can also visit during business hours, Monday to Sunday 8am to 8pm. Hazardous, flammable, perishable and unlicensed goods are not accepted.
             </p>
           </div>
         </section>

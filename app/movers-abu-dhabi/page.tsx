@@ -14,7 +14,7 @@ const movingCompanySchema = {
   "@context": "https://schema.org",
   "@type": "MovingCompany",
   "@id": "https://safestorage.ae/movers-abu-dhabi#movingcompany",
-  name: "SafeStorage Movers — Abu Dhabi",
+  name: "SafeStorage",
   url: "https://safestorage.ae/movers-abu-dhabi",
   telephone: "+971505773388",
   image: "https://safestorage.ae/og-cover-2026.jpg",

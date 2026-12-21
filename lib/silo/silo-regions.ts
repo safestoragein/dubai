@@ -255,6 +255,42 @@ export const SHARJAH_HUB: SiloPageContent = {
         "If it is not flexible, book early and tell us which parts can move. A fixed date with a flexible hour is easier to plan than a fixed hour on a fixed date, and storage covers the rest if the next place is not ready.",
       ],
     },
+    {
+      kind: "prose",
+      h2: "Packing for a Sharjah move",
+      paras: [
+        "Decide early who is packing what. Our crew wraps the furniture as part of the collection, and takes apart beds, wardrobes and tables that need it, keeping the fixings with the piece they belong to. Small items can be boxed by us or by you. If you do it yourself, use small cartons for heavy things such as books and crockery, fill the gaps so the sides do not give way, and write the room and the contents on each box.",
+        "The night before, empty and defrost the fridge and freezer, drain the washing machine and set aside what you will need on the first evening. Keep passports, tenancy papers, jewellery, medicines and laptops with you, not in the truck. Gas cylinders, paint, fuel and other flammable or perishable goods cannot be moved into storage, so use them up or dispose of them safely.",
+      ],
+    },
+    {
+      kind: "checklist",
+      h2: "Before moving day in Sharjah",
+      intro: "Most delays come from paperwork and access, not from the drive.",
+      items: [
+        "Ask your building management whether you need a move-out permit, and which hours the lift or loading area can be used.",
+        "Ask for the same at the new address, including any Dubai community move-in approval.",
+        "Arrange your final electricity and water reading with SEWA, and connection at the new home.",
+        "Check what your landlord needs before handover, so your deposit is not held up.",
+        "Measure large furniture against the doors, stairs and lift at the new place.",
+        "Tell us which items are going to storage, so they are packed and listed separately.",
+      ],
+    },
+    {
+      kind: "prose",
+      h2: "Offices, shops and small businesses in Sharjah",
+      paras: [
+        "A business move is planned around opening hours. Tell us when the premises can be emptied, which desks, files or stock are needed first at the other end, and what the building allows at weekends. Files and equipment are boxed and labelled by team or shelf so they can be found again. Stock, fixtures and archive boxes that have no place in the new premises can be held in our Dubai warehouse, listed on the same inventory, and returned when there is room for them.",
+      ],
+    },
+    {
+      kind: "prose",
+      h2: "What to compare before you choose a mover",
+      paras: [
+        "Ask each company the same questions so the answers can be set side by side. Is furniture wrapping included, or charged separately? Who takes apart and puts back beds and wardrobes? How many people will come, and is there a team lead on site? Where exactly are stored goods kept, and can you see an inventory? Is storage billed separately from transport, and is there a minimum term?",
+        "Then check what happens if something changes. A new home that is not ready, a lift that is only free for two hours or a date that moves by a week are all ordinary, and it helps to know in advance how each would be handled.",
+      ],
+    },
   ],
   faqs: [
     {

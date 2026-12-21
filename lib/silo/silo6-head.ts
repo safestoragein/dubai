@@ -85,7 +85,7 @@ export const SILO6_HEAD_PAGES: SiloPageContent[] = [
         h2: "Villa and office moves in Abu Dhabi",
         paras: [
           "A villa move is rarely just the rooms. Garages, store rooms, garden furniture and outdoor equipment often take as long as the inside of the house, and larger villas in Khalifa City or Al Shamkha are best surveyed before anyone gives a figure. We list what is going, what is being stored and what you are leaving behind, so the truck and crew match the job. Gate passes and community move permits are worth applying for early. The detail is on our page for [villa moves in Abu Dhabi](/moving-storage-abu-dhabi/villa-movers).",
-          "Office moves work differently, because the business has to keep running. Tell us your working hours, the building's rules for the service lift and loading bay, and which equipment needs to be running first. We pack desks, files and IT by department and label each crate, so the new floor can be set up in order. Moves can be planned after hours or at the weekend. Archive boxes you do not need on the new floor can go into storage in the same visit. See [office moves in Abu Dhabi](/moving-storage-abu-dhabi/office-movers) for what to prepare.",
+          "Office moves work differently, because the business has to keep running. Tell us your working hours, the building's rules for the service lift and loading bay, and which equipment needs to be running first. We pack desks, files and IT by department and label each crate, so it can be set up in order at the other end. Moves can be planned after hours or at the weekend. Archive boxes you do not need straight away can go into storage in the same visit. See [office moves in Abu Dhabi](/moving-storage-abu-dhabi/office-movers) for what to prepare.",
         ],
       },
       {
@@ -101,7 +101,7 @@ export const SILO6_HEAD_PAGES: SiloPageContent[] = [
         h2: "Adding storage to your move",
         paras: [
           "Storage is an add-on to the move, not a second booking. We are a collection service in Abu Dhabi: the goods you want held are wrapped at your address, listed on an inventory and taken to our warehouse in DIP-1, Dubai. It is billed monthly on the space your items use, with no minimum term.",
-          "It suits a gap between leases, a renovation, a posting abroad, or furniture that will not fit the new home. You can store part of the load and have the rest delivered on the same day, and ask for items back when you need them. Before the move, tell us which pieces are going into storage so they are packed and labelled separately. Sizes and how retrieval works are on our page for [self storage in Abu Dhabi](/self-storage-abu-dhabi).",
+          "It suits a gap between leases, a renovation, a posting abroad, or furniture that will not fit the new home. You can store part of the load and have the rest delivered to your new address, and ask for items back when you need them. Before the move, tell us which pieces are going into storage so they are packed and labelled separately. Sizes and how retrieval works are on our page for [self storage in Abu Dhabi](/self-storage-abu-dhabi).",
         ],
       },
       {
@@ -163,6 +163,30 @@ export const SILO6_HEAD_PAGES: SiloPageContent[] = [
           "A clear written quote after a survey.",
           "The same team for Dubai and Abu Dhabi, which helps on intercity moves.",
           "Door-to-door storage: we collect and return, and you never visit a warehouse.",
+        ],
+      },
+      {
+        kind: "prose",
+        h2: "Packing for an Abu Dhabi move",
+        paras: [
+          "Packing is where most moving-day problems start, so agree who is doing what before the date. With a full pack, the crew boxes the kitchen, wardrobes, books and loose items, wraps the furniture and labels each carton by room. If you would rather pack your own boxes, we still handle the large pieces: beds and wardrobes are taken apart, the fixings are bagged and kept with the frame, and mirrors and glass tops are wrapped on their own.",
+          "If you pack yourself, keep boxes small enough to lift, put heavy things such as books in the smallest cartons, fill empty space so the sides do not collapse, and write the room on two sides. Empty and defrost the fridge the day before, drain the washing machine, and use up or give away food that will not travel. Anything plumbed or wired into the wall, such as an air conditioner or a built-in cooker, needs a technician to disconnect it first.",
+        ],
+      },
+      {
+        kind: "prose",
+        h2: "What to send for an accurate quote",
+        paras: [
+          "Send both addresses, the floor at each end, whether there is a service lift, your preferred date and a list or a short video walk-through of what is moving. Say which items are unusually large, heavy or fragile, such as a piano, a marble table or gym equipment, and whether anything is staying behind or going into storage. The more of this we know in advance, the less likely the crew is to arrive with the wrong truck or too few people.",
+          "When you compare moving companies in Abu Dhabi, check what each figure covers: packing materials, dismantling and reassembly, the number of crew, transport and storage. A lower number that leaves out half of these is not a like-for-like quote.",
+        ],
+      },
+      {
+        kind: "prose",
+        h2: "When to book, and what can change the date",
+        paras: [
+          "Month-ends, weekends and the weeks around the school year are the busiest time for moving in Abu Dhabi, because many leases end together. Book one to two weeks ahead if you can, and earlier for a villa or an office. Start by confirming the date you must hand back the keys and the date you can enter the new place, then check the lift and permit windows at both buildings.",
+          "If those dates do not meet, say so when you ask for the quote. Storing part or all of the load is easier to plan in advance than to arrange on the day. In summer, ask for an early start so the loading is done before the hottest hours, and keep candles, electronics and medicines with you.",
         ],
       },
     ],
