@@ -1,3 +1,4 @@
+import MergedGuide from "@/components/merged-guide"
 import Image from "next/image"
 import type { CSSProperties } from "react"
 import type { Metadata } from "next"
@@ -623,6 +624,13 @@ export default async function LocalSelfStoragePage() {
             </FeatScroller>
           </div>
         </section>
+
+        <MergedGuide
+          id="small"
+          title="When you only need a little space"
+          intro="Small bookings work the same way as large ones: collection, inventory, storage and return."
+          items={[["Between homes or visas", "A few suitcases and cartons while you sort out your next address."], ["Making room in a small flat", "Off-season clothes, sports gear and spare furniture that crowd a studio or one bedroom."], ["Online sellers and freelancers", "Spare stock, samples and equipment that no longer fit at home."], ["Paper records", "Boxed files you must keep but do not need at your desk."]]}
+        />
 
         {/* FAQ */}
         <section className={`${ls.section} ${ls.wrap}`} id="faq" style={{ paddingTop: 0, paddingBottom: 26 }}>

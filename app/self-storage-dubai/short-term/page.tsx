@@ -1,3 +1,4 @@
+import MergedGuide from "@/components/merged-guide"
 import Image from "next/image"
 import type { CSSProperties } from "react"
 import type { Metadata } from "next"
@@ -485,6 +486,13 @@ export default async function ShortTermStoragePage() {
             </span>
           </p>
         </section>
+
+        <MergedGuide
+          id="renovation"
+          title="Storing during a renovation"
+          intro="A few things to do before work starts, so the move out and back is quick."
+          items={[["Group cartons by room", "Write the room on every box, so it goes back to the right place when work is done."], ["Keep daily items with you", "Documents, medicines, chargers and a few days of clothes should not go into storage."], ["Dry out appliances", "Empty, defrost and dry fridges and washing machines before collection to avoid smells and damp."], ["Tell us if dates move", "Renovations often run late. Let us know and the booking carries on."]]}
+        />
 
         {/* FAQ */}
         <section className={`${s.section} ${s.wrap}`} id="faq" style={{ paddingTop: 0, paddingBottom: 26 }}>

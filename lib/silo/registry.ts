@@ -72,6 +72,47 @@ for (const [path, faq] of Object.entries(MERGED_FAQS)) {
   if (page) page.faqs = [faq, ...(page.faqs ?? [])]
 }
 
+/** Sections carried over from the same merged posts. */
+const MERGED_SECTIONS: Record<string, SiloPageContent["sections"][number]> = {
+  "/self-storage-dubai/storage-space-for-rent": {
+    "kind": "checklist",
+    "h2": "Tips for renting storage space the first time",
+    "items": [
+      "List the large items first. Sofas, beds, wardrobes and appliances decide most of the space.",
+      "Ask for the monthly storage figure and the transport figure separately, so you can compare like with like.",
+      "Say how long you expect to stay, even roughly, and tell us if that changes.",
+      "Label cartons and mention anything fragile before the crew arrives.",
+      "Check [what cannot be stored](/self-storage-dubai/prohibited-items) before you pack."
+    ]
+  },
+  "/personal-storage-abu-dhabi": {
+    "kind": "checklist",
+    "h2": "Storing a bike or bicycle from Abu Dhabi",
+    "items": [
+      "Tell us the make and size, and whether it has a lithium battery, when you ask for the quote.",
+      "Clean and dry it before collection, so dust and moisture are not stored with it.",
+      "Photograph any existing marks, and check them against the inventory you sign.",
+      "Keep the registration papers and spare key with you.",
+      "See [motorbike and bike storage](/personal-storage-dubai/motorbike-storage) for how batteries are handled."
+    ]
+  },
+  "/personal-storage-dubai/luggage-storage": {
+    "kind": "checklist",
+    "h2": "Before your bags are collected",
+    "items": [
+      "Lock each bag and put your name and phone number on a tag.",
+      "Count the bags and take a photo of each one.",
+      "Take out passports, cash, medicines and anything you may need in a hurry.",
+      "Leave out food, liquids and anything on the [prohibited list](/self-storage-dubai/prohibited-items).",
+      "If you know your return date and address, tell us when you book."
+    ]
+  }
+}
+for (const [path, section] of Object.entries(MERGED_SECTIONS)) {
+  const page = PAGE_BY_PATH[path]
+  if (page) page.sections = [...page.sections, section]
+}
+
 /** The data-driven children of one silo, in registry order. */
 export function pagesInSilo(silo: SiloKey): SiloPageContent[] {
   return SILO_PAGES.filter((p) => p.silo === silo)

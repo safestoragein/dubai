@@ -1,3 +1,4 @@
+import MergedGuide from "@/components/merged-guide"
 import type { CSSProperties } from "react"
 import type { Metadata } from "next"
 import Link from "next/link"
@@ -582,6 +583,13 @@ export default async function SelfStorageDubaiPage() {
             <span><CheckCircle2 aria-hidden="true" /> Card, bank, cash, Apple &amp; Google Pay</span>
           </div>
         </section>
+
+        <MergedGuide
+          id="choose"
+          title="Which storage do you need?"
+          intro="Start from what you are storing and why. These four cover most bookings."
+          items={[["A flat or villa between homes", "Furniture and cartons are collected, listed on an inventory and held until your new address is ready."], ["A room you want back", "Store the seasonal, spare or rarely used things and keep the daily ones at home. Add or remove items as your needs change."], ["Business stock and files", "Stock, fixtures and archive boxes move out of the office, listed so you can ask for particular items back."], ["Bikes and bicycles", "Motorbikes and bicycles can be stored along with household items. We do not store cars."]]}
+        />
 
         <LandingConnect />
         <SeoExtraSections override={o} />
