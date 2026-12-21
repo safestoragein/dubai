@@ -57,6 +57,8 @@ const REGISTER = [
   { kw: "business storage dubai",          owner: "/business-storage-dubai" },
   { kw: "moving and storage dubai",        owner: "/moving-storage-dubai" },
   { kw: "warehouse storage dubai",         owner: "/business-storage-dubai/warehouse-storage" },
+  { kw: "warehouse for rent dubai",        owner: "/business-storage-dubai/warehouse-storage" },
+  { kw: "warehouse space for rent in dubai", owner: "/business-storage-dubai/warehouse-storage" },
   { kw: "furniture storage dubai",         owner: "/personal-storage-dubai/furniture-storage" },
   { kw: "document storage dubai",          owner: "/business-storage-dubai/document-storage" },
   { kw: "student storage dubai",           owner: "/personal-storage-dubai/student-storage" },

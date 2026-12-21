@@ -69,7 +69,7 @@ const OURS = [
   "No Ejari or trade licence needed to store",
   "Utilities, chiller and cover included in the rate",
   "Our team loads, stores and retrieves",
-  "Door-to-door collection and delivery included",
+  "Door-to-door collection and delivery arranged, quoted separately",
 ]
 
 const THEIRS = [
@@ -126,7 +126,7 @@ const FAQS = [
   },
   {
     q: "Can I access my stock or send items out?",
-    a: "Yes. Tell us what you need and we retrieve and deliver it, typically within 24 to 48 hours, anywhere in Dubai. You can also visit during business hours, Monday to Sunday 8am to 8pm, to check or pick stock yourself.",
+    a: "Yes. Tell us what you need and we retrieve and deliver it, typically within 24 to 48 hours, anywhere in Dubai. You can also arrange a visit during business hours, Monday to Sunday 8am to 8pm, to check or pick stock yourself.",
   },
   {
     q: "Do I need a trade licence to store business goods?",
@@ -152,7 +152,7 @@ const schemas = [
     "@type": "Service",
     name: "Warehouse Storage Dubai",
     description:
-      "Flexible warehouse storage space in Dubai charged per square foot, including racking, security, utilities and door-to-door collection and delivery.",
+      "Flexible warehouse storage space in Dubai charged per square foot, including racking, security and utilities. Door-to-door collection and delivery are quoted separately.",
     provider: { "@id": "https://safestorage.ae/#organization" },
     areaServed: { "@type": "City", name: "Dubai" },
     url: "https://safestorage.ae/business-storage-dubai/warehouse-storage",
@@ -202,8 +202,8 @@ export default function WarehouseStorageDubaiPage() {
               </h1>
               <p>
                 Pay for the square footage you actually use, from 100 sq ft up. Racking,
-                security, utilities and door-to-door collection included. No long lease, no
-                fit-out, no Ejari.
+                security and utilities included, with door-to-door collection quoted with your
+                storage. No long lease, no fit-out, no Ejari.
               </p>
               <div className={s.heroCta}>
                 <Link className={`${s.btn} ${s.btnAccent}`} href="/get-quote">
@@ -292,6 +292,56 @@ export default function WarehouseStorageDubaiPage() {
             <p>
               Sizes are estimated. Not sure which you need? Tell us what you are storing and we will size it
               for you — <Link href="/self-storage-dubai/unit-sizes">see the full size guide</Link>.
+            </p>
+          </div>
+        </section>
+
+        {/* small space for rent */}
+        <section className={`${s.section} ${s.wrap}`} id="small-space" style={{ paddingTop: 0, paddingBottom: 26 }}>
+          <div className={s.howHead}>
+            <div>
+              <span className={s.howEyebrow}>Small space</span>
+              <h2 className={p.longH2}>
+                Small warehouse space <em>for rent in Dubai.</em>
+              </h2>
+            </div>
+          </div>
+          <div className={s.prose}>
+            <p>
+              If you searched for a small warehouse for rent, be clear about what this is. It is <strong>shared
+              storage space inside our warehouse in DIP-1, Dubai</strong>, not a leased warehouse. You do not get
+              your own unit, keys or trade address, and you cannot run a business from it. Your goods are kept on an
+              inventory, separate from other customers&rsquo; goods, and you pay monthly for the floor space they use.
+            </p>
+            <p>
+              It suits stock that needs a safe, covered home rather than a place to work: online sellers with more
+              cartons than their flat or office can hold, traders between shipments, contractors with materials between
+              projects, and companies clearing archives or spare furniture out of expensive office space. If you need
+              to manufacture, sell to walk-in customers or licence an address, you need a leased warehouse, and we would
+              rather tell you that now.
+            </p>
+          </div>
+        </section>
+
+        {/* access and security */}
+        <section className={`${s.section} ${s.wrap}`} id="access" style={{ paddingTop: 0, paddingBottom: 26 }}>
+          <div className={s.howHead}>
+            <div>
+              <span className={s.howEyebrow}>Access and security</span>
+              <h2 className={p.longH2}>
+                How your stock <em>is looked after.</em>
+              </h2>
+            </div>
+          </div>
+          <div className={s.prose}>
+            <p>
+              The warehouse has CCTV, logged access control and fire detection and suppression. Every item is listed on
+              a signed inventory when it comes in, so you have a written record of what is held.
+            </p>
+            <p>
+              You can ask for all of it or part of it back, and we normally deliver within 24 to 48 hours in Dubai.
+              Because the space is shared, visits are arranged with us first, during business hours, Monday to Sunday
+              8am to 8pm. Hazardous, flammable, perishable and unlicensed goods are not accepted.
             </p>
           </div>
         </section>
