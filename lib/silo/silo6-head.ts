@@ -82,6 +82,43 @@ export const SILO6_HEAD_PAGES: SiloPageContent[] = [
       },
       {
         kind: "prose",
+        h2: "Villa and office moves in Abu Dhabi",
+        paras: [
+          "A villa move is rarely just the rooms. Garages, store rooms, garden furniture and outdoor equipment often take as long as the inside of the house, and larger villas in Khalifa City or Al Shamkha are best surveyed before anyone gives a figure. We list what is going, what is being stored and what you are leaving behind, so the truck and crew match the job. Gate passes and community move permits are worth applying for early. The detail is on our page for [villa moves in Abu Dhabi](/moving-storage-abu-dhabi/villa-movers).",
+          "Office moves work differently, because the business has to keep running. Tell us your working hours, the building's rules for the service lift and loading bay, and which equipment needs to be running first. We pack desks, files and IT by department and label each crate, so the new floor can be set up in order. Moves can be planned after hours or at the weekend. Archive boxes you do not need on the new floor can go into storage in the same visit. See [office moves in Abu Dhabi](/moving-storage-abu-dhabi/office-movers) for what to prepare.",
+        ],
+      },
+      {
+        kind: "prose",
+        h2: "Moving from Abu Dhabi to Dubai, or from Dubai to Abu Dhabi",
+        paras: [
+          "A move between the two cities is planned as one job: packing at the old address, the drive, and unpacking at the new one. Apartment moves are usually completed the same day. Larger homes depend on the volume and on the lift and parking slots at both ends, so give us both addresses when you ask for a quote.",
+          "Check two sets of building rules, not one. Many towers need a move-out permit where you are leaving and a move-in permit where you are arriving, each with its own booking window. If the two dates do not line up, we hold your things in our Dubai warehouse and deliver when the new home is ready, so you are not paying for a second truck to move them into a temporary flat. The same applies in the other direction for a move from Dubai to Abu Dhabi. Our [moving and storage service in Dubai](/moving-storage-dubai) covers the Dubai end.",
+        ],
+      },
+      {
+        kind: "prose",
+        h2: "Adding storage to your move",
+        paras: [
+          "Storage is an add-on to the move, not a second booking. We are a collection service in Abu Dhabi: the goods you want held are wrapped at your address, listed on an inventory and taken to our warehouse in DIP-1, Dubai. It is billed monthly on the space your items use, with no minimum term.",
+          "It suits a gap between leases, a renovation, a posting abroad, or furniture that will not fit the new home. You can store part of the load and have the rest delivered on the same day, and ask for items back when you need them. Before the move, tell us which pieces are going into storage so they are packed and labelled separately. Sizes and how retrieval works are on our page for [self storage in Abu Dhabi](/self-storage-abu-dhabi).",
+        ],
+      },
+      {
+        kind: "cards",
+        h2: "Access notes for Abu Dhabi districts",
+        intro: "What usually decides how long moving day takes is access. These are the things to tell us for your area.",
+        items: [
+          { icon: "🌉", h: "Al Reem Island", p: "High-rise living reached by bridges. Book the service lift and loading bay with building management, and avoid the peak traffic hours." },
+          { icon: "🏡", h: "Khalifa City and Al Shamkha", p: "Villa plots with large garages and outdoor areas. Send the villa number and a nearby landmark, and expect outdoor loading." },
+          { icon: "🎢", h: "Yas and Saadiyat Island", p: "Gated communities and managed buildings. Ask for the move permit and gate pass before fixing the date." },
+          { icon: "🏢", h: "Al Khalidiyah and Al Bateen", p: "Central streets where truck parking is limited. Tell us where a truck can stop and whether there is a service entrance." },
+          { icon: "🌊", h: "Al Raha", p: "Waterfront towers and townhouses. Confirm the loading area and lift booking with your community management." },
+          { icon: "🏭", h: "Mussafah", p: "Mixed homes, workshops and business units. Tell us about heavy equipment, ramps and the loading door." },
+        ],
+      },
+      {
+        kind: "prose",
         h2: "Moving cost in Abu Dhabi",
         paras: [
           "Your final price depends on volume, access (floor, lift and parking) and distance. A studio and a villa are different jobs, and a move to Dubai is priced differently from one that stays in the emirate.",
