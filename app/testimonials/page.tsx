@@ -167,14 +167,6 @@ const testimonialsSchemas = [
   },
   {
     "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://safestorage.ae" },
-      { "@type": "ListItem", position: 2, name: "Testimonials", item: "https://safestorage.ae/testimonials" },
-    ],
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: faqs.slice(0, 5).map((f) => ({
       "@type": "Question",

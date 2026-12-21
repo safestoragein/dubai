@@ -216,16 +216,6 @@ const schemas = [
     inLanguage: "en-AE",
     dateModified: "2026-11-02",
   },
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://safestorage.ae" },
-      { "@type": "ListItem", position: 2, name: "Locations", item: "https://safestorage.ae/locations" },
-      { "@type": "ListItem", position: 3, name: "Dubai", item: "https://safestorage.ae/locations/dubai" },
-      { "@type": "ListItem", position: 4, name: "Dubai Hills Estate", item: URL },
-    ],
-  },
   faqPageSchema(FAQS),
 ]
 

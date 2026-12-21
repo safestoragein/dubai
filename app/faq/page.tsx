@@ -280,14 +280,6 @@ const faqPageSchemas = [
     isPartOf: { "@id": "https://safestorage.ae/#website" },
     inLanguage: "en-AE",
   },
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://safestorage.ae" },
-      { "@type": "ListItem", position: 2, name: "FAQ", item: "https://safestorage.ae/faq" },
-    ],
-  },
 ]
 
 /* the category emoji, in the same order as the list above */

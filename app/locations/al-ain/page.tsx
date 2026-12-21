@@ -108,15 +108,6 @@ export default function Page() {
       isPartOf: { "@id": "https://safestorage.ae/#website" },
       inLanguage: "en-AE",
     },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://safestorage.ae" },
-        { "@type": "ListItem", position: 2, name: "Locations", item: "https://safestorage.ae/locations" },
-        { "@type": "ListItem", position: 3, name: emirate.name, item: url },
-      ],
-    },
     faqPageSchema(faqs, url),
   ]
 

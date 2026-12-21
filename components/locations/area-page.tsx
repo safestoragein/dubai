@@ -1,3 +1,4 @@
+import SchemaScript from "@/components/schema-script"
 import Link from "next/link"
 import type { Area, EmirateDef } from "@/lib/areas/types"
 import {
@@ -61,6 +62,18 @@ export default function AreaPage({ area, emirate }: { area: Area; emirate: Emira
     <div className={`${s.page} ${emirateFontVars}`}>
       <HeroPreload />
       {/* ---------- breadcrumb ---------- */}
+      <SchemaScript
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: "https://safestorage.ae" },
+            { "@type": "ListItem", position: 2, name: "Locations", item: "https://safestorage.ae/locations" },
+            { "@type": "ListItem", position: 3, name: emirate.name, item: `https://safestorage.ae${base}` },
+            { "@type": "ListItem", position: 4, name: area.name, item: `https://safestorage.ae${base}/${area.slug}` },
+          ],
+        }}
+      />
       <nav className={`${s.wrap} ${s.crumbs}`} aria-label="Breadcrumb">
         <Link href="/">Home</Link> &nbsp;/&nbsp; <Link href="/locations">Locations</Link> &nbsp;/&nbsp;{" "}
         <Link href={base}>{emirate.name}</Link> &nbsp;/&nbsp; <span>{area.name}</span>

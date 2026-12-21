@@ -116,16 +116,6 @@ export default async function SharjahAreaPage({
     },
     {
       "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://safestorage.ae" },
-        { "@type": "ListItem", position: 2, name: "Locations", item: "https://safestorage.ae/locations" },
-        { "@type": "ListItem", position: 3, name: "Sharjah", item: "https://safestorage.ae/locations/sharjah" },
-        { "@type": "ListItem", position: 4, name: area.name, item: url },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "FAQPage",
       mainEntity: faqs.slice(0, 5).map((f) => ({
         "@type": "Question",

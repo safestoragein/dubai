@@ -21,10 +21,10 @@ export function blogFaqSchema(html: string) {
   const rest = html.slice(head.index + head[0].length)
   const section = rest.split(/<h2[\s>]/i)[0]
   const pairs = [
-    ...section.matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>\s*<p[^>]*>([\s\S]*?)<\/p>/gi),
+    ...section.matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>(?:\s|<(?:p|div)[^>]*>(?:\s|&nbsp;)*<\/(?:p|div)>)*<(p|div)[^>]*>([\s\S]*?)<\/\2>/gi),
     ...section.matchAll(/<p[^>]*>\s*<strong[^>]*>([^<]*\?)\s*<\/strong>\s*(?:<br\s*\/?>)?\s*([\s\S]*?)<\/p>/gi),
   ]
-    .map((m) => ({ q: text(m[1]), a: text(m[2]) }))
+    .map((m) => ({ q: text(m[1]).replace(/^\d+[.)]\s*/, ""), a: text(m[m.length - 1]) }))
     .filter((f) => f.q.endsWith("?") && f.a)
   if (!pairs.length) return null
   return {

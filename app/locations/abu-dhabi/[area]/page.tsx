@@ -113,26 +113,6 @@ export default async function Page({ params }: { params: Promise<{ area: string 
     ...(landing
       ? []
       : [
-          {
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://safestorage.ae" },
-              {
-                "@type": "ListItem",
-                position: 2,
-                name: "Locations",
-                item: "https://safestorage.ae/locations",
-              },
-              {
-                "@type": "ListItem",
-                position: 3,
-                name: emirate.name,
-                item: `https://safestorage.ae/locations/${emirate.slug}`,
-              },
-              { "@type": "ListItem", position: 4, name: area.name, item: url },
-            ],
-          },
         ]),
     faqPageSchema(faqs),
   ]
