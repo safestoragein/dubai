@@ -96,6 +96,20 @@ export const SHARJAH_STORAGE_HUB: SiloPageContent = {
         "Do you know where the warehouse holding your goods is?",
       ],
     },
+    {
+      kind: "checklist",
+      h2: "Sharjah pickup areas",
+      intro: "We collect from these districts. Each has its own page with local notes.",
+      items: [
+        "[Al Nahda](/locations/sharjah/al-nahda), [Al Taawun](/locations/sharjah/al-taawun), [Al Khan](/locations/sharjah/al-khan): towers near the Dubai border, where lift slots need booking.",
+        "[Al Majaz](/locations/sharjah/al-majaz), [Al Qasimia](/locations/sharjah/al-qasimia): family flats and busy central streets.",
+        "[Rolla](/locations/sharjah/rolla), [Al Ghuwair](/locations/sharjah/al-ghuwair), [Al Nabba](/locations/sharjah/al-nabba), [Abu Shagara](/locations/sharjah/abu-shagara), [Al Qulayaah](/locations/sharjah/al-qulayaah): older central Sharjah, where access is often narrow.",
+        "[Muwaileh](/locations/sharjah/muwaileh), [Maysaloon](/locations/sharjah/maysaloon): villas, townhouses and family housing.",
+        "[University City](/locations/sharjah/university-city): students and staff around the academic calendar.",
+        "[Al Layyah](/locations/sharjah/al-layyah), [Sharjah industrial areas](/locations/sharjah/industrial-areas): homes and working premises, including business stock.",
+      ],
+      note: "Your area is not listed? See all [Sharjah locations](/locations/sharjah) or send us the address.",
+    },
   ],
   faqs: [
     {
