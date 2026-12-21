@@ -501,6 +501,14 @@ export const SILO2_PAGES: SiloPageContent[] = [
       },
       {
         kind: "prose",
+        h2: "Luggage storage and Dubai Airport (DXB)",
+        paras: [
+          "**We do not have a counter at Dubai International Airport and we do not deliver to the terminals.** If you need to leave a bag for a few hours between two flights, use the airport's own left-luggage service. We are for bags that need to be somewhere else for days, weeks or months.",
+          "Where we help is on the city side of a flight. Arriving early for a long stay, we collect from your hotel or flat once you are out of the airport. Leaving Dubai for a while and coming back, we hold the bags you are not flying with. Before a departure, we can deliver to your hotel, including one near the airport, the evening before. Book collection ahead and allow 24 to 48 hours' notice to get bags back, more if your flight date is fixed.",
+        ],
+      },
+      {
+        kind: "prose",
         h2: "What this is and is not",
         paras: [
           "**It is not walk-up left luggage.** Collection is booked in advance and the bags are picked up from you — better for several bags, worse for a spontaneous two hours. **Retrieval takes 24 to 48 hours**, so if you need a bag back the same morning, this is the wrong service.",
