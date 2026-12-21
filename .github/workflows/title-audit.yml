@@ -1,0 +1,19 @@
+# One page per search. Fails (GitHub emails the owner) when a page's title or H1
+# claims a keyword another page owns, or two pages share a title.
+name: Keyword cannibalisation check
+on:
+  schedule:
+    - cron: "30 2 * * *" # 08:00 IST
+  workflow_run:
+    workflows: ["Deploy to safestorage.ae"]
+    types: [completed]
+  workflow_dispatch:
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/keyword-audit.mjs
