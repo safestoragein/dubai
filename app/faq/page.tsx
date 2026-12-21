@@ -244,7 +244,7 @@ const faqCategories = [
       },
       {
         q: "What should I compare when choosing a storage company in the UAE?",
-        a: "Compare four things. First, whether VAT is stated and the price quoted in writing before booking — many quotes exclude VAT, access fees or a deposit. Second, whether collection and delivery are included or billed separately as a moving job. Third, whether you receive a documented inventory signed at collection, which is your only record of what was handed over. Fourth, the contract terms — look for month-to-month billing with no minimum period and no early-termination penalty. SafeStorage UAE meets all four, and holds a 4.9/5 rating across 11,000+ verified Google reviews."
+        a: "Compare four things. First, whether VAT is stated and the price quoted in writing before booking — many quotes exclude VAT, access fees or a deposit. Second, whether collection and delivery are included or billed separately as a moving job. Third, whether you receive a documented inventory signed at collection, which is your only record of what was handed over. Fourth, the contract terms — look for month-to-month billing with no minimum period and no early-termination penalty. SafeStorage UAE meets all four, and holds a 4.9/5 rating across 11,000+ verified Google reviews worldwide."
       },
       {
         q: "Where can I store my furniture during renovation in the UAE?",
@@ -385,7 +385,7 @@ export default function FAQPage() {
               />
               <div className={s.heroRating}>
                 <strong>4.9★</strong>
-                <span>11,000+ Google reviews</span>
+                <span>11,000+ Google reviews worldwide</span>
               </div>
             </div>
           </div>

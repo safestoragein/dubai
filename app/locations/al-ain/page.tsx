@@ -163,7 +163,7 @@ export default function Page() {
               />
               <div className={s.heroRating}>
                 <strong>4.9★</strong>
-                <span>11,000+ Google reviews</span>
+                <span>11,000+ Google reviews worldwide</span>
               </div>
             </div>
           </div>

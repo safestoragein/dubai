@@ -408,7 +408,7 @@ const feats = (uae: boolean) => [
 const stats = [
   // label: [first line, second line] — split so every label is two even lines on phones
   { v: "100,000+", label: ["Customers", "worldwide"] },
-  { v: "4.9", suffix: "★", label: ["Average Google", "rating"] },
+  { v: "4.9", suffix: "★", label: ["Google rating", "worldwide"] },
   { v: "10+", label: ["Years global", "experience"] },
   { v: "24/7", label: ["Security", "monitoring"] },
 ]

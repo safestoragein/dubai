@@ -60,7 +60,7 @@ const tabs: Tab[] = [
       },
       {
         href: "/testimonials",
-        title: "Rated 4.9 out of 5 on Google",
+        title: "Rated 4.9 out of 5 on Google worldwide",
         body: "More than 11,000 verified reviews worldwide from homes and businesses.",
         foot: "4.9/5 · 11,000+ reviews",
       },

@@ -60,7 +60,7 @@ export default function ThankYouPage() {
         </div>
 
         <p className={t.note}>
-          <CalendarCheck aria-hidden="true" /> Open Monday–Sunday, 8 AM–8 PM · 4.9 Google rating · 10,000+ reviews
+          <CalendarCheck aria-hidden="true" /> Open Monday–Sunday, 8 AM–8 PM · 4.9 Google rating worldwide · 10,000+ reviews
         </p>
       </section>
     </main>

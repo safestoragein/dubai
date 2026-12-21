@@ -41,7 +41,7 @@ export default function Footer() {
                   <Star key={i} className="h-4 w-4 fill-yellow-400 text-yellow-400" />
                 ))}
               </div>
-              <span className="text-dubai-sand/80 text-sm">4.9/5 on Google</span>
+              <span className="text-dubai-sand/80 text-sm">4.9/5 on Google worldwide</span>
             </div>
             <p className="text-dubai-sand/60 text-sm">11,000+ verified reviews worldwide</p>
           </div>

@@ -57,7 +57,7 @@ export function LandingHero({ h1, uae = false }: { h1?: string; uae?: boolean } 
         </div>
         <div className={s.heroRating}>
           <strong>4.9★</strong>
-          <span>11,000+ Google reviews</span>
+          <span>11,000+ Google reviews worldwide</span>
         </div>
       </div>
     </section>
@@ -185,7 +185,7 @@ export function SplitHero({
             />
             <div className={s.heroRating}>
               <strong>4.9★</strong>
-              <span>11,000+ Google reviews</span>
+              <span>11,000+ Google reviews worldwide</span>
             </div>
           </div>
         </div>
@@ -230,7 +230,7 @@ export function SplitHero({
         </div>
         <div className={s.heroRating}>
           <strong>4.9★</strong>
-          <span>11,000+ Google reviews</span>
+          <span>11,000+ Google reviews worldwide</span>
         </div>
       </div>
     </section>
