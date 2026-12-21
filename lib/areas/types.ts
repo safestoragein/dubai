@@ -92,6 +92,8 @@ export type EmirateDef = {
     blurb: string
     /** Two paragraphs of emirate-level copy. */
     intro: [string, string]
+    /** Set when another page owns this emirate's storage search; the hub links to it. */
+    ownerLink?: { href: string; anchor: string; lead: string }
     /** Two or three emirate-specific FAQs, before the canonical ten. */
     faqs: Faq[]
   }

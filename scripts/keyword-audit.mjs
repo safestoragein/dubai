@@ -116,8 +116,15 @@ const REGISTER = [
   //      `self storage facilities in dubai` (1,600/mo) belongs to
   //      /locations/dubai, NOT to /self-storage-dubai.
   { kw: "self storage facilities in dubai", owner: "/locations/dubai" },
-  { kw: "self storage abu dhabi",           owner: "/locations/abu-dhabi" },
-  { kw: "storage abu dhabi",                owner: "/locations/abu-dhabi" },
+  { kw: "self storage abu dhabi", owner: "/self-storage-abu-dhabi" },
+  { kw: "personal storage in abu dhabi", owner: "/personal-storage-abu-dhabi" },
+  { kw: "business storage in abu dhabi", owner: "/business-storage-abu-dhabi" },
+  { kw: "document storage in abu dhabi", owner: "/business-storage-abu-dhabi/document-storage" },
+  { kw: "student storage in abu dhabi", owner: "/student-storage-abu-dhabi" },
+  { kw: "storage abu dhabi", owner: "/self-storage-abu-dhabi" },
+  { kw: "self storage in abu dhabi", owner: "/self-storage-abu-dhabi" },
+  { kw: "storage in abu dhabi", owner: "/self-storage-abu-dhabi" },
+  { kw: "storage units abu dhabi", owner: "/self-storage-abu-dhabi" },
   { kw: "self storage sharjah",             owner: "/locations/sharjah" },
   { kw: "self storage ajman",               owner: "/locations/ajman" },
   { kw: "northern emirates self storage",   owner: "/locations/ras-al-khaimah" },
@@ -227,7 +234,7 @@ async function pageFacts(url) {
 async function sitemapUrls() {
   const xml = await (await fetch(`${BASE}/sitemap.xml`)).text()
   return [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)]
-    .map((m) => m[1])
+    .map((m) => m[1].replace("https://safestorage.ae", BASE))
     .filter((u) => !u.includes("/ar/") && !u.includes("/blog/"))
 }
 

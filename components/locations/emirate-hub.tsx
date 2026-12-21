@@ -125,13 +125,22 @@ export default function EmirateHub({ emirate }: { emirate: EmirateDef }) {
           <div className="container mx-auto px-4">
             <div className="mx-auto max-w-3xl">
               <h2 className="mb-6 text-3xl font-bold text-dubai-navy">
-                Storage in {emirate.name}, specifically
+                {emirate.hub.ownerLink ? "Collection" : "Storage"} in {emirate.name}, specifically
               </h2>
               {emirate.hub.intro.map((p, i) => (
                 <p key={i} className="mb-4 text-gray-700">
                   {p}
                 </p>
               ))}
+              {emirate.hub.ownerLink && (
+              <p className="mb-4 text-gray-700">
+                {emirate.hub.ownerLink.lead}{" "}
+                <Link href={emirate.hub.ownerLink.href} className="underline">
+                  {emirate.hub.ownerLink.anchor}
+                </Link>
+                .
+              </p>
+            )}
               {/* The facility claim, from lib/facilities.ts. Repeated on every
                   hub and every area page because either can be someone's first
                   landing, and it changes on its own if a warehouse opens. */}

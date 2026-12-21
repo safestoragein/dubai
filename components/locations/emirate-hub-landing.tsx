@@ -184,7 +184,7 @@ export default function EmirateHubLanding({
             <div>
               <span className={s.howEyebrow}>In brief</span>
               <h2 className={p.longH2}>
-                Storage in {emirate.name}, <em>specifically.</em>
+                {emirate.hub.ownerLink ? "Collection" : "Storage"} in {emirate.name}, <em>specifically.</em>
               </h2>
             </div>
           </div>
@@ -192,6 +192,15 @@ export default function EmirateHubLanding({
             {emirate.hub.intro.slice(0, 2).map((t, i) => (
               <p key={i}>{t}</p>
             ))}
+            {emirate.hub.ownerLink && (
+              <p>
+                {emirate.hub.ownerLink.lead}{" "}
+                <Link href={emirate.hub.ownerLink.href} className="underline">
+                  {emirate.hub.ownerLink.anchor}
+                </Link>
+                .
+              </p>
+            )}
           </div>
           <div className={s.movingTip}>
             <span aria-hidden="true">📍</span>

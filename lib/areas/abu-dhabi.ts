@@ -22,12 +22,13 @@ export const ABU_DHABI: EmirateDef = {
   sampleDistricts: ["Al Reem Island", "Khalifa City"],
   university: "Khalifa University",
   hub: {
-    title: "Self Storage Abu Dhabi | Collected From Your Door",
+    title: "Abu Dhabi Areas We Collect From | Ten Districts",
     description:
-      "Self storage in Abu Dhabi, charged only on the space your items use. We collect from your address across ten districts, wrap and load, and store at our nearest facility.",
+      "The ten Abu Dhabi districts we collect from, with lift, parking and access notes for each. We wrap and load at your address and store at our nearest facility.",
     keywords:
-      "self storage abu dhabi, storage abu dhabi, storage units abu dhabi, furniture storage abu dhabi, self storage near me abu dhabi",
-    h1: "Self Storage in Abu Dhabi",
+      "abu dhabi collection areas, al reem island storage, khalifa city storage, mussafah storage pickup",
+    h1: "Our Collection Areas in Abu Dhabi",
+    ownerLink: { href: "/self-storage-abu-dhabi", anchor: "storage in Abu Dhabi", lead: "For sizes, how it works and a quote, see our main page on" },
     blurb:
       "We collect from ten districts across Abu Dhabi — the islands, the mainland suburbs and Mussafah — wrap and load at your address, and store your things indoors. You do not drive anything anywhere.",
     intro: [
