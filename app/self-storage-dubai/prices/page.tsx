@@ -1,3 +1,4 @@
+import MergedGuide from "@/components/merged-guide"
 import type { CSSProperties } from "react"
 import type { Metadata } from "next"
 import Link from "next/link"
@@ -435,6 +436,20 @@ export default function StoragePricesPage() {
             </p>
           </div>
         </section>
+
+        <MergedGuide
+          id="estimate"
+          title="How to get an accurate, comparable price"
+          intro="Two quotes are only comparable when they cover the same things. Sort these out first."
+          items={[
+            ["List your things, not your rooms", "Two flats of the same size can hold very different loads. Walk through each room and note the sofas, beds, wardrobes, appliances and roughly how many boxes."],
+            ["Send photos", "A few pictures of the larger pieces let us size the space more closely than a description such as a two-bedroom flat."],
+            ["Check how space is charged", "Some providers rent a fixed unit, filled or not. Others charge for the space your goods take. The two figures cannot be compared directly."],
+            ["Ask about VAT", "UAE VAT is 5%. Ask whether the figure you were given includes it, so both quotes are on the same basis."],
+            ["Include the journey back", "Check that the quote covers delivery to you at the end, not only the first collection, and whether asking for some items early is charged."],
+            ["Give a realistic duration", "Collection and packing happen once, so say honestly whether you need a few weeks or a year, and ask what changes if your dates move."],
+          ]}
+        />
 
         {/* five questions */}
         <section className={`${s.section} ${s.wrap}`} id="faq" style={{ paddingTop: 0, paddingBottom: 28 }}>

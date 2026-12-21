@@ -33,7 +33,6 @@ export const metadata: Metadata = {
     template: "%s | SafeStorage UAE"
   },
   description: "The UAE's trusted self storage company offering secure units, 24/7 security, and door-to-door pickup across the UAE. Call +971505773388 for instant quote.",
-  keywords: "self storage dubai, storage units dubai, secure storage dubai, business storage, personal storage, vehicle storage, document storage, storage facility dubai, dubai storage solutions, furniture storage dubai, moving storage dubai",
   authors: [{ name: "SafeStorage UAE" }],
   creator: "SafeStorage UAE",
   publisher: "SafeStorage UAE",
