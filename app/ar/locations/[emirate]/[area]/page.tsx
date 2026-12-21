@@ -4,6 +4,7 @@ import ArAreaPage from "@/components/ar/ar-area-page"
 import SchemaScript from "@/components/schema-script"
 import { locationBusinessSchema } from "@/lib/structured-data"
 import { AR_EMIRATES, AR_EMIRATE_BY_SLUG, englishCounterpart } from "@/lib/ar/registry"
+import { indexableTwin } from "@/lib/ar/twins"
 
 const BASE = "https://safestorage.ae"
 
@@ -26,7 +27,7 @@ export async function generateMetadata({
   const url = `${BASE}/ar/locations/${e.slug}/${a.slug}`
   const title = `تخزين أثاث في ${a.name}، ${e.name} | استلام من باب المنزل`
   const description = `خدمة تخزين في ${a.name} مع عرض سعر مجاني ومفصّل. نأتي إلى بابك، نغلّف ونحمّل ونخزّن. بلا حد أدنى للمدة واسترجاع جزئي.`
-  const en = englishCounterpart(e.slug, a.slug)
+  const en = indexableTwin(englishCounterpart(e.slug, a.slug))
 
   return {
     title: { absolute: title },

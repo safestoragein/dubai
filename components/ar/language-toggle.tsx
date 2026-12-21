@@ -2,6 +2,7 @@
 
 import Link from "next/link"
 import { usePathname } from "next/navigation"
+import { useEffect, useState } from "react"
 
 /**
  * "EN" escape hatch, rendered ONLY on Arabic pages.
@@ -22,6 +23,12 @@ import { usePathname } from "next/navigation"
 export default function LanguageToggle({ className = "" }: { className?: string }) {
   const pathname = usePathname() || "/"
   const isArabic = pathname === "/ar" || pathname.startsWith("/ar/")
+  // The page's own hreflang names its English twin (/ar/moving-storage/dubai → /movers-dubai).
+  const [twin, setTwin] = useState<string | null>(null)
+  useEffect(() => {
+    const en = document.querySelector<HTMLLinkElement>('link[rel="alternate"][hreflang="en-AE"]')
+    setTwin(en ? new URL(en.href).pathname : null)
+  }, [pathname])
 
   // Arabic pages only. Rendering nothing on the English site is deliberate —
   // see the note above.
@@ -31,7 +38,7 @@ export default function LanguageToggle({ className = "" }: { className?: string 
   // /ar/locations/<em>/<area> → /locations/<em>/<area>. Sharjah and the Dubai
   // areas have English twins; Abu Dhabi and the Ajman areas do not, so those
   // land on the English locations hub rather than a 404.
-  const href = rest.startsWith("/locations") ? rest : "/"
+  const href = twin ?? (rest.startsWith("/locations") ? rest : "/")
 
   return (
     <Link

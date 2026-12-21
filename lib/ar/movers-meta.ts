@@ -1,3 +1,4 @@
+import { indexableTwin } from "@/lib/ar/twins"
 import type { Metadata } from "next"
 import { AR_MOVERS_PAGES, type ArMoversPage } from "./movers-pages"
 
@@ -25,7 +26,7 @@ export function arMoversMetadata(p: ArMoversPage): Metadata {
     },
     alternates: {
       canonical: url,
-      languages: p.enPath
+      languages: indexableTwin(p.enPath)
         ? { "ar-AE": url, "en-AE": `${BASE}${p.enPath}`, "x-default": `${BASE}${p.enPath}` }
         : { "ar-AE": url },
     },

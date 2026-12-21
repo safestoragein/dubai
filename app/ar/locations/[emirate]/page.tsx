@@ -4,6 +4,7 @@ import ArEmiratePage from "@/components/ar/ar-emirate-page"
 import SchemaScript from "@/components/schema-script"
 import { locationBusinessSchema } from "@/lib/structured-data"
 import { AR_EMIRATES, AR_EMIRATE_BY_SLUG, englishCounterpart } from "@/lib/ar/registry"
+import { indexableTwin } from "@/lib/ar/twins"
 
 const BASE = "https://safestorage.ae"
 
@@ -22,7 +23,7 @@ export async function generateMetadata({
   const e = AR_EMIRATE_BY_SLUG[slug]
   if (!e) return {}
   const url = `${BASE}/ar/locations/${e.slug}`
-  const en = englishCounterpart(e.slug)
+  const en = indexableTwin(englishCounterpart(e.slug))
 
   return {
     title: { absolute: e.title },

@@ -7,6 +7,7 @@ import { AR_MOVERS_PAGES } from "@/lib/ar/movers-pages"
 import { SILO_PAGES, HAND_WRITTEN } from "@/lib/silo/registry"
 import { allAreaPaths } from "@/lib/areas/registry"
 import { isNoindexAreaPath } from "@/lib/areas/noindex"
+import { arEnPairs } from "@/lib/ar/twins"
 import pageLastmod from "@/lib/page-lastmod.json"
 
 // The money page is listed explicitly above with a higher priority, so it is
@@ -94,7 +95,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
     // Arabic mirror.
     ...AR_MOVERS_PAGES.map((m) => p(m.path, m.slug === "uae" ? 0.7 : 0.6)),
-    p("/ar", 0.7),
     p("/ar/locations", 0.6),
     ...AR_EMIRATES.flatMap((e) => [
       p(`/ar/locations/${e.slug}`, 0.6),
@@ -109,6 +109,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     p("/privacy-policy", 0.3, "yearly"),
     p("/terms-and-conditions", 0.3, "yearly"),
   ]
+
+  // hreflang in the sitemap: each Arabic/English pair lists the same three
+  // alternates on both URLs.
+  const alternates = new Map<string, Record<string, string>>()
+  for (const [ar, en] of arEnPairs()) {
+    const languages = { "en-AE": `${baseUrl}${en}`, "ar-AE": `${baseUrl}${ar}`, "x-default": `${baseUrl}${en}` }
+    alternates.set(`${baseUrl}${ar}`, languages)
+    alternates.set(`${baseUrl}${en}`, languages)
+  }
+  for (const route of routes) {
+    const languages = alternates.get(route.url)
+    if (languages) route.alternates = { languages }
+  }
 
   // Fetch actual blog posts from API
   let blogRoutes: MetadataRoute.Sitemap = []
