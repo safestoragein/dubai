@@ -83,6 +83,11 @@ const faqData = [
       "Local self storage means renting storage space near where you live rather than in a distant warehouse. In Dubai it usually means a facility in an industrial area like Al Quoz, Ras Al Khor or DIP. SafeStorage works differently — we collect from your home anywhere in Dubai and store the goods for you, so how far the facility is stops mattering.",
   },
   {
+    question: "Do you offer small or mini storage units near me?",
+    answer:
+      "Yes. You are not tied to a fixed unit size: we collect from your door and you pay for the space your items actually occupy, so a few boxes and a suitcase can be stored without paying for an empty room.",
+  },
+  {
     question: "How much does local self storage cost in Dubai?",
     answer:
       "You pay only for the space your items use. A one-bedroom apartment typically needs 60–90 sq ft; a three-bedroom villa around 240–270 sq ft. Collection, packing materials and transport are included in a free, itemised quote rather than added afterwards.",

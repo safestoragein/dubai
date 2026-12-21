@@ -52,6 +52,26 @@ export const PAGE_BY_PATH: Record<string, SiloPageContent> = Object.fromEntries(
   SILO_PAGES.map((p) => [p.path, p]),
 )
 
+/** Questions carried over from blog posts that were merged into these pages (Dec 2026). */
+const MERGED_FAQS: Record<string, { q: string; a: string }> = {
+  "/personal-storage-dubai/luggage-storage": {
+    "q": "Do you have short-term luggage storage lockers in Dubai?",
+    "a": "We do not run walk-in or self-service lockers. We collect your suitcases from your hotel or home, store them indoors and deliver them back when you ask, which suits a longer stopover or a gap between homes."
+  },
+  "/self-storage-dubai/storage-space-for-rent": {
+    "q": "How do I rent storage space in Dubai?",
+    "a": "Send us a bedroom count or a photo of what needs storing. We give you the monthly storage figure and the transport figure, then collect, measure and rack your items. There is no lease to sign."
+  },
+  "/personal-storage-abu-dhabi": {
+    "q": "Can you store a bike or bicycle from Abu Dhabi?",
+    "a": "Yes. We collect motorbikes and bicycles in Abu Dhabi along with household items and return them when you ask. We do not store cars."
+  }
+}
+for (const [path, faq] of Object.entries(MERGED_FAQS)) {
+  const page = PAGE_BY_PATH[path]
+  if (page) page.faqs = [faq, ...(page.faqs ?? [])]
+}
+
 /** The data-driven children of one silo, in registry order. */
 export function pagesInSilo(silo: SiloKey): SiloPageContent[] {
   return SILO_PAGES.filter((p) => p.silo === silo)
@@ -104,11 +124,6 @@ export const HAND_WRITTEN: Record<string, { silo: SiloKey; label: string; blurb:
     silo: "s2",
     label: "Furniture storage",
     blurb: "Sofas, beds and wardrobes wrapped at your door.",
-  },
-  "/personal-storage-dubai/car-storage": {
-    silo: "s2",
-    label: "Car storage",
-    blurb: "Indoor vehicle storage while you are out of the country.",
   },
   "/personal-storage-dubai/student-storage": {
     silo: "s2",

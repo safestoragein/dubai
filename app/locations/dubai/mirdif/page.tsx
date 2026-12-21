@@ -184,7 +184,7 @@ export default function MirdifPage() {
           { e: "🛋️", title: "Villa furniture", text: "Full-villa clearances during renovation or a move between villas" },
           { e: "🧳", title: "Summer travel storage", text: "Belongings kept safe while families are abroad for months" },
           { e: "🎒", title: "School-holiday clutter", text: "The extra that builds up in a family villa over the year" },
-          { e: "🚗", title: "Vehicle storage", text: "Cars and motorcycles in secure covered bays while you travel" },
+          { e: "🚗", title: "Bike storage", text: "Motorbikes and bicycles in secure covered bays while you travel" },
           { e: "📦", title: "Between-home storage", text: "Stored while the new Dubai property is being set up" },
           { e: "🗄️", title: "Spare rooms of furniture", text: "Returned in stages so a new home fills up gradually" },
         ]}

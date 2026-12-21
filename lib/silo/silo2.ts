@@ -16,7 +16,7 @@ import type { SiloPageContent } from "./types"
  * This is now consistent across the site, which it was not before. Alcohol and
  * liquor are listed as items we do NOT store on
  * /self-storage-dubai/prohibited-items, while /personal-storage-dubai/art-storage,
- * /blog/what-can-you-store and /blog/summer-storage-dubai all separately
+ * /self-storage-dubai/prohibited-items and /personal-storage-dubai/seasonal-storage all separately
  * advertised "wine and spirits collections" as an accepted category — one of
  * them telling readers to ask about dedicated wine storage. A testimonial from
  * a customer described as a wine collector sat on /testimonials. All of that
@@ -335,7 +335,7 @@ export const SILO2_PAGES: SiloPageContent[] = [
     siblings: [
       "/personal-storage-dubai/household-storage",
       "/personal-storage-dubai/apartment-storage",
-      "/personal-storage-dubai/car-storage",
+      "/personal-storage-dubai/motorbike-storage",
       "/personal-storage-dubai/renovation-storage",
     ],
   },
@@ -446,7 +446,6 @@ export const SILO2_PAGES: SiloPageContent[] = [
       p: "Tell us the machine and whether it has a lithium battery. Everything else is straightforward.",
     },
     siblings: [
-      "/personal-storage-dubai/car-storage",
       "/personal-storage-dubai/sports-equipment-storage",
       "/personal-storage-dubai/seasonal-storage",
       "/personal-storage-dubai/expat-storage",

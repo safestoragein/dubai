@@ -150,8 +150,8 @@ const LEGACY_BASE: Record<string, string> = {
   "/self-storage-dubai/furniture-storage": "/personal-storage-dubai/furniture-storage",
   "/self-storage-dubai/household-storage": "/personal-storage-dubai/household-storage",
   "/furniture-storage": "/personal-storage-dubai/furniture-storage",
-  "/car-storage": "/personal-storage-dubai/car-storage",
-  "/car-storage-dubai": "/personal-storage-dubai/car-storage",
+  "/car-storage": "/personal-storage-dubai/motorbike-storage",
+  "/car-storage-dubai": "/personal-storage-dubai/motorbike-storage",
   "/student-storage": "/personal-storage-dubai/student-storage",
   "/student-storage-dubai": "/personal-storage-dubai/student-storage",
   // "Box storage" is the luggage page's own subject: "Bags and boxes between a
@@ -172,7 +172,7 @@ const LEGACY_BASE: Record<string, string> = {
   "/international-relocation": "/moving-storage-dubai/international-relocation",
 
   // ---- Retired /storage-dubai/* and /services/* nesting -----------------
-  "/storage-dubai/vehicle-storage": "/personal-storage-dubai/car-storage",
+  "/storage-dubai/vehicle-storage": "/personal-storage-dubai/motorbike-storage",
   "/storage-dubai/records-archival": "/business-storage-dubai/document-storage",
   "/storage-dubai/ecommerce-fulfilment": "/business-storage-dubai/ecommerce-fulfilment",
   "/storage-dubai/business-storage": "/business-storage-dubai",
@@ -184,7 +184,7 @@ const LEGACY_BASE: Record<string, string> = {
   "/services/document-storage": "/business-storage-dubai/document-storage",
   "/services/ecommerce-storage": "/business-storage-dubai/ecommerce-fulfilment",
   "/services/furniture-storage": "/personal-storage-dubai/furniture-storage",
-  "/services/vehicle-storage": "/personal-storage-dubai/car-storage",
+  "/services/vehicle-storage": "/personal-storage-dubai/motorbike-storage",
 
   // ---- Guides lost the year from their slugs ---------------------------
   "/top-10-storage-companies-dubai": "/guides/best-storage-companies-dubai",

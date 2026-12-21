@@ -105,8 +105,8 @@ const faqCategories = [
         a: "No. We quote one price in writing, excluding VAT, before you book, and that is what you pay. There is no admin fee, no security deposit, no lock deposit and no charge for access to your own items during operating hours. Billing is month-to-month and you can cancel with no early-termination penalty."
       },
       {
-        q: "How much does it cost to store a car in the UAE?",
-        a: "Vehicle storage is charged on the same basis as everything else — for the floor space the vehicle occupies, so the cost depends on whether you are storing a motorcycle, a saloon car or a 4x4. Vehicles are kept indoors and away from the UAE's summer heat, under CCTV, with logged access."
+        q: "How much does it cost to store a motorbike in the UAE?",
+        a: "Vehicle storage is charged on the same basis as everything else — for the floor space the bike occupies, so the cost depends on whether you are storing a motorbike or a bicycle. We do not store cars. Bikes are kept indoors and away from the UAE's summer heat, under CCTV, with logged access."
       },
     ]
   },
@@ -136,7 +136,7 @@ const faqCategories = [
       },
       {
         q: "What items can I store?",
-        a: "You can store most household and business items including: furniture, appliances, electronics, clothes and personal belongings, documents and files, business inventory, vehicles (cars, motorcycles, boats), and seasonal items. Please note we do not store the following items: food or grocery items, liquids, detergents, cosmetics, ornaments or jewellery, medicines, and masala or spice items."
+        a: "You can store most household and business items including: furniture, appliances, electronics, clothes and personal belongings, documents and files, business inventory, motorbikes and bicycles, and seasonal items. Please note we do not store the following items: food or grocery items, liquids, detergents, cosmetics, ornaments or jewellery, medicines, and masala or spice items."
       },
     ]
   },

@@ -30,7 +30,7 @@ const c: NearMeCity = {
     { name: "Al Khalidiyah", href: "/locations/abu-dhabi/al-khalidiyah" },
     { name: "Al Mushrif", href: "/locations/abu-dhabi/al-mushrif" },
     { name: "Al Bateen", href: "/locations/abu-dhabi/al-bateen" },
-    { name: "Corniche", href: "/blog/storage-near-abu-dhabi-corniche-pickup-and-how-it-works" },
+    { name: "Corniche", href: "/locations/abu-dhabi" },
     { name: "Mussafah", href: "/locations/abu-dhabi/mussafah" },
     { name: "Saadiyat Island", href: "/locations/abu-dhabi/saadiyat-island" },
     { name: "Khalifa City", href: "/locations/abu-dhabi/khalifa-city" },

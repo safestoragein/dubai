@@ -26,7 +26,7 @@ import type { SiloPageContent } from "./types"
  *
  * best-movers is a how-to-choose guide. It never claims SafeStorage is "the
  * best" (R27: banned unless verified). The blog posts on the same intent
- * (/blog/best-movers-dubai and neighbours) should be merged or redirected here
+ * (/moving-storage-dubai/best-movers and neighbours) should be merged or redirected here
  * once this page is indexed.
  *
  * Fact pack and exclusions: see silo5-movers.ts.

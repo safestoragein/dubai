@@ -79,6 +79,11 @@ const faqData = [
     a: "It depends mainly on how much space your goods use and how long you store them, then on access, packing, transport distance and awkward items. You pay only for the space your items use, and collection, packing materials, transport and the digital inventory are in the quote.",
   },
   {
+    q: "How much does a storage unit cost in Dubai?",
+    a:
+      "It depends on the space your items occupy, how long they stay and the collection needed. You get the monthly storage figure and the one-off transport figure separately before you book.",
+  },
+  {
     q: "What is the cheapest storage in Dubai?",
     a: "The cheapest headline rates come from unserviced units in Al Quoz, Ras Al Khor and DIP where you supply your own transport and labour. Add two van hires and two half-days of manpower and those bookings usually cost more in total — and most are not climate-controlled.",
   },
@@ -333,7 +338,7 @@ export default function StoragePricesPage() {
           </div>
         </section>
 
-        {/* hidden fees — merged here from the retired /blog/self-storage-for-rent-in-dubai-avoid-these-7-hidden-fees-costs (Dec 2026) */}
+        {/* hidden fees — merged here from the retired /self-storage-dubai/prices (Dec 2026) */}
         <section className={`${s.section} ${s.wrap}`} id="hidden-fees" style={{ paddingTop: 0, paddingBottom: 24 }}>
           <div className={s.howHead}>
             <div>

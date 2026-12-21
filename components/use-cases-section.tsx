@@ -38,11 +38,11 @@ const useCases = [
     ctaLabel: "Student Storage →",
   },
   {
-    emoji: "🚙",
-    title: "Seasonal Vehicle Storage",
-    body: "Protect your car or motorcycle from the UAE's dust and the elements. Secure indoor vehicle bays keep your vehicle covered while you're travelling or between seasons. CCTV-monitored bays with controlled entry — your vehicle stays in the same condition you left it.",
-    cta: "/personal-storage-dubai/car-storage",
-    ctaLabel: "Vehicle Storage →",
+    emoji: "🏍️",
+    title: "Seasonal Bike Storage",
+    body: "Protect your motorbike or bicycle from Dubai's dust and the elements. Secure indoor bays keep it covered while you're travelling or between seasons. CCTV-monitored bays with controlled entry.",
+    cta: "/personal-storage-dubai/motorbike-storage",
+    ctaLabel: "Bike Storage →",
   },
 ]
 

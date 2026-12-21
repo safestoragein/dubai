@@ -66,6 +66,11 @@ const faqData = [
       "Two weeks. There's no lock-in and no six-month minimum, which is the point — most bookings exist because an Ejari ended before the next lease started, and that gap is usually 17 to 30 days.",
   },
   {
+    question: "Can I use short term storage during a home renovation?",
+    answer:
+      "Yes. We collect the furniture and boxes before work starts, keep them indoors at our warehouse and bring them back when the rooms are ready. Tell us if the finish date moves and we extend the booking.",
+  },
+  {
     question: "Can you collect my things the same day?",
     answer:
       "Across most of Dubai, yes, for a 2BHK or smaller if you call before midday. Villa loads above three bedrooms need one to two days. In late June and August, book about a week ahead — those are the busiest weeks of the Dubai moving year.",

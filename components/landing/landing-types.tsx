@@ -14,7 +14,7 @@ const types = [
   { emoji: "🛒", href: "/business-storage-dubai/ecommerce-fulfilment", title: "E-commerce & Small Businesses", sub: "Stock and office items, no warehouse lease" },
   { emoji: "📦", href: "/personal-storage-dubai", title: "Downsizing & Decluttering", sub: "Keep what you love, from just 25 sq ft" },
   { emoji: "🎓", href: "/personal-storage-dubai/student-storage", title: "Students Between Semesters", sub: "Stored over the break, delivered back" },
-  { emoji: "🚗", href: "/personal-storage-dubai/car-storage", title: "Seasonal Vehicle Storage", sub: "Covered, CCTV-watched bays for vehicles" },
+  { emoji: "🏍️", href: "/personal-storage-dubai/motorbike-storage", title: "Seasonal Bike Storage", sub: "Covered, CCTV-watched bays for bikes" },
 ]
 
 export function LandingTypes() {

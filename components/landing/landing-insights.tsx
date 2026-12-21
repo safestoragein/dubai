@@ -7,7 +7,7 @@ import s from "./landing.module.css"
  * ------------------------------------------------------------------ */
 const insights = [
   {
-    href: "/blog/long-term-storage-expats",
+    href: "/personal-storage-dubai/expat-storage",
     img: "/landing/insight-household.png",
     w: 380,
     h: 502,
@@ -17,7 +17,7 @@ const insights = [
     alt: "Household items inside a SafeStorage unit",
   },
   {
-    href: "/blog/small-business-storage",
+    href: "/business-storage-dubai",
     img: "/landing/insight-business.png",
     w: 380,
     h: 362,

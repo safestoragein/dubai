@@ -189,7 +189,7 @@ export const UAE_PERSONAL_STORAGE: SiloPageContent = {
         ["Between two leases", "Collect on the last day, store through the gap, deliver to the new home on the day you pick", "[Moving and storage](/moving-storage-uae)"],
         ["Leaving the country", "Store a few pieces for your return, or the whole home while you decide", "[Expat storage](/personal-storage-dubai/expat-storage)"],
         ["Furniture you cannot fit", "Keep the pieces you love and rotate the rest in and out", "[Furniture storage](/personal-storage-dubai/furniture-storage)"],
-        ["A car or motorbike", "Stored indoors, covered, for the summer or a long trip", "[Car storage](/personal-storage-dubai/car-storage)"],
+        ["A motorbike or bicycle", "Stored indoors, covered, for the summer or a long trip", "[Bike storage](/personal-storage-dubai/motorbike-storage)"],
         ["Students on a break", "A few boxes for the holidays, collected from the hall or the flat", "[Student storage](/personal-storage-dubai/student-storage)"],
         ["Electronics and keepsakes", "Boxed, labelled and kept somewhere dry and monitored", "[Electronics storage](/personal-storage-dubai/electronics-storage)"],
       ],
@@ -244,8 +244,8 @@ export const UAE_PERSONAL_STORAGE: SiloPageContent = {
       a: "Yes. We collect from Abu Dhabi, Sharjah, Ajman, Al Ain, Ras Al Khaimah and Fujairah as well as Dubai, and store everything at our facility in Dubai Investment Park.",
     },
     {
-      q: "Can I store my car or motorbike?",
-      a: "Yes, indoors and covered. Tell us the make and size when you ask for a quote, and whether it will be driven before it is stored. The [Dubai car storage page](/personal-storage-dubai/car-storage) has the detail.",
+      q: "Can I store my motorbike or bicycle?",
+      a: "Yes, indoors and covered. We store motorbikes and bicycles, not cars. Tell us the make and size when you ask for a quote. The [Dubai bike storage page](/personal-storage-dubai/motorbike-storage) has the detail.",
     },
     {
       q: "What can I not store?",

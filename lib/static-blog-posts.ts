@@ -13,6 +13,7 @@
 // keep in step — it used to say there was, and the list it referred to had already
 // been deleted, which is how all 15 ended up in no sitemap at all.
 
+import { isRepointedBlogSlug } from "@/lib/blog-meta"
 import { getRandomBlogImage } from "@/lib/blog-images"
 import type { ListingPost } from "@/lib/blog-listing"
 import { BLOG_AUTHOR } from "@/lib/company-facts"
@@ -40,7 +41,7 @@ const staticListingId = (index: number) => index - STATIC_POSTS.length
 // non-negative and unchanged now that the listing ids have moved.
 const COUNTER_SEED = 900000
 
-export const STATIC_POSTS: StaticPost[] = [
+const ALL_STATIC_POSTS: StaticPost[] = [
   {
     slug: "self-storage-guide-dubai",
     title: "Complete Self Storage Guide Dubai 2025 — Everything You Need to Know",
@@ -190,6 +191,9 @@ export const STATIC_POSTS: StaticPost[] = [
     related: ["declutter-dubai-apartment", "long-term-storage-expats", "seasonal-ramadan-storage"],
   },
 ]
+
+// Posts merged into an owner page (they now redirect) leave the listing and the sitemap.
+export const STATIC_POSTS: StaticPost[] = ALL_STATIC_POSTS.filter((p) => !isRepointedBlogSlug(p.slug))
 
 export function getStaticPost(slug: string): StaticPost | undefined {
   return STATIC_POSTS.find((p) => p.slug === slug)
