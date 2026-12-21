@@ -64,7 +64,7 @@ const MERGED_FAQS: Record<string, { q: string; a: string }> = {
   },
   "/personal-storage-abu-dhabi": {
     "q": "Can you store a bike or bicycle from Abu Dhabi?",
-    "a": "Yes. We collect motorbikes and bicycles in Abu Dhabi along with household items and return them when you ask. We do not store cars."
+    "a": "Yes. We collect cars, motorbikes and bicycles in Abu Dhabi and return them when you ask."
   }
 }
 for (const [path, faq] of Object.entries(MERGED_FAQS)) {
@@ -165,6 +165,11 @@ export const HAND_WRITTEN: Record<string, { silo: SiloKey; label: string; blurb:
     silo: "s2",
     label: "Furniture storage",
     blurb: "Sofas, beds and wardrobes wrapped at your door.",
+  },
+  "/personal-storage-dubai/car-storage": {
+    silo: "s2",
+    label: "Car storage",
+    blurb: "Indoor vehicle storage while you are out of the country.",
   },
   "/personal-storage-dubai/student-storage": {
     silo: "s2",

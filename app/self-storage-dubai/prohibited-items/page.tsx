@@ -149,7 +149,7 @@ const quickAnswers = [
   { item: "White goods — drained and dried", ok: "yes" },
   { item: "Boxes, files and business documents", ok: "yes" },
   { item: "Suitcases, clothing and books", ok: "yes" },
-  { item: "Motorbikes and bicycles", ok: "yes" },
+  { item: "Cars, bikes and boats", ok: "yes" },
   { item: "Sealed packaged food", ok: "no" },
   { item: "Cooking oil or ghee tins", ok: "no" },
   { item: "Paint tins, even part-used", ok: "no" },

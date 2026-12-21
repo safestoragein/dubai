@@ -129,7 +129,7 @@ const plans = [
   { e: "🏠", t: "Personal storage", b: "Households, students and individuals.", href: "/personal-storage-dubai" },
   { e: "🛋️", t: "Furniture storage", b: "For renovations and relocations.", href: "/personal-storage-dubai/furniture-storage" },
   { e: "🏢", t: "Business storage", b: "Inventory, documents and equipment.", href: "/business-storage-dubai" },
-  { e: "🏍️", t: "Bike storage", b: "Covered bays for bikes and bicycles.", href: "/personal-storage-dubai/motorbike-storage" },
+  { e: "🚗", t: "Vehicle storage", b: "Covered bays for cars and bikes.", href: "/personal-storage-dubai/car-storage" },
   { e: "🎓", t: "Student storage", b: "Short-term plans for semester breaks.", href: "/personal-storage-dubai/student-storage" },
   { e: "✈️", t: "Expat storage", b: "Leaving or returning to Dubai.", href: "/personal-storage-dubai/expat-storage" },
   { e: "🏭", t: "Storage in Al Quoz", b: "Warehouse overflow, studios and villas.", href: "/locations/dubai/al-quoz" },
@@ -588,7 +588,7 @@ export default async function SelfStorageDubaiPage() {
           id="choose"
           title="Which storage do you need?"
           intro="Start from what you are storing and why. These four cover most bookings."
-          items={[["A flat or villa between homes", "Furniture and cartons are collected, listed on an inventory and held until your new address is ready."], ["A room you want back", "Store the seasonal, spare or rarely used things and keep the daily ones at home. Add or remove items as your needs change."], ["Business stock and files", "Stock, fixtures and archive boxes move out of the office, listed so you can ask for particular items back."], ["Bikes and bicycles", "Motorbikes and bicycles can be stored along with household items. We do not store cars."]]}
+          items={[["A flat or villa between homes", "Furniture and cartons are collected, listed on an inventory and held until your new address is ready."], ["A room you want back", "Store the seasonal, spare or rarely used things and keep the daily ones at home. Add or remove items as your needs change."], ["Business stock and files", "Stock, fixtures and archive boxes move out of the office, listed so you can ask for particular items back."], ["Cars and bikes", "Cars, motorbikes and bicycles can be stored along with household items."]]}
         />
 
         <LandingConnect />

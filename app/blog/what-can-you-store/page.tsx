@@ -50,7 +50,7 @@ const allowed = [
   { category: "Clothing & Personal", items: ["Clothing and shoes", "Bags and luggage", "Belts and accessories", "Sports equipment", "Toys and games"] },
   { category: "Business & Commercial", items: ["Office furniture and equipment", "Inventory and stock", "Documents and archives", "Tools and equipment", "Display fixtures and signage"] },
   { category: "Specialist Items", items: ["Artwork and paintings", "Musical instruments", "Classic and collector vehicles", "Antiques and collectibles"] },
-  { category: "Vehicles", items: ["Motorcycles and scooters", "Bicycles"] },
+  { category: "Vehicles", items: ["Cars and SUVs", "Motorcycles and scooters", "Bicycles", "Boats and jet skis", "Classic and collector vehicles"] },
 ]
 
 const prohibited = [
@@ -132,7 +132,7 @@ export default function WhatCanYouStorePage() {
             <div className="space-y-4 mb-8">
               {[
                 { q: "Can I store a fridge with food still in it?", a: "No. Fridges must be defrosted, cleaned and completely empty before storage. Food left in a stored fridge creates mould and can attract pests that affect your unit and adjacent ones." },
-                { q: "Can I store a motorbike with a full petrol tank?", a: "No. Motorbikes should have the minimum fuel level (near empty or 1/4 tank maximum). Full petrol tanks are a fire risk in storage. This applies to motorcycles, generators and any petrol-powered equipment." },
+                { q: "Can I store a car with a full petrol tank?", a: "No. Vehicles should have the minimum fuel level (near empty or 1/4 tank maximum). Full petrol tanks are a fire risk in storage. This applies to motorcycles, generators and any petrol-powered equipment." },
                 { q: "Can I store passports or original documents?", a: "Legally yes, but practically we recommend against storing irreplaceable original documents unless absolutely necessary. Certified copies of most documents suffice for most purposes. If you must store originals, use a safety deposit box service or our document vault option." },
                 { q: "Can I store a mattress on its side?", a: "No — mattresses stored on their side or at an angle develop permanent sag and structural damage over time. Mattresses should always be stored flat (horizontal) or not at all. We store them flat or in dedicated mattress bags stored horizontally." },
               ].map((qa) => (

@@ -266,7 +266,7 @@ export const faqSchema = {
       name: "What sizes of storage units are available at SafeStorage Dubai?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "SafeStorage Dubai offers flexible storage for everything from a few boxes to full villa or business inventory - you pay only for the space you use. We also store motorbikes and bicycles. Call +971505773388 for a free quote."
+        text: "SafeStorage Dubai offers flexible storage for everything from a few boxes to full villa or business inventory - you pay only for the space you use. We also store vehicles such as cars, bikes, and boats. Call +971505773388 for a free quote."
       }
     },
     {
@@ -359,7 +359,7 @@ export const faqSchema = {
       name: "What items can I store at SafeStorage Dubai?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "You can store most household and business items including: furniture and appliances, electronics and computers, clothes and personal belongings, documents and files, business inventory, motorbikes and bicycles, sporting equipment, seasonal items, artwork and collectibles, and musical instruments. Our secure, dust-protected units keep all types of items safe."
+        text: "You can store most household and business items including: furniture and appliances, electronics and computers, clothes and personal belongings, documents and files, business inventory, vehicles (cars, motorcycles, boats), sporting equipment, seasonal items, artwork and collectibles, and musical instruments. Our secure, dust-protected units keep all types of items safe."
       }
     },
     {
@@ -372,10 +372,10 @@ export const faqSchema = {
     },
     {
       "@type": "Question",
-      name: "Can I store my motorbike or bicycle in Dubai?",
+      name: "Can I store my car or vehicle in Dubai?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. SafeStorage Dubai offers secure indoor storage for motorbikes and bicycles. We do not store cars. All bikes are kept in our secure indoor facility with 24/7 CCTV surveillance. Door-to-door pickup is available for bikes too."
+        text: "Yes! SafeStorage Dubai offers secure, indoor vehicle storage. We store cars, motorcycles, classic cars, boats, jet skis, and RVs. All vehicles are kept in our secure indoor facility with 24/7 CCTV surveillance. Door-to-Door service available for vehicles too."
       }
     },
     // BUSINESS STORAGE
@@ -472,10 +472,10 @@ export const faqSchema = {
     },
     {
       "@type": "Question",
-      name: "How much does it cost to store a motorbike in Dubai?",
+      name: "How much does it cost to store a car in Dubai?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Bike storage is charged on the same basis as everything else — the floor space it occupies, so the cost depends on whether you are storing a motorbike or a bicycle. Bikes are kept indoors and away from Dubai's summer heat, under CCTV, with logged access. Call +971505773388 with your vehicle's make and model for an exact written quote."
+        text: "Vehicle storage is charged on the same basis as everything else — the floor space the vehicle occupies, so the cost depends on whether you are storing a motorcycle, a saloon car or a 4x4. Vehicles are kept indoors and away from Dubai's summer heat, under CCTV, with logged access. Call +971505773388 with your vehicle's make and model for an exact written quote."
       }
     }
   ]
@@ -524,10 +524,10 @@ export const serviceSchema = {
         "@type": "OfferCatalog",
         name: "Vehicle Storage",
         itemListElement: [
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Motorbike Storage", description: "Secure indoor motorbike storage" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Car Storage", description: "Secure indoor car parking" } },
           { "@type": "Offer", itemOffered: { "@type": "Service", name: "Motorcycle Storage", description: "Safe storage for motorcycles and bikes" } },
           { "@type": "Offer", itemOffered: { "@type": "Service", name: "Boat Storage", description: "Boats and jet skis storage" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Bicycle Storage", description: "Secure indoor bicycle storage" } }
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Classic Car Storage", description: "Secure indoor storage for vintage vehicles" } }
         ]
       },
       {

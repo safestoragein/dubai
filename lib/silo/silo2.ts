@@ -335,7 +335,7 @@ export const SILO2_PAGES: SiloPageContent[] = [
     siblings: [
       "/personal-storage-dubai/household-storage",
       "/personal-storage-dubai/apartment-storage",
-      "/personal-storage-dubai/motorbike-storage",
+      "/personal-storage-dubai/car-storage",
       "/personal-storage-dubai/renovation-storage",
     ],
   },
@@ -446,6 +446,7 @@ export const SILO2_PAGES: SiloPageContent[] = [
       p: "Tell us the machine and whether it has a lithium battery. Everything else is straightforward.",
     },
     siblings: [
+      "/personal-storage-dubai/car-storage",
       "/personal-storage-dubai/sports-equipment-storage",
       "/personal-storage-dubai/seasonal-storage",
       "/personal-storage-dubai/expat-storage",

@@ -189,8 +189,7 @@ const nextConfig = {
       // The route files moved to these paths with their content intact.
       { source: '/personal-storage',      destination: '/personal-storage-dubai',                        permanent: true },
       { source: '/furniture-storage',     destination: '/personal-storage-dubai/furniture-storage',      permanent: true },
-      { source: '/personal-storage-dubai/car-storage', destination: '/personal-storage-dubai/motorbike-storage', permanent: true },
-      { source: '/car-storage',           destination: '/personal-storage-dubai/motorbike-storage',            permanent: true },
+      { source: '/car-storage',           destination: '/personal-storage-dubai/car-storage',            permanent: true },
       { source: '/student-storage',       destination: '/personal-storage-dubai/student-storage',        permanent: true },
       { source: '/expat-leaving-uae',     destination: '/personal-storage-dubai/expat-storage',          permanent: true },
       // Art storage is not a service we offer; both URLs go to the hub (single hop).
@@ -283,7 +282,7 @@ const nextConfig = {
       // Every one of these used to point at a URL that has since moved. They
       // were re-pointed rather than left to chain — rule 2 above.
       { source: '/terms',                              destination: '/terms-and-conditions',                        permanent: true },
-      { source: '/storage-dubai/vehicle-storage',      destination: '/personal-storage-dubai/motorbike-storage',          permanent: true },
+      { source: '/storage-dubai/vehicle-storage',      destination: '/personal-storage-dubai/car-storage',          permanent: true },
       { source: '/storage-dubai/records-archival',     destination: '/business-storage-dubai/document-storage',     permanent: true },
       { source: '/storage-dubai/ecommerce-fulfilment', destination: '/business-storage-dubai/ecommerce-fulfilment', permanent: true },
       { source: '/storage-dubai/business-storage',     destination: '/business-storage-dubai',                      permanent: true },
@@ -295,7 +294,7 @@ const nextConfig = {
       { source: '/services/document-storage',          destination: '/business-storage-dubai/document-storage',     permanent: true },
       { source: '/services/ecommerce-storage',         destination: '/business-storage-dubai/ecommerce-fulfilment', permanent: true },
       { source: '/services/furniture-storage',         destination: '/personal-storage-dubai/furniture-storage',    permanent: true },
-      { source: '/services/vehicle-storage',           destination: '/personal-storage-dubai/motorbike-storage',          permanent: true },
+      { source: '/services/vehicle-storage',           destination: '/personal-storage-dubai/car-storage',          permanent: true },
       { source: '/self-storage-dubai/student-storage',   destination: '/personal-storage-dubai/student-storage',      permanent: true },
       { source: '/self-storage-dubai/furniture-storage', destination: '/personal-storage-dubai/furniture-storage',    permanent: true },
       { source: '/self-storage-dubai/household-storage', destination: '/personal-storage-dubai/household-storage',    permanent: true },
@@ -323,7 +322,7 @@ const nextConfig = {
       // ---------------------------------------------------------------------
       { source: '/warehouse-storage',        destination: '/business-storage-dubai/warehouse-storage', permanent: true },
       { source: '/short-term-storage',       destination: '/self-storage-dubai/short-term',            permanent: true },
-      { source: '/car-storage-dubai',        destination: '/personal-storage-dubai/motorbike-storage',       permanent: true },
+      { source: '/car-storage-dubai',        destination: '/personal-storage-dubai/car-storage',       permanent: true },
       { source: '/student-storage-dubai',    destination: '/personal-storage-dubai/student-storage',   permanent: true },
       // "Bags and boxes between a checkout and a flight, or for months."
       { source: '/box-storage-dubai',        destination: '/personal-storage-dubai/luggage-storage',   permanent: true },

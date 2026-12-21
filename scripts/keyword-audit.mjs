@@ -86,6 +86,7 @@ const REGISTER = [
   { kw: "household storage dubai",          owner: "/personal-storage-dubai/household-storage" },
   { kw: "apartment storage dubai",          owner: "/personal-storage-dubai/apartment-storage" },
   { kw: "villa storage dubai",              owner: "/personal-storage-dubai/villa-storage" },
+  { kw: "car storage dubai",               owner: "/personal-storage-dubai/car-storage" },
   { kw: "bike storage dubai",               owner: "/personal-storage-dubai/motorbike-storage" },
   { kw: "motorbike storage dubai",          owner: "/personal-storage-dubai/motorbike-storage" },
   { kw: "luggage storage dubai",            owner: "/personal-storage-dubai/luggage-storage" },
