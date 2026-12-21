@@ -26,7 +26,7 @@ import { getSeoOverride, withSeoMetadata, schemasWithOverride } from "@/lib/seo-
 import { SeoExtraSections, SeoIntro } from "@/components/seo-extras"
 
 const baseMetadata: Metadata = {
-  title: { absolute: "Self Storage Dubai | Flexible Plans & Door-to-Door" },
+  title: { absolute: "Storage Dubai | Self Storage Dubai, Door-to-Door" },
   // Spec wording, minus its "free door-to-door pickup" — transport is charged,
   // and the site stopped advertising it as free in df0df39 / 166d65a.
   description: "Self storage in Dubai with door-to-door pickup. See sizes, how quotes work and how to get items back. Get a free quote from SafeStorage.",
@@ -46,7 +46,7 @@ const baseMetadata: Metadata = {
 // The six questions that matter most before booking.
 const allFaqs = [
   { q: "What is self storage and how does it work in Dubai?", a: "Self storage is a service where individuals or businesses rent secure storage space to keep their belongings. In Dubai, the most convenient model is door-to-door storage, offered by SafeStorage Dubai, where a team collects your items from your location, stores them in a secure facility, and delivers them back when needed. You pay a monthly fee based on the unit size you use. There are no long-term contracts, no lorry hire, and no heavy lifting required." },
-  { q: "Is self storage in Dubai expensive?", a: "Not with SafeStorage. You pay only for the space your items actually occupy, so a typical one-bedroom apartment's contents cost far less than renting a larger home to keep them in. There is no truck rental, no deposit for equipment and no hidden handling fee — door-to-door pickup and delivery are part of the service. Longer prepaid plans reduce the effective monthly rate further. Get a free, itemised quote in minutes." },
+  { q: "Is self storage in Dubai expensive?", a: "Not with SafeStorage. You pay only for the space your items actually occupy, so a typical one-bedroom apartment's contents cost far less than renting a larger home to keep them in. There is no truck rental, no deposit for equipment and no hidden handling fee. Transport for pickup and delivery is quoted separately, on your address and access. Longer prepaid plans reduce the effective monthly rate further. Get a free, itemised quote in minutes." },
   { q: "What types of items can I store at SafeStorage Dubai?", a: "SafeStorage accepts all furniture, household appliances, electronics, clothing and textiles, sports equipment (bicycles, golf clubs, surfboards), business inventory, documents and archive files, seasonal decorations, and vehicles in dedicated bays. Please note we do not store the following items: food or grocery items, liquids, detergents, cosmetics, ornaments or jewellery, medicines, and masala or spice items, as well as flammable liquids, hazardous chemicals, live animals, perishable food, and illegal goods. Call +971505773388 to check any specific item." },
   { q: "What is the minimum storage period?", a: "Storage is billed month to month with no long lock-in, and short stays for a renovation or a move are fine. Ask us about your dates and we confirm them in your quote." },
   { q: "What is the difference between self storage and warehouse storage?", a: "Warehouse storage is usually built for bulk commercial volumes. SafeStorage is a managed service for homes and smaller business needs: we collect, store on the space your goods use and deliver back." },
@@ -135,6 +135,21 @@ const plans = [
   { e: "🏭", t: "Storage in Al Quoz", b: "Warehouse overflow, studios and villas.", href: "/locations/dubai/al-quoz" },
   { e: "🌆", t: "Storage in Dubai Marina", b: "Apartments and holiday homes.", href: "/locations/dubai/dubai-marina" },
   { e: "💼", t: "Storage in Business Bay", b: "Offices, stock and documents.", href: "/locations/dubai/business-bay" },
+]
+
+// Child pages not already linked elsewhere on this page.
+const more = [
+  { t: "Local self storage", b: "Collection from your area of Dubai.", href: "/self-storage-dubai/local-self-storage" },
+  { t: "Short-term storage", b: "For a move, a renovation or a lease gap.", href: "/self-storage-dubai/short-term" },
+  { t: "Long-term storage", b: "For postings abroad and items you rarely use.", href: "/self-storage-dubai/long-term" },
+  { t: "Monthly storage", b: "Billed month to month.", href: "/self-storage-dubai/monthly-storage" },
+  { t: "Unit sizes", b: "What fits in each size.", href: "/self-storage-dubai/unit-sizes" },
+  { t: "Storage size calculator", b: "Estimate the space you need.", href: "/self-storage-dubai/storage-calculator" },
+  { t: "Storage room", b: "A space sized to your belongings.", href: "/self-storage-dubai/storage-room" },
+  { t: "Storage services", b: "Packing, pickup, storage and return.", href: "/self-storage-dubai/storage-services" },
+  { t: "Insurance", b: "How cover works for stored goods.", href: "/self-storage-dubai/insurance" },
+  { t: "Self storage or a warehouse lease", b: "Which one suits your stock.", href: "/self-storage-dubai/vs-warehouse-rental" },
+  { t: "Prohibited items", b: "What cannot go into storage.", href: "/self-storage-dubai/prohibited-items" },
 ]
 
 /** Stagger index for an animated card. */
@@ -590,6 +605,28 @@ export default async function SelfStorageDubaiPage() {
           intro="Start from what you are storing and why. These four cover most bookings."
           items={[["A flat or villa between homes", "Furniture and cartons are collected, listed on an inventory and held until your new address is ready."], ["A room you want back", "Store the seasonal, spare or rarely used things and keep the daily ones at home. Add or remove items as your needs change."], ["Business stock and files", "Stock, fixtures and archive boxes move out of the office, listed so you can ask for particular items back."], ["Cars and bikes", "Cars, motorbikes and bicycles can be stored along with household items."]]}
         />
+
+        <section className={`${s.section} ${s.wrap}`} id="more" style={{ paddingTop: 0 }}>
+          <div className={s.howHead}>
+            <div>
+              <span className={s.howEyebrow}>Explore</span>
+              <h2>
+                More on <em>storage in Dubai.</em>
+              </h2>
+            </div>
+          </div>
+          <div className={`${s.miniGrid} ${s.miniGrid3}`}>
+            {more.map(({ t: title, b, href }) => (
+              <Link className={`${s.miniCard} ${s.miniLink}`} href={href} key={href}>
+                <div>
+                  <b>{title}</b>
+                  <small>{b}</small>
+                </div>
+                <span className={s.miniArrow} aria-hidden="true">→</span>
+              </Link>
+            ))}
+          </div>
+        </section>
 
         <LandingConnect />
         <SeoExtraSections override={o} />
