@@ -17,8 +17,10 @@ const LIFT_CSS = "@media (min-width:1024px){.ss-dock{bottom:calc(5.75rem + var(-
 function liftStoro() {
   let tries = 0
   const timer = window.setInterval(() => {
-    const root = document.getElementById("safestorage-leo-root")?.shadowRoot
-    if (root) {
+    const host = document.getElementById("safestorage-leo-root")
+    const root = host?.shadowRoot
+    if (host && root) {
+      host.dir = "ltr" // the chat is English, also on the right-to-left Arabic pages
       if (!root.getElementById("ss-lift")) {
         const style = document.createElement("style")
         style.id = "ss-lift"
