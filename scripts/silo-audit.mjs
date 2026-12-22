@@ -77,7 +77,7 @@ const problems = []
 const dynamicRoutes = new Set(
   walkDirs("app")
     .filter((d) => existsSync(join(d, "page.tsx")) || existsSync(join(d, "page.ts")))
-    .map((d) => "/" + relative("app", d))
+    .map((d) => "/" + relative("app", d).split("/").filter((s) => !s.startsWith("(")).join("/"))
     .filter((r) => !r.includes("[") && !r.startsWith("/api")),
 )
 dynamicRoutes.add("/")

@@ -36,12 +36,14 @@ const dataText = Object.fromEntries(dataFiles.map((f) => [f, read(f)]))
 function filesFor(url) {
   const p = url === "/" ? "" : url
   const out = new Set()
-  const direct = `app${p}/page.tsx`
+  // English routes live in the app/(en) route group; Arabic ones directly in app/ar.
+  const base = p === "/ar" || p.startsWith("/ar/") ? "app" : "app/(en)"
+  const direct = `${base}${p}/page.tsx`
   if (exists(direct)) out.add(direct)
   // dynamic segment sibling: /locations/sharjah/al-khan -> app/locations/sharjah/[area]/page.tsx
   const segs = p.split("/").filter(Boolean)
   if (!out.size && segs.length) {
-    const parent = `app/${segs.slice(0, -1).join("/")}`
+    const parent = `${base}/${segs.slice(0, -1).join("/")}`
     if (exists(parent)) {
       for (const e of fs.readdirSync(path.join(root, parent))) if (e.startsWith("[") && exists(`${parent}/${e}/page.tsx`)) out.add(`${parent}/${e}/page.tsx`)
     }
@@ -64,11 +66,21 @@ function filesFor(url) {
   return [...out]
 }
 
+// Last commit that changed the file's content. A pure move (R100) is not an edit, so follow through it.
+function lastEdit(f) {
+  const log = sh(["log", "--follow", "--name-status", "--format=@%cI", "--", f])
+  for (const entry of log.split("@").filter(Boolean)) {
+    const [date, ...changes] = entry.trim().split("\n").filter(Boolean)
+    if (!changes.length || !changes.every((c) => c.startsWith("R100"))) return date
+  }
+  return ""
+}
+
 const out = {}
 let missing = 0
 for (const url of urls) {
   const files = filesFor(url)
-  const dates = files.map((f) => sh(["log", "-1", "--format=%cI", "--", f])).filter(Boolean).sort()
+  const dates = files.map(lastEdit).filter(Boolean).sort()
   if (dates.length) out[url] = dates[dates.length - 1]
   else missing++
 }

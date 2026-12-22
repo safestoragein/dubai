@@ -42,6 +42,8 @@ const nextConfig = {
 
   // Experimental performance features
   experimental: {
+    // Two root layouts (app/(en), app/ar), so unmatched URLs need their own 404 document.
+    globalNotFound: true,
     optimizeCss: true,
     optimizePackageImports: ["lucide-react", "framer-motion"],
   },
