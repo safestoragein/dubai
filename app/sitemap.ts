@@ -4,6 +4,7 @@ import { getListingPosts } from "@/lib/blog-listing"
 import { STATIC_POSTS } from "@/lib/static-blog-posts"
 import { AR_EMIRATES } from "@/lib/ar/registry"
 import { AR_MOVERS_PAGES } from "@/lib/ar/movers-pages"
+import { AR_STORAGE_PAGES } from "@/lib/ar/storage-pages"
 import { SILO_PAGES, HAND_WRITTEN } from "@/lib/silo/registry"
 import { allAreaPaths } from "@/lib/areas/registry"
 import { isNoindexAreaPath } from "@/lib/areas/noindex"
@@ -95,6 +96,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
     // Arabic mirror.
     ...AR_MOVERS_PAGES.map((m) => p(m.path, m.slug === "uae" ? 0.7 : 0.6)),
+    ...AR_STORAGE_PAGES.map((m) => p(m.path, 0.6)),
     p("/ar/locations", 0.6),
     ...AR_EMIRATES.flatMap((e) => [
       p(`/ar/locations/${e.slug}`, 0.6),

@@ -40,6 +40,7 @@ const baseMetadata: Metadata = {
   },
   alternates: {
     canonical: "https://safestorage.ae/self-storage-dubai",
+    languages: { "en-AE": "https://safestorage.ae/self-storage-dubai", "ar-AE": "https://safestorage.ae/ar/self-storage-dubai", "x-default": "https://safestorage.ae/self-storage-dubai" },
   },
 }
 

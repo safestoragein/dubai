@@ -11,6 +11,7 @@ import a from "./ar-movers.module.css"
 import { renderRich, plain } from "@/components/silo/rich-text"
 import { env } from "@/lib/env"
 import { AR_MOVERS_PAGES, type ArMoversPage } from "@/lib/ar/movers-pages"
+import { AR_STORAGE_PAGES } from "@/lib/ar/storage-pages"
 import type { Section } from "@/lib/silo/types"
 
 /**
@@ -165,7 +166,7 @@ function ExploreCard({ href, label, blurb }: { href: string; label: string; blur
   )
 }
 
-export function arSchemas(p: ArMoversPage) {
+export function arSchemas(p: ArMoversPage, storage = false) {
   const url = `${SITE}${p.path}`
   return [
     {
@@ -182,11 +183,13 @@ export function arSchemas(p: ArMoversPage) {
       "@context": "https://schema.org",
       "@type": "Service",
       "@id": `${url}#service`,
-      serviceType: "نقل الأثاث",
+      serviceType: storage ? "التخزين" : "نقل الأثاث",
       name: p.h1,
       description: p.description,
       provider: { "@id": `${SITE}/#organization` },
-      areaServed: { "@type": p.slug === "uae" ? "Country" : "AdministrativeArea", name: p.nameEn },
+      areaServed: storage
+        ? { "@type": "Country", name: "United Arab Emirates" }
+        : { "@type": p.slug === "uae" ? "Country" : "AdministrativeArea", name: p.nameEn },
       url,
     },
     {
@@ -201,16 +204,21 @@ export function arSchemas(p: ArMoversPage) {
   ]
 }
 
-export default function ArMoversPageView({ page }: { page: ArMoversPage }) {
+export default function ArMoversPageView({ page, storage = false }: { page: ArMoversPage; storage?: boolean }) {
   const [title, accent] = splitH1(page.h1)
   const others = AR_MOVERS_PAGES.filter((x) => x.slug !== page.slug)
   const isHub = page.slug === "uae"
+  const isHome = page.path === "/ar"
   return (
     <>
-      <SchemaScript schema={arSchemas(page)} />
+      <SchemaScript schema={arSchemas(page, storage)} />
       <SiloBreadcrumb
         trail={
-          isHub
+          isHome
+            ? [{ name: "الرئيسية" }]
+            : storage
+            ? [{ name: "الرئيسية", href: "/ar" }, { name: page.nameAr }]
+            : isHub
             ? [{ name: "الرئيسية", href: "/ar" }, { name: "نقل الأثاث في الإمارات" }]
             : [
                 { name: "الرئيسية", href: "/ar" },
@@ -265,7 +273,7 @@ export default function ArMoversPageView({ page }: { page: ArMoversPage }) {
               </h2>
             </div>
           </div>
-          <FaqAccordion items={page.faqs.map((f) => ({ q: f.q, a: f.a }))} />
+          <FaqAccordion items={page.faqs.map((f) => ({ q: f.q, a: f.a }))} max={8} />
         </section>
 
         <section className={`${s.section} ${s.wrap}`} id="explore" style={{ paddingTop: 0 }}>
@@ -273,7 +281,7 @@ export default function ArMoversPageView({ page }: { page: ArMoversPage }) {
             <div>
               <span className={s.howEyebrow}>استكشف</span>
               <h2>
-                المزيد في <em>نقل الأثاث.</em>
+                المزيد في <em>{storage ? "خدماتنا." : "نقل الأثاث."}</em>
               </h2>
             </div>
           </div>
@@ -281,8 +289,11 @@ export default function ArMoversPageView({ page }: { page: ArMoversPage }) {
             {others.map((o) => (
               <ExploreCard key={o.path} href={o.path} label={`نقل اثاث ${o.nameAr}`} blurb={o.description.split(":")[0]} />
             ))}
+            {AR_STORAGE_PAGES.filter((x) => x.path !== page.path && x.path !== "/ar").map((x) => (
+              <ExploreCard key={x.path} href={x.path} label={x.nameAr} blurb={x.ogTitle} />
+            ))}
             {page.enPath && (
-              <ExploreCard href={page.enPath} label="English version" blurb={`Movers in ${page.nameEn}`} />
+              <ExploreCard href={page.enPath} label="English version" blurb={storage ? page.nameEn : `Movers in ${page.nameEn}`} />
             )}
             <Link className={`${s.miniCard} ${s.miniLink}`} href="/ar/locations">
               <span className={s.miniIcon} aria-hidden="true">

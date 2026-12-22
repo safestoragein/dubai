@@ -1,4 +1,5 @@
 import Link from "next/link"
+import { renderRich } from "@/components/silo/rich-text"
 import type { ArArea, ArEmirate } from "@/lib/ar/emirates"
 import { AR, arStorageLocation } from "@/lib/ar/emirates"
 import { emirateFontVars } from "@/components/locations/fonts"
@@ -100,7 +101,7 @@ export default function ArAreaPage({ emirate: e, area }: { emirate: ArEmirate; a
           <h2>
             التخزين في {area.name} تحديداً
           </h2>
-          <p>{area.body}</p>
+          <p>{renderRich(area.body)}</p>
           <div className={s.disclosure}>
             <strong>أين تُحفظ أغراضك.</strong> {storage} نستلم من عنوانك في {area.name}، فلا تحتاج إلى نقل أي
             شيء بنفسك. النقل يُسعَّر بشكل منفصل ويُؤكَّد قبل أي حجز.

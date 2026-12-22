@@ -1,4 +1,5 @@
 import { AR_MOVERS_PAGES } from "@/lib/ar/movers-pages"
+import { AR_STORAGE_PAGES } from "@/lib/ar/storage-pages"
 import type { Metadata } from "next"
 import type { SiloKey, SiloPageContent } from "./types"
 import { SILOS } from "./silos"
@@ -295,7 +296,7 @@ const SITE = "https://safestorage.ae"
 
 /** Next metadata for a silo page. Canonical is always the silo path. */
 const AR_TWIN: Record<string, string> = Object.fromEntries(
-  AR_MOVERS_PAGES.filter((p) => p.enPath).map((p) => [p.enPath as string, p.path]),
+  [...AR_MOVERS_PAGES, ...AR_STORAGE_PAGES].filter((p) => p.enPath).map((p) => [p.enPath as string, p.path]),
 )
 
 export function metadataFor(content: SiloPageContent): Metadata {

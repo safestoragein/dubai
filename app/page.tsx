@@ -46,6 +46,7 @@ const baseMetadata: Metadata = {
   },
   alternates: {
     canonical: "https://safestorage.ae",
+    languages: { "en-AE": "https://safestorage.ae", "ar-AE": "https://safestorage.ae/ar", "x-default": "https://safestorage.ae" },
   },
 }
 

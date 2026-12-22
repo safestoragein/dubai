@@ -1,10 +1,12 @@
-import { redirect } from "next/navigation"
+import type { Metadata } from "next"
+import ArMoversPageView from "@/components/ar/ar-movers-page"
+import { arMoversMetadata } from "@/lib/ar/movers-meta"
+import { AR_STORAGE_PAGES } from "@/lib/ar/storage-pages"
 
-/**
- * /ar has no Arabic homepage yet — only the location tree is translated. Rather
- * than render a stub that Google would index as thin content, send visitors to
- * the Arabic hub. Revisit when the rest of the site is translated.
- */
-export default function ArIndex() {
-  redirect("/ar/locations")
+const page = AR_STORAGE_PAGES.find((p) => p.path === "/ar")!
+
+export const metadata: Metadata = arMoversMetadata(page)
+
+export default function Page() {
+  return <ArMoversPageView page={page} storage />
 }

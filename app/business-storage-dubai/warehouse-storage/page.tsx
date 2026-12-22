@@ -40,7 +40,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://safestorage.ae/business-storage-dubai/warehouse-storage",
     languages: {
-      en: "https://safestorage.ae/business-storage-dubai/warehouse-storage",
+      "en-AE": "https://safestorage.ae/business-storage-dubai/warehouse-storage",
+      "ar-AE": "https://safestorage.ae/ar/warehouse-storage",
       "x-default": "https://safestorage.ae/business-storage-dubai/warehouse-storage",
     },
   },
