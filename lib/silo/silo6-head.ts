@@ -10,7 +10,7 @@ import type { SiloPageContent } from "./types"
  *
  * SCOPE HONESTY (silo6.ts header): Abu Dhabi is a COLLECTION service. There is no
  * Abu Dhabi warehouse; goods are stored at our warehouse in Dubai, and we
- * do not publish a straight removal between two Abu Dhabi addresses. The brief
+ * DO move homes within Abu Dhabi (owner confirmed 2026-12-22). The 2026-11 brief
  * this was written from said otherwise in three places ("across Khalifa City, from
  * the island to Yas", "store your belongings in Abu Dhabi", a 16-district list);
  * all three are worded to match what is published instead.

@@ -25,7 +25,8 @@ import { UAE_EXTRA } from "@/lib/ar/extra/uae"
  * (silo5-movers.ts, silo-regions.ts):
  *   - ONE warehouse, in Dubai (DIP-1); none in any other emirate
  *   - every other emirate is a COLLECTION area, goods are stored in Dubai; for
- *     Abu Dhabi, Al Ain, RAK, Fujairah, UAQ no straight local removal is claimed
+ *     Al Ain, RAK, Fujairah, UAQ no straight local removal is claimed.
+ *     Local moves inside Abu Dhabi ARE offered (owner, 2026-12-22)
  *   - furniture wrapping is part of every collection; barcoded inventory;
  *     storage billed monthly on the space used, no lock-in; free itemised quote;
  *     video walkthrough or visit; service lift / permit booked at both buildings
@@ -88,7 +89,7 @@ const BASE_PAGES: ArMoversPage[] = [
           ["دبي", "مستودعنا في دبي، ويأتي الفريق إلى بابك في مختلف المناطق", "[نقل اثاث دبي](/ar/moving-storage/dubai)"],
           ["الشارقة", "استلام من العنوان والتخزين في مستودعنا في دبي", "[نقل اثاث الشارقة](/ar/moving-storage/sharjah)"],
           ["عجمان", "استلام من العنوان والتخزين في مستودعنا في دبي", "[نقل اثاث عجمان](/ar/moving-storage/ajman)"],
-          ["أبوظبي", "استلام من العنوان والتخزين في مستودعنا في دبي", "[نقل اثاث ابوظبي](/ar/moving-storage/abu-dhabi)"],
+          ["أبوظبي", "نقل داخل أبوظبي، أو استلام من العنوان والتخزين في مستودعنا في دبي", "[نقل اثاث ابوظبي](/ar/moving-storage/abu-dhabi)"],
           ["العين", "استلام من العنوان والتخزين في مستودعنا في دبي", "[نقل اثاث العين](/ar/moving-storage/al-ain)"],
           ["رأس الخيمة", "استلام من العنوان والتخزين في مستودعنا في دبي", "[نقل اثاث راس الخيمة](/ar/moving-storage/ras-al-khaimah)"],
           ["الفجيرة", "استلام من الساحل الشرقي والتخزين في مستودعنا في دبي", "[نقل اثاث الفجيرة](/ar/moving-storage/fujairah)"],
@@ -304,10 +305,8 @@ const BASE_PAGES: ArMoversPage[] = [
     enPath: "/movers-abu-dhabi",
     nameAr: "أبوظبي",
     nameEn: "Abu Dhabi",
-    // 2026-11-21 rewrite (owner's brief). Abu Dhabi is a COLLECTION service: no Abu Dhabi warehouse,
-    // goods are stored at our one warehouse, in Dubai, and no local removal between two Abu Dhabi
-    // addresses is published (silo6.ts SCOPE HONESTY). The brief's "within Khalifa City / Al Reem to Yas"
-    // opening, its "store in Abu Dhabi" answer and its 16-district list are worded to match that.
+    // 2026-11-21 rewrite (owner's brief). No Abu Dhabi warehouse: goods are stored at our one warehouse,
+    // in Dubai. 2026-12-22 the owner confirmed we DO move homes within Abu Dhabi.
     // Also left out: the AED price table (all [CONFIRM]; no public pricing on AE).
     title: "نقل اثاث ابوظبي – شركة نقل عفش وتغليف وتخزين | سيف ستوريج",
     description:
@@ -319,7 +318,7 @@ const BASE_PAGES: ArMoversPage[] = [
     introH2: "نقل الأثاث في أبوظبي مع فريق واحد",
     hero: [
       "سواء كنت تغادر أبوظبي إلى دبي أو إلى إمارة أخرى، أو كان منزلك الجديد غير جاهز بعد، تتولى سيف ستوريج كل شيء: التغليف، الفك والتركيب، النقل، وتخزين الأغراض التي لا تحتاجها الآن. تتعامل مع فريق واحد وعرض سعر واضح من أول اتصال حتى آخر قطعة.",
-      "هناك أمر يجب قوله أولاً: أبوظبي بالنسبة لنا خدمة استلام. نستلم ونغلّف من عنوانك، وما يحتاج إلى حفظ يُخزَّن في مستودعنا في دبي.",
+      "ننقل الأثاث داخل أبوظبي من منزل إلى آخر، وننقله إلى دبي والإمارات الأخرى. وما يحتاج إلى حفظ يُخزَّن في مستودعنا في دبي، فليس لدينا مستودع في أبوظبي.",
     ],
     sections: [
       {
@@ -339,6 +338,7 @@ const BASE_PAGES: ArMoversPage[] = [
         h2: "خدماتنا في أبوظبي",
         columns: ["الخدمة", "مناسبة لـ"],
         rows: [
+          ["النقل داخل أبوظبي", "من منزل أو مكتب إلى آخر في أبوظبي"],
           ["نقل الشقق", "جزيرة الريم، الراحة، الخالدية، مع حجز مصعد الخدمة"],
           ["نقل الفلل", "مدينة خليفة، الشامخة، ياس، السعديات"],
           ["نقل المكاتب", "المكاتب والأجهزة والأرشيف، خارج أوقات الدوام"],
@@ -388,6 +388,10 @@ const BASE_PAGES: ArMoversPage[] = [
       {
         q: "كم تكلفة نقل الأثاث في أبوظبي؟",
         a: "تعتمد على حجم المنزل وكمية الأغراض. اطلب معاينة مجانية للحصول على سعر دقيق.",
+      },
+      {
+        q: "هل تنقلون الأثاث داخل أبوظبي؟",
+        a: "نعم. ننقل من منزل أو مكتب إلى آخر داخل أبوظبي، مع التغليف والفك والتركيب. أرسل العنوانين لنعدّ عرض السعر.",
       },
       {
         q: "هل تنقلون من أبوظبي إلى دبي؟",

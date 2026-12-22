@@ -59,7 +59,7 @@ export const AD_HUB: SiloPageContent = {
   introH2: "Movers in Abu Dhabi, in brief",
   hero: [
     "Movers and packers in Abu Dhabi who also store solve the usual problem: the new place is rarely ready the day the old one is handed back. We collect from ten districts, wrap and load at your door, and take your things to the next home or into storage — one barcoded inventory throughout. For the Dubai side see [moving and storage in Dubai](/moving-storage-dubai).",
-    "Worth saying first: Abu Dhabi is a collection service for us, and storage is at our warehouse in Dubai, not an Abu Dhabi warehouse.",
+    "We move homes and offices within Abu Dhabi and from Abu Dhabi to other emirates. Anything that needs storing goes to our warehouse in Dubai, as we have no warehouse in Abu Dhabi.",
   ],
   sections: [
     {
@@ -67,7 +67,7 @@ export const AD_HUB: SiloPageContent = {
       h2: "What we do in Abu Dhabi, and where a specialist fits better",
       paras: [
         "We collect from your address, wrap furniture at the door, take apart what comes apart and carry it out — then on to your new address, or into [storage in Dubai](/self-storage-dubai) until your dates line up, billed monthly on the space used.",
-        "What we do not run is an Abu Dhabi warehouse, and we do not publish a straight removal between two Abu Dhabi addresses. Send both addresses and we will tell you plainly whether it is a job we take.",
+        "We also move you from one Abu Dhabi address to another. We do not run a warehouse in Abu Dhabi, so anything you store is held in Dubai.",
       ],
     },
     {
@@ -124,7 +124,7 @@ export const AD_HUB: SiloPageContent = {
   faqs: [
     {
       q: "Do you have a storage facility in Abu Dhabi?",
-      a: "No. Abu Dhabi is a collection service for us. Our one warehouse is in Dubai, and goods collected in Abu Dhabi are stored there.",
+      a: "No. Our one warehouse is in Dubai, and goods collected in Abu Dhabi for storage are kept there. We do move homes and offices within Abu Dhabi.",
     },
     {
       q: "Which Abu Dhabi districts do you collect from?",
@@ -349,7 +349,7 @@ export const SILO6_PAGES: SiloPageContent[] = [
         h2: "When your dates do not line up",
         paras: [
           "Handing back one home and getting into the next rarely happens on the same day. Goods go into storage at our warehouse in Dubai, under a barcoded inventory, billed monthly on the space used with no lock-in, and come back when your new home is ready.",
-          "Abu Dhabi is a collection service for us, so we do not run a warehouse here. If you are moving within Abu Dhabi and need no storage, send both addresses and we will say plainly whether it is a job we take.",
+          "We do not run a warehouse in Abu Dhabi. We do move you within Abu Dhabi, with or without storage, so send both addresses with your request.",
         ],
       },
       {
@@ -646,7 +646,7 @@ export const SILO6_PAGES: SiloPageContent[] = [
       },
       {
         q: "Do you do a straight move between two Abu Dhabi offices?",
-        a: "Send both addresses and the dates, and we will say plainly whether it is a job we take. Our core service in Abu Dhabi is collection, with goods moved on or stored.",
+        a: "Yes. We move offices from one Abu Dhabi address to another. Send both addresses and the dates for a written quote.",
       },
     ],
     serviceType: "Office moving",
