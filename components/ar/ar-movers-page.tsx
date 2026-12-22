@@ -209,9 +209,11 @@ export default function ArMoversPageView({ page, storage = false }: { page: ArMo
   const others = AR_MOVERS_PAGES.filter((x) => x.slug !== page.slug)
   const isHub = page.slug === "uae"
   const isHome = page.path === "/ar"
+  // Owner rule: five questions a page. Storage and home pages keep it; the moving pages have eight (4X plan brief).
+  const faqs = storage ? page.faqs.slice(0, 5) : page.faqs
   return (
     <>
-      <SchemaScript schema={arSchemas(page, storage)} />
+      <SchemaScript schema={arSchemas(storage ? { ...page, faqs: page.faqs.slice(0, 5) } : page, storage)} />
       <SiloBreadcrumb
         trail={
           isHome
@@ -273,7 +275,7 @@ export default function ArMoversPageView({ page, storage = false }: { page: ArMo
               </h2>
             </div>
           </div>
-          <FaqAccordion items={page.faqs.map((f) => ({ q: f.q, a: f.a }))} max={8} />
+          <FaqAccordion items={faqs.map((f) => ({ q: f.q, a: f.a }))} max={8} />
         </section>
 
         <section className={`${s.section} ${s.wrap}`} id="explore" style={{ paddingTop: 0 }}>

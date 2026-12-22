@@ -118,7 +118,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   for (const [ar, en] of arEnPairs()) {
     const languages = { "en-AE": `${baseUrl}${en}`, "ar-AE": `${baseUrl}${ar}`, "x-default": `${baseUrl}${en}` }
     alternates.set(`${baseUrl}${ar}`, languages)
-    alternates.set(`${baseUrl}${en}`, languages)
+    // The sitemap lists the home page without a trailing slash.
+    alternates.set(en === "/" ? baseUrl : `${baseUrl}${en}`, languages)
   }
   for (const route of routes) {
     const languages = alternates.get(route.url)

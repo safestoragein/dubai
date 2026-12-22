@@ -118,6 +118,11 @@ export default function ArEmiratePage({ emirate: e }: { emirate: ArEmirate }) {
           <div className={s.disclosure}>
             <strong>أين تُحفظ أغراضك.</strong> {storage} النقل يُسعَّر بشكل منفصل ويُؤكَّد قبل أي حجز.
           </div>
+          {e.slug === "dubai" && (
+            <p>
+              لتفاصيل الخدمة كاملة انظر صفحة <Link href="/ar/self-storage-dubai">وحدات تخزين في دبي</Link>.
+            </p>
+          )}
         </div>
       </section>
 
