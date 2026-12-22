@@ -37,7 +37,7 @@ export const SILO6_HEAD_PAGES: SiloPageContent[] = [
     introH2: "One team from packing to storage",
     hero: [
       "Whether you're leaving Abu Dhabi for Dubai or another emirate, or your new place isn't ready yet, SafeStorage handles the full job: packing, dismantling, transport, reassembly and storage. One team, one quote and one point of contact from start to finish. It is the Abu Dhabi side of our [movers and packers in Abu Dhabi](/moving-storage-abu-dhabi) service.",
-      "Worth saying first: Abu Dhabi is a collection service for us. We collect and pack at your address, and anything that needs holding is stored at our warehouse in Dubai.",
+      "We move homes and offices within Abu Dhabi and from Abu Dhabi to other emirates. We pack at your address, and anything that needs holding is stored at our warehouse in Dubai.",
     ],
     sections: [
       {
@@ -100,7 +100,7 @@ export const SILO6_HEAD_PAGES: SiloPageContent[] = [
         kind: "prose",
         h2: "Adding storage to your move",
         paras: [
-          "Storage is an add-on to the move, not a second booking. We are a collection service in Abu Dhabi: the goods you want held are wrapped at your address, listed on an inventory and taken to our warehouse in DIP-1, Dubai. It is billed monthly on the space your items use, with no minimum term.",
+          "Storage is an add-on to the move, not a second booking. We have no warehouse in Abu Dhabi: the goods you want held are wrapped at your address, listed on an inventory and taken to our warehouse in DIP-1, Dubai. It is billed monthly on the space your items use, with no minimum term.",
           "It suits a gap between leases, a renovation, a posting abroad, or furniture that will not fit the new home. You can store part of the load and have the rest delivered to your new address, and ask for items back when you need them. Before the move, tell us which pieces are going into storage so they are packed and labelled separately. Sizes and how retrieval works are on our page for [self storage in Abu Dhabi](/self-storage-abu-dhabi).",
         ],
       },
