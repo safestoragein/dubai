@@ -193,6 +193,8 @@ export function SplitHero({
     )
   }
 
+  // The photo is a CSS background and the LCP element, so preload it (as LandingHero does).
+  preload(image, { as: "image", fetchPriority: "high" })
   return (
     <section className={`${s.hero} ${s.heroBleed} ${s.heroSplit}`}>
       <div className={s.heroInner} style={style}>
