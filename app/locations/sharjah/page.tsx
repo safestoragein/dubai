@@ -78,13 +78,13 @@ const FAQS = emirateFaqs({
 }).slice(0, 5)
 
 export const metadata: Metadata = {
-  title: { absolute: "Self Storage in Sharjah | Door-to-Door Collection | SafeStorage" },
+  title: { absolute: "Sharjah Areas We Collect From | Door-to-Door Storage | SafeStorage" },
   // Brief's wording, with pricing removed: the site does not publish our rates.
   description: `Storage for Sharjah homes and businesses. We collect from your door, store securely, deliver back. Free quote in 2 minutes.`,
   keywords:
-    "self storage sharjah, storage in sharjah, storage space in sharjah, storage units sharjah, cheap storage sharjah, furniture storage sharjah, household storage sharjah, storage sharjah al nahda, storage al majaz, storage al taawun, storage muwaileh, storage near me sharjah, SafeStorage Sharjah",
+    "storage in sharjah, storage space in sharjah, storage units sharjah, cheap storage sharjah, furniture storage sharjah, household storage sharjah, storage sharjah al nahda, storage al majaz, storage al taawun, storage muwaileh, storage near me sharjah, SafeStorage Sharjah",
   openGraph: {
-    title: "Self Storage Sharjah | Door-to-Door Pickup",
+    title: "Sharjah Areas We Collect From | Door-to-Door Pickup",
     description: `Storage for Sharjah homes and businesses, with collection from your door.`,
     images: [{ url: "/og-cover-2026.jpg", width: 1200, height: 630, alt: "SafeStorage — self storage for Sharjah" }],
     url: URL,
@@ -108,7 +108,7 @@ const schemas = [
     "@context": "https://schema.org",
     "@type": "WebPage",
     "@id": `${URL}#webpage`,
-    name: "Self Storage in Sharjah | Door-to-Door Collection | SafeStorage",
+    name: "Sharjah Areas We Collect From | Door-to-Door Storage | SafeStorage",
     url: URL,
     isPartOf: { "@id": "https://safestorage.ae/#website" },
     inLanguage: "en-AE",
@@ -196,7 +196,7 @@ export default function SharjahPage() {
             <div className={`${s.heroContent} ${p.split2Copy} ${p.heroH1Area}`}>
               <span className={s.heroTag}>Serving Sharjah</span>
               <h1>
-                Self Storage in Sharjah — <em>we collect, store and bring it back.</em>
+                Sharjah areas we collect from — <em>we store it and bring it back.</em>
               </h1>
               <p>
                 No driving to a yard, no van hire, no lifting. We come to your door. See how our{" "}
